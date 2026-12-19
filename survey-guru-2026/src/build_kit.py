@@ -72,7 +72,7 @@ SEC = [
    "Daripada laporan / data dilampirkan, reka infografik A4 sebagai Artifact untuk papan kenyataan. Tunjuk 3 angka utama dengan saiz besar, 1 graf perbandingan kelas, topik paling lemah, dan pelan tindakan 4 langkah. Gunakan maksimum 2 warna utama dan banyak ruang kosong.",
    "Lihat Contoh Hasil Bengkel, muka 10."),
   ("Slaid pembentangan", "2 jam → 15 min",
-   "Sediakan [8] slaid untuk membentang [tajuk] kepada [audiens] dalam [masa] minit. Setiap slaid: 1 mesej utama sebagai tajuk, maksimum 4 poin pendek, cadangan visual atau graf. Tambah nota penyampai untuk setiap slaid. Buat sebagai Artifact slaid yang boleh dipaparkan.", ""),
+   "Sediakan [8] slaid untuk membentang [tajuk] kepada [audiens] dalam [masa] minit. Setiap slaid: 1 mesej utama sebagai tajuk, maksimum 4 poin pendek, cadangan visual atau graf. Tambah nota penyampai untuk setiap slaid. Buat sebagai Artifact slaid yang boleh dipaparkan.", "Lihat Contoh Hasil Bengkel, muka 11 (6 slaid Analisis PPT)."),
   ("Sijil penghargaan", "30 min → 5 min",
    "Reka sijil penghargaan A4 melintang sebagai Artifact untuk [program]. Ruang: nama penerima, sebab penghargaan, tarikh, 2 tandatangan ([jawatan 1], [jawatan 2]). Gaya rasmi dengan bingkai [warna]. Beri versi yang mudah saya ubah nama penerima.", ""),
   ("Hebahan WhatsApp & media sosial", "20 min → 3 min",
@@ -97,7 +97,7 @@ SEC = [
  ("F", "Semak, Selamat & Perbaiki", "M6", "Gunakan sebelum dokumen dihantar. AI boleh tersilap dengan yakin; guru penyemak akhir.", [
   ("Semak fakta draf", "Wajib sebelum edar",
    "Senaraikan setiap fakta, tarikh, nama dan angka dalam draf di atas dalam jadual: kenyataan, tahap keyakinan anda (tinggi / sederhana / rendah), dan sumber yang patut saya semak (buku teks, DSKP, pekeliling). Tandakan mana-mana yang anda tidak pasti.",
-   "Lihat Contoh Hasil Bengkel, muka 11 (AI tersilap '6 Syahbandar', guru betulkan kepada 4)."),
+   "Lihat Contoh Hasil Bengkel, muka 12 (AI tersilap '6 Syahbandar', guru betulkan kepada 4)."),
   ("Semak kiraan", "Wajib untuk data",
    "Semak semula semua kiraan dalam laporan tadi. Untuk 3 kiraan utama (purata, % lulus, bilangan gred), tunjukkan langkah kiraan dan formula Sheets yang setara supaya saya boleh sahkan dengan fail asal.", ""),
   ("Semak bahasa & nada", "15 min → 2 min",
