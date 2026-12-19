@@ -1,3 +1,4 @@
 build/
 # Data respons per-responden tidak disimpan di repo (privasi responden)
 src/data.py
+__pycache__/
