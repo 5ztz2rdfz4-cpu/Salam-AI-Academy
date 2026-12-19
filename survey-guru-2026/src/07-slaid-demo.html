@@ -63,7 +63,7 @@ ul.ck li::before { content: "✓"; color: var(--gold-d); font-weight: 800; }
   <div class="l">
     <div class="eyebrow">Sesi demo · 20 minit</div>
     <h1>AI untuk Guru:<br><em>Kerja Pantas,</em><br>Data Tepat</h1>
-    <p>Lihat bagaimana satu panitia menyiapkan laporan postmortem, minit, OPR, RPH dan poster dalam masa kurang 2 jam, menggunakan Claude.</p>
+    <p>Lihat bagaimana satu panitia menyiapkan laporan postmortem, minit, OPR, RPH, poster dan slaid dalam masa kira-kira 2 jam, menggunakan Claude.</p>
     <div class="meta"><div><b>1 hari</b>bengkel amali</div><div><b>40</b>guru / sesi</div><div><b>7</b>modul</div></div>
   </div>
   <div class="r" style="position:relative; height:560px">
@@ -186,6 +186,19 @@ ul.ck li::before { content: "✓"; color: var(--gold-d); font-weight: 800; }
   </div>
 </section>
 
+<!-- 9b SLAID -->
+<section class="slide" data-sec="Demo 4 · Slaid pembentangan">
+  <div class="body">
+    <h2><span class="badge-m">M5</span>Laporan jadi 6 slaid untuk Mesyuarat Kurikulum</h2>
+    <p class="lede">Lampirkan laporan postmortem dan minit. Claude susun satu mesej setiap slaid, guna graf sedia ada, dan tambah nota penyampai. ±15 minit.</p>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:20px">
+      <div class="shot"><img src="../build/png6b/01.png"></div><div class="shot"><img src="../build/png6b/03.png"></div><div class="shot"><img src="../build/png6b/04.png"></div>
+      <div class="shot"><img src="../build/png6b/02.png"></div><div class="shot"><img src="../build/png6b/05.png"></div><div class="shot"><img src="../build/png6b/06.png"></div>
+    </div>
+    <div class="card gold" style="margin-top:22px; flex:none; flex-direction:row; align-items:center; gap:16px; font-size:16.5px"><span class="dot">+</span><span><b>Satu ayat susulan lagi:</b> "Buat versi 3 slaid untuk perhimpunan" atau "Terjemah ke Bahasa Inggeris". Siap dalam kurang 1 minit.</span></div>
+  </div>
+</section>
+
 <!-- 10 M6 -->
 <section class="slide" data-sec="M6 · Selamat & beretika">
   <div class="body">
@@ -206,14 +219,14 @@ ul.ck li::before { content: "✓"; color: var(--gold-d); font-weight: 800; }
 <section class="slide" data-sec="Impak kepada sekolah">
   <div class="body">
     <h2>Apa maknanya untuk sekolah anda</h2>
-    <p class="lede">Satu kes panitia: 9–14 jam kerja menjadi kira-kira 2 jam. Untuk seluruh sekolah, kiraan berhemat:</p>
+    <p class="lede">Satu kes panitia: 11–17 jam kerja menjadi kira-kira 2 jam. Untuk seluruh sekolah, kiraan berhemat:</p>
     <div class="grid g64">
       <div class="card" style="gap:16px">
         <table class="cmp" style="margin-top:0; font-size:14px"><tr><th>Tugas panitia</th><th>Cara biasa</th><th>Dengan Claude</th></tr>
           <tr><td style="font-weight:600">Laporan postmortem + graf</td><td>4–6 jam</td><td><b>25 min</b></td></tr>
           <tr><td style="font-weight:600">Minit + OPR</td><td>2–3 jam</td><td><b>20 min</b></td></tr>
           <tr><td style="font-weight:600">RPH + soalan + JSU</td><td>2–3 jam</td><td><b>30 min</b></td></tr>
-          <tr class="hl"><td>Poster + infografik</td><td>1–2 jam</td><td><b>20 min</b></td></tr></table>
+          <tr class="hl"><td>Poster, infografik + slaid</td><td>3–5 jam</td><td><b>35 min</b></td></tr></table>
         <div class="calc" style="margin-top:auto"><div><span class="n" style="font-size:40px">40</span><span class="lb">guru dilatih</span></div><span class="op">×</span><div><span class="n" style="font-size:40px">2 jam</span><span class="lb">dijimatkan seminggu (anggaran rendah)</span></div><span class="op">=</span><div><span class="n" style="color:var(--gold-d); font-size:40px">80 jam</span><span class="lb">seminggu dikembalikan kepada PdP</span></div></div>
         <p style="font-size:14px; color:var(--muted)">Andaian: setiap guru jimat sekurang-kurangnya 2 jam seminggu pada kerja data dan dokumentasi. Survey menunjukkan 91% guru buat ≥5 jam seminggu kerja ini. Angka sebenar diukur melalui Log Jimat Masa selepas bengkel.</p>
       </div>
@@ -310,8 +323,8 @@ ul.ck li::before { content: "✓"; color: var(--gold-d); font-weight: 800; }
         <tr><td>0–3</td><td>Slaid 1–3: masalah masa guru (data survey). Tanya hadirin: "Berapa jam minggu lepas untuk postmortem?"</td><td>Slaid</td></tr>
         <tr class="hl"><td>3–9</td><td><b>Demo langsung M2:</b> muat naik CSV ke Claude, guna prompt A3 dari Kit. Tunjuk graf & dapatan keluar.</td><td>data-contoh-markah-PPT-Sejarah-T2.csv</td></tr>
         <tr class="hl"><td>9–13</td><td><b>Demo langsung M3:</b> tampal nota kasar, guna prompt B3. Minit rasmi keluar dalam 1 minit.</td><td>nota-kasar-mesyuarat-panitia.txt</td></tr>
-        <tr><td>13–16</td><td>Slaid 8–10: RPH, soalan, poster, infografik (hasil siap) + M6 keselamatan.</td><td>Slaid</td></tr>
-        <tr><td>16–20</td><td>Slaid 11–14: impak, program, pakej, langkah seterusnya. Edar kertas cadangan.</td><td>Kertas cadangan (cetak)</td></tr>
+        <tr><td>13–16</td><td>Slaid 8–11: RPH, soalan, poster, infografik, slaid (hasil siap) + M6 keselamatan.</td><td>Slaid</td></tr>
+        <tr><td>16–20</td><td>Slaid 12–15: impak, program, pakej, langkah seterusnya. Edar kertas cadangan.</td><td>Kertas cadangan (cetak)</td></tr>
       </table>
       <div class="card gold">
         <h3>Sebelum demo</h3>

@@ -121,6 +121,9 @@
 .gl { font-size: 8.6pt; color: var(--muted); margin-top: 2mm; }
 .blur { filter: blur(2.2px); white-space: nowrap; }
 .arrow { display: grid; place-items: center; font-size: 18pt; color: var(--gold-d); font-weight: 800; }
+.thg { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 5mm; }
+.th img { width: 100%; display: block; border-radius: 1.5mm; box-shadow: 0 1mm 3.5mm rgba(20,33,61,.18); border: 1px solid #E3E8F0; }
+.th b { display: block; font-size: 9pt; margin-top: 2mm; } .th span { font-size: 8pt; color: var(--muted); }
 .cb { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; font-size: 8.6pt; margin-top: 1mm; }
 .cb div { display: flex; gap: 2mm; } .cb div::before { content: ""; flex: none; width: 3.4mm; height: 3.4mm; border: 1.3px solid var(--gold-d); border-radius: .8mm; margin-top: .5mm; }
 </style></head>
@@ -132,7 +135,7 @@
   <div class="t">
     <div class="eyebrow">Contoh Hasil Bengkel</div>
     <h1>Satu Kes, <em>Enam Hasil</em></h1>
-    <p class="s">Apa yang cikgu boleh siapkan dengan Claude dalam satu hari bengkel.<br>Dari data markah mentah ke laporan, minit, RPH, poster dan infografik.</p>
+    <p class="s">Apa yang cikgu boleh siapkan dengan Claude dalam satu hari bengkel.<br>Dari data markah mentah ke laporan, minit, RPH, poster, infografik dan slaid.</p>
   </div>
   <div class="meta">
     <div>Modul<b>M1 hingga M6</b></div>
@@ -146,13 +149,13 @@
 <section class="page">
   <h1>Satu panitia, satu kes, enam hasil</h1>
   <p class="muted" style="margin-top:2mm">Semua contoh dalam dokumen ini datang daripada satu situasi sebenar yang biasa di sekolah: Panitia Sejarah Tingkatan 2 baru selesai Peperiksaan Pertengahan Tahun (PPT). Setiap modul bengkel menghasilkan satu dokumen yang terus menyambung kepada yang seterusnya.</p>
-  <div class="flow"><span>Data markah</span><i>→</i><span>Laporan postmortem</span><i>→</i><span>Minit & OPR</span><i>→</i><span>RPH & soalan</span><i>→</i><span>Poster & infografik</span><i>→</i><span>Semakan selamat</span></div>
+  <div class="flow"><span>Data markah</span><i>→</i><span>Laporan postmortem</span><i>→</i><span>Minit & OPR</span><i>→</i><span>RPH & soalan</span><i>→</i><span>Poster, infografik & slaid</span><i>→</i><span>Semakan selamat</span></div>
   <div class="ov">
     <div><b class="m">M1</b><h4>Prompt PAKAR</h4><p>Beza hasil antara prompt biasa dan prompt berstruktur. Templat peribadi untuk semua kerja seterusnya.</p></div>
     <div><b class="m">M2</b><h4>Laporan postmortem</h4><p>98 markah dari 3 kelas menjadi laporan 1 muka: jadual, 3 graf, 5 dapatan dan 3 intervensi.</p></div>
     <div><b class="m">M3</b><h4>Minit mesyuarat & OPR</h4><p>Nota kasar mesyuarat jadi minit rasmi. Nota program jadi One Page Report siap cetak.</p></div>
     <div><b class="m">M4</b><h4>RPH, soalan & JSU</h4><p>RPH untuk topik paling lemah, 10 soalan beraras dengan skema, dan Jadual Spesifikasi Ujian.</p></div>
-    <div><b class="m">M5</b><h4>Poster & infografik</h4><p>Poster program intervensi dan infografik keputusan untuk mesyuarat atau papan kenyataan.</p></div>
+    <div><b class="m">M5</b><h4>Poster, infografik & slaid</h4><p>Poster program, infografik keputusan dan 6 slaid pembentangan untuk mesyuarat kurikulum.</p></div>
     <div><b class="m">M6</b><h4>Data selamat & semak fakta</h4><p>Buang identiti murid sebelum muat naik. Tangkap kesilapan AI sebelum dokumen keluar.</p></div>
   </div>
   <h2><span class="n">⏱</span> Anggaran masa: cara biasa vs dengan Claude</h2>
@@ -162,8 +165,8 @@
     <tr><td>Minit mesyuarat (M3)</td><td>1–2 jam</td><td><b>10 minit</b></td><td>Beri nota kasar, sahkan keputusan & tindakan</td></tr>
     <tr><td>One Page Report (M3)</td><td>1 jam</td><td><b>10 minit</b></td><td>Beri nota program & gambar</td></tr>
     <tr><td>RPH + 10 soalan + JSU (M4)</td><td>2–3 jam</td><td><b>30 minit</b></td><td>Tetapkan topik, aras murid, semak fakta</td></tr>
-    <tr><td>Poster + infografik (M5)</td><td>1–2 jam</td><td><b>20 minit</b></td><td>Pilih mesej & warna, semak ejaan</td></tr>
-    <tr class="hl"><td><b>Jumlah</b></td><td><b>9–14 jam</b></td><td><b>±1.5–2 jam</b></td><td>Guru kekal sebagai penyemak akhir</td></tr>
+    <tr><td>Poster + infografik + 6 slaid (M5)</td><td>3–5 jam</td><td><b>35 minit</b></td><td>Pilih mesej & warna, semak ejaan</td></tr>
+    <tr class="hl"><td><b>Jumlah</b></td><td><b>11–17 jam</b></td><td><b>±2 jam</b></td><td>Guru kekal sebagai penyemak akhir</td></tr>
   </table>
   <div class="box" style="font-size:9pt">
     <b>Nota kejujuran:</b> semua dokumen di sini dijana dengan Claude menggunakan prompt dalam <i>Kit AI Guru</i>, kemudian disemak dan disusun untuk cetakan. Hasil sebenar setiap kali dijana akan berbeza sedikit. <b>Nama sekolah, nama guru, nama murid dan markah adalah rekaan.</b> Anggaran masa akan diukur semula semasa bengkel pilot.
@@ -494,6 +497,14 @@
       <div class="gl"><span>Sasaran seterusnya: tukar 12 gred E kepada D, dan 10 gred B kepada A</span></div>
     </div>
   </div>
+</section>
+
+<!-- M5 Slaid -->
+<section class="page">
+  <div class="strip"><span class="m">M5</span><span class="t">Slaid pembentangan untuk Mesyuarat Kurikulum</span><span class="time">±15 minit dengan Claude</span></div>
+  <p class="muted" style="font-size:9pt; margin-bottom:3mm">Laporan postmortem (M2) dan minit mesyuarat (M3) dilampirkan. Claude menyusun 6 slaid dengan satu mesej utama setiap slaid, graf sedia ada dan nota penyampai. Hasil penuh: fail <b>06b-Contoh-Hasil-M5-Slaid.pdf</b>.</p>
+  <div class="thg"><div class="th"><img src="../build/png6b/01.png"><b>Slaid 1 · Tajuk</b><span>Mesej utama terus pada slaid pertama.</span></div><div class="th"><img src="../build/png6b/02.png"><b>Slaid 2 · Keputusan keseluruhan</b><span>4 angka besar + taburan gred.</span></div><div class="th"><img src="../build/png6b/03.png"><b>Slaid 3 · Prestasi kelas</b><span>Graf daripada laporan M2, 3 poin.</span></div><div class="th"><img src="../build/png6b/04.png"><b>Slaid 4 · Punca utama</b><span>Satu topik lemah, satu mesej.</span></div><div class="th"><img src="../build/png6b/05.png"><b>Slaid 5 · Pelan tindakan</b><span>3 intervensi, pegawai & tarikh.</span></div><div class="th"><img src="../build/png6b/06.png"><b>Slaid 6 · Sasaran & sokongan</b><span>Jurang ETR + permohonan kepada pentadbir.</span></div></div>
+  <div class="prompt" style="margin-top:4mm"><b>P</b> Anda pakar pembentangan sekolah. <b>A</b> Sediakan 6 slaid sebagai Artifact. <b>K</b> Pembentangan analisis PPT Sejarah T2 kepada Mesyuarat Kurikulum, 7 minit, berdasarkan laporan & minit dilampirkan. <b>A</b> Satu mesej utama sebagai tajuk setiap slaid, maksimum 4 poin, guna graf sedia ada, slaid terakhir = permohonan kepada pentadbir. <b>R</b> Warna biru gelap & kuning, tiada teks kecil, tambah nota penyampai.</div>
 </section>
 
 <!-- M6 -->
