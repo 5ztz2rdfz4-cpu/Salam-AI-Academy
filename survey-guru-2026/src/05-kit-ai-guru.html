@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Kit AI Guru | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.page.flowp { padding-bottom: 20mm; }
+.sech { display: flex; gap: 4mm; align-items: center; background: var(--black); color: #EDEAE3; border-radius: 3mm; padding: 4mm 5mm; margin: 0 0 3.5mm; }
+.sech .sc { flex: none; width: 13mm; height: 13mm; border-radius: 2.5mm; background: var(--gold); color: var(--black); font-weight: 900; font-size: 20pt; display: grid; place-items: center; }
+.sech h2 { margin: 0; color: #fff; font-size: 14pt; }
+.sech p { margin: .8mm 0 0; color: #BDB7AA; font-size: 8.6pt; line-height: 1.4; }
+.sech .mod { margin-left: auto; flex: none; font-size: 8pt; font-weight: 700; color: var(--gold); border: 1px solid var(--gold); border-radius: 99px; padding: .6mm 3mm; }
+.card { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3mm 4mm 3.2mm; margin-bottom: 3mm; break-inside: avoid; }
+.ch { display: flex; align-items: center; gap: 2.5mm; margin-bottom: 2mm; }
+.ch .id { background: var(--gold-xl); border: 1px solid #EBD7A0; color: var(--gold-d); font-size: 8.4pt; padding: .3mm 2mm; border-radius: 1.2mm; }
+.ch h3 { margin: 0; font-size: 10.6pt; }
+.ch .sv { margin-left: auto; font-size: 7.8pt; color: var(--muted); white-space: nowrap; }
+.pr { background: #15130F; color: #EDEAE3; border-radius: 2mm; border-left: 3px solid var(--gold); padding: 2.6mm 3.4mm; font-family: "DejaVu Sans Mono", monospace; font-size: 7.9pt; line-height: 1.55; }
+.ph { color: var(--gold); }
+.tip { font-size: 8pt; color: var(--muted); margin-top: 1.6mm; }
+.how { display: grid; grid-template-columns: repeat(3,1fr); gap: 3.5mm; margin: 3mm 0; }
+.how div { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; font-size: 9pt; line-height: 1.45; }
+.how b.n { display: block; font-size: 22pt; color: var(--gold-d); line-height: 1; margin-bottom: 1.5mm; }
+.how h4 { font-size: 10.5pt; margin-bottom: 1mm; }
+.pakar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.4mm; margin: 2mm 0 3mm; }
+.pakar div { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3mm; font-size: 8.6pt; line-height: 1.4; }
+.pakar b { display: block; font-size: 20pt; color: var(--gold-d); line-height: 1; margin-bottom: 1mm; }
+.pakar i { font-style: normal; font-weight: 700; display: block; margin-bottom: 1mm; }
+.idx { display: grid; grid-template-columns: repeat(3,1fr); gap: 3mm; margin-top: 2mm; }
+.idx div { border-left: 3px solid var(--gold); padding: 1mm 0 1mm 3mm; font-size: 9pt; }
+.idx b { display: block; font-size: 10pt; }
+.fol { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5mm 5mm; }
+.fol div { border: 1px solid var(--line); border-radius: 2mm; padding: 2.6mm 3.2mm; font-size: 9pt; }
+.fol b { display: block; } .fol span { font-size: 8.2pt; color: var(--muted); }
+.log td { height: 9.5mm; }
+.cb { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 5mm; font-size: 9pt; }
+.cb div { display: flex; gap: 2mm; } .cb div::before { content: ""; flex: none; width: 3.4mm; height: 3.4mm; border: 1.3px solid var(--gold-d); border-radius: .8mm; margin-top: .6mm; }
+#flow { display: none; }
+.notes { border: 1px dashed #D8CFB8; border-radius: 2.5mm; padding: 3mm 4mm; background: repeating-linear-gradient(180deg, transparent 0 8.5mm, #ECE6D6 8.5mm calc(8.5mm + 1px)); background-position: 0 9mm; }
+.notes b { font-size: 9.5pt; display: block; } .notes span { font-size: 8pt; color: var(--muted); }
+</style></head>
+<body data-doc="Kit AI Guru · 40 Prompt Claude">
+
+<section class="page dcover">
+  <img class="logo" src="../assets/logo_t.png">
+  <div class="t">
+    <div class="eyebrow">Kit AI Guru · Edisi 1.0</div>
+    <h1><em>40 Prompt Claude</em><br>Siap Guna untuk Guru</h1>
+    <p class="s">Data & PBD · Laporan, OPR & minit · RPH, soalan & JSU<br>Poster & infografik · Komunikasi · Semak & selamat</p>
+  </div>
+  <div class="meta">
+    <div>Alat<b>Claude (versi percuma)</b></div>
+    <div>Format<b>Formula PAKAR</b></div>
+    <div>Untuk<b>Peserta bengkel</b></div>
+  </div>
+  <div class="bar"></div>
+</section>
+
+<section class="page">
+  <h1>Cara guna kit ini</h1>
+  <p class="muted" style="margin-top:2mm">Setiap prompt boleh disalin terus ke Claude. Tukar teks dalam <span style="color:var(--gold-d); font-weight:700">[kurungan emas]</span> dengan maklumat anda. Lebih tepat maklumat, lebih siap hasilnya.</p>
+  <div class="how">
+    <div><b class="n">1</b><h4>Daftar Claude</h4>Buka <b>claude.ai</b>, daftar dengan e-mel. Versi percuma cukup untuk semua prompt dalam kit ini. Ada had mesej setiap 5 jam dan mingguan, jadi gabungkan arahan dalam satu mesej.</div>
+    <div><b class="n">2</b><h4>Bina Projek "Pejabat Guru"</h4>Simpan arahan tetap dan templat sekolah dalam satu Projek (muka 3). Semua sembang dalam projek itu terus ikut format sekolah anda.</div>
+    <div><b class="n">3</b><h4>Salin, isi, semak</h4>Salin prompt, isi [kurungan], lampirkan fail jika perlu. Baca hasil, semak fakta dan kiraan (bahagian F), baru guna atau edar.</div>
+  </div>
+  <h2><span class="n">P</span> Formula PAKAR: asas semua prompt</h2>
+  <div class="pakar">
+    <div><b>P</b><i>Peranan</i>Siapa AI patut jadi. "Anda penganalisis data sekolah…"</div>
+    <div><b>A</b><i>Arahan</i>Satu tugas jelas. "Sediakan laporan postmortem…"</div>
+    <div><b>K</b><i>Konteks</i>Tingkatan, subjek, aras murid, data.</div>
+    <div><b>A</b><i>Acuan</i>Format hasil: jadual, 5 poin, 1 muka.</div>
+    <div><b>R</b><i>Rujukan & had</i>DSKP, format sekolah, panjang, larangan.</div>
+  </div>
+  <h2><span class="n">!</span> 5 peraturan emas</h2>
+  <ol>
+    <li><b>Tiada nama, No. KP atau gambar murid</b> dalam data yang dimuat naik. Guna ID murid.</li>
+    <li><b>Semak setiap fakta dan kiraan</b> sebelum dokumen keluar. AI boleh tersilap dengan yakin.</li>
+    <li><b>Satu mesej, arahan lengkap.</b> Jimat had mesej versi percuma.</li>
+    <li><b>Lampirkan contoh format sekolah</b> supaya hasil terus ikut templat.</li>
+    <li><b>Guru bertanggungjawab</b> atas dokumen akhir. AI menyediakan draf.</li>
+  </ol>
+  <h2><span class="n">≡</span> Kandungan</h2>
+  <div class="idx">
+    <div><b>A · Data, Markah & PBD</b>8 prompt · Modul M2</div>
+    <div><b>B · Laporan, OPR & Minit</b>8 prompt · Modul M3</div>
+    <div><b>C · RPH, Soalan & JSU</b>8 prompt · Modul M4</div>
+    <div><b>D · Poster, Infografik & Slaid</b>6 prompt · Modul M5</div>
+    <div><b>E · Komunikasi & Pentadbiran</b>6 prompt</div>
+    <div><b>F · Semak & Selamat</b>4 prompt · Modul M6</div>
+  </div>
+</section>
+
+<section class="page">
+  <h1>Projek "Pejabat Guru"</h1>
+  <p class="muted" style="margin-top:2mm">Projek dalam Claude menyimpan arahan dan fail rujukan yang dibaca dalam setiap sembang. Versi percuma membenarkan sehingga 5 Projek. Bina sekali, guna sepanjang tahun.</p>
+  <h2><span class="n">1</span> Cara bina (5 minit)</h2>
+  <ol>
+    <li>Di claude.ai, pilih <b>Projects → Create project</b>. Namakan "Pejabat Guru".</li>
+    <li>Salin <b>arahan projek</b> di bawah ke ruang <i>Instructions</i>. Isi [kurungan].</li>
+    <li>Muat naik fail rujukan ke <i>Project knowledge</i> (senarai di bawah).</li>
+    <li>Mulakan sembang baharu dalam projek setiap kali ada tugas.</li>
+  </ol>
+  <h2><span class="n">2</span> Arahan projek (salin & isi)</h2>
+  <div class="pr" style="font-size:8.4pt">Anda pembantu pentadbiran dan akademik untuk saya, <span class="ph">[jawatan, contoh: guru Sejarah & setiausaha panitia]</span> di <span class="ph">[jenis sekolah, contoh: SMK luar bandar]</span>. Saya mengajar <span class="ph">[subjek & tingkatan]</span>.<br><br>
+Peraturan tetap:<br>
+1. Tulis dalam Bahasa Melayu baku dan formal kecuali saya minta lain.<br>
+2. Ikut format dalam fail projek untuk OPR, minit mesyuarat, RPH dan surat.<br>
+3. Untuk data: tunjukkan cara kiraan; jangan teka nilai yang tiada.<br>
+4. Jika maklumat tidak cukup, tanya saya maksimum 3 soalan dahulu.<br>
+5. Jangan masukkan nama murid; guna ID yang saya beri.<br>
+6. Tandakan [?] pada fakta yang anda tidak pasti supaya saya semak.<br>
+7. Skala gred sekolah: <span class="ph">[A 80–100, B 65–79, C 50–64, D 40–49, E 0–39]</span>.</div>
+  <h2><span class="n">3</span> Fail rujukan yang disyorkan</h2>
+  <div class="cb">
+    <div>Templat OPR sekolah (satu contoh lengkap)</div>
+    <div>Contoh minit mesyuarat yang telah diluluskan</div>
+    <div>Format RPH sekolah</div>
+    <div>DSKP subjek yang diajar (PDF)</div>
+    <div>Kepala surat & format surat rasmi</div>
+    <div>Takwim sekolah tahun semasa</div>
+  </div>
+  <div class="box dark" style="margin-top:6mm; font-size:9.4pt"><b>Tip:</b> jangan muat naik dokumen sulit atau data murid ke Project knowledge. Simpan hanya templat dan dokumen umum. Data dimuat naik dalam sembang, selepas dibuang nama.</div>
+</section>
+
+<div id="flow"><div class="blk sech"><div class="sc">A</div><div><h2>Data, Markah & PBD</h2><p>Untuk fail markah, analisis peperiksaan, PBD dan intervensi. Muat naik fail Excel / CSV terus ke Claude. Gunakan ID murid sahaja.</p></div><span class="mod">Modul M2</span></div><div class="blk card"><div class="ch"><b class="id">A1</b><h3>Bersihkan &amp; tanpa-namakan data</h3><span class="sv">⏱ 10 min → 1 min</span></div>
+<div class="pr">Fail dilampirkan ialah senarai markah <span class="ph">[nama peperiksaan]</span> kelas <span class="ph">[kelas]</span>. Gantikan lajur nama dengan ID murid berformat <span class="ph">[2C-01, 2C-02...]</span>, buang lajur No. KP dan maklumat peribadi lain. Beri saya (1) fail baharu tanpa nama untuk dimuat turun dan (2) jadual padanan ID ↔ baris asal supaya saya simpan sendiri.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lebih selamat: buang nama dalam Excel dahulu, kemudian baru muat naik.</div></div><div class="blk card"><div class="ch"><b class="id">A2</b><h3>Analisis markah satu kelas</h3><span class="sv">⏱ 1 jam → 5 min</span></div>
+<div class="pr">Anda penganalisis data sekolah. Analisis markah <span class="ph">[subjek]</span> <span class="ph">[kelas]</span> dalam fail dilampirkan. Beri: purata, median, markah tertinggi &amp; terendah, % lulus (lulus ≥ <span class="ph">[40]</span>), taburan gred ikut skala <span class="ph">[A 80–100, B 65–79, C 50–64, D 40–49, E 0–39]</span> dan 3 graf. Tunjukkan cara kiraan supaya saya boleh semak.</div></div><div class="blk card"><div class="ch"><b class="id">A3</b><h3>Laporan postmortem penuh</h3><span class="sv">⏱ 4–6 jam → 25 min</span></div>
+<div class="pr">Sediakan laporan postmortem <span class="ph">[peperiksaan]</span> <span class="ph">[subjek]</span> <span class="ph">[tingkatan]</span> untuk <span class="ph">[bil.]</span> kelas. Data: markah setiap kelas (dilampirkan), TOV <span class="ph">[nilai]</span>, OTR <span class="ph">[nilai]</span>, ETR <span class="ph">[nilai]</span>. Format: jadual ringkasan setiap kelas (calon, purata, % lulus, beza OTR, bil. A, bil. gagal), 3 graf, 5 dapatan utama dan 3 cadangan intervensi. Bahasa Melayu formal, maksimum 1 muka surat.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 4 dalam Contoh Hasil Bengkel.</div></div><div class="blk card"><div class="ch"><b class="id">A4</b><h3>Analisis item &amp; topik lemah</h3><span class="sv">⏱ 2 jam → 10 min</span></div>
+<div class="pr">Fail dilampirkan mengandungi markah setiap soalan untuk <span class="ph">[bil.]</span> murid dan peta soalan ↔ topik. Kira % jawapan betul bagi setiap soalan dan setiap topik. Senaraikan 3 topik paling lemah, soalan yang paling ramai salah, dan kemungkinan punca salah faham. Beri graf bar mendatar dengan garis sasaran <span class="ph">[60%]</span>.</div></div><div class="blk card"><div class="ch"><b class="id">A5</b><h3>Murid perlu bimbingan + pelan intervensi</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Daripada data dilampirkan, senaraikan ID murid yang mendapat <span class="ph">[di bawah 40 / gred E]</span> dan murid &#x27;sempadan&#x27; (<span class="ph">[35–39]</span>). Kumpulkan mereka mengikut topik lemah yang sama. Cadangkan pelan intervensi 4 minggu: aktiviti setiap minggu, kekerapan, guru bertanggungjawab <span class="ph">[nama jawatan]</span> dan cara ukur kemajuan.</div></div><div class="blk card"><div class="ch"><b class="id">A6</b><h3>Ringkasan Tahap Penguasaan (TP) PBD</h3><span class="sv">⏱ 2 jam → 10 min</span></div>
+<div class="pr">Fail dilampirkan ialah rekod TP PBD <span class="ph">[subjek]</span> <span class="ph">[kelas]</span> untuk <span class="ph">[bil.]</span> standard pembelajaran. Kira bilangan dan % murid bagi TP1 hingga TP6 untuk setiap standard dan keseluruhan. Kenal pasti standard dengan paling ramai murid TP1–TP2. Beri jadual dan 1 graf bertindan. Tambah 3 cadangan tindakan guru.</div></div><div class="blk card"><div class="ch"><b class="id">A7</b><h3>Templat Sheets dengan formula</h3><span class="sv">⏱ Sekali buat, guna setiap peperiksaan</span></div>
+<div class="pr">Bina templat Google Sheets untuk analisis peperiksaan: lajur ID murid, kelas, markah. Beri formula untuk gred automatik ikut skala <span class="ph">[skala sekolah]</span>, purata kelas, % lulus, bilangan setiap gred dan senarai murid perlu bimbingan. Terangkan di sel mana setiap formula diletakkan, langkah demi langkah.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Templat ini dipakai semula; Claude hanya diperlukan sekali.</div></div><div class="blk card"><div class="ch"><b class="id">A8</b><h3>Banding prestasi antara peperiksaan</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bandingkan markah <span class="ph">[ujian 1]</span> dan <span class="ph">[ujian 2]</span> bagi murid yang sama (ID dalam kedua-dua fail). Kira perubahan purata setiap kelas, bilangan murid naik / turun gred, dan 10 murid dengan peningkatan terbesar serta 10 dengan penurunan terbesar (ID sahaja). Beri 1 graf garis purata kelas dan rumusan 5 poin.</div></div><div class="blk sech"><div class="sc">B</div><div><h2>Laporan, OPR, Minit & Surat</h2><p>Untuk dokumentasi program dan mesyuarat. Berikan nota kasar, tentatif atau gambar; Claude susun ikut format sekolah.</p></div><span class="mod">Modul M3</span></div><div class="blk card"><div class="ch"><b class="id">B1</b><h3>One Page Report (OPR)</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Anda setiausaha program sekolah. Sediakan One Page Report bagi program <span class="ph">[nama program]</span> berdasarkan nota dan gambar dilampirkan. Format: nama program, tarikh, tempat, sasaran, objektif (3), ringkasan aktiviti, impak (dengan angka jika ada), kekuatan, penambahbaikan, 4 kapsyen gambar, ruang &#x27;disediakan oleh&#x27; dan &#x27;disahkan oleh&#x27;. Maksimum 1 muka surat, Bahasa Melayu formal.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Simpan format OPR sekolah dalam Projek &#x27;Pejabat Guru&#x27; (muka 3).</div></div><div class="blk card"><div class="ch"><b class="id">B2</b><h3>Kertas kerja program</h3><span class="sv">⏱ 2–3 jam → 20 min</span></div>
+<div class="pr">Sediakan kertas kerja program <span class="ph">[nama program]</span> untuk <span class="ph">[sasaran, bilangan peserta]</span> pada <span class="ph">[tarikh]</span> di <span class="ph">[tempat]</span>. Kandungan: latar belakang, rasional, objektif, tentatif, senarai AJK (jawatan sahaja), anggaran perbelanjaan dalam jadual (jumlah tidak melebihi RM<span class="ph">[bajet]</span>), pengukuran impak dan penutup. Gaya bahasa kertas kerja sekolah.</div></div><div class="blk card"><div class="ch"><b class="id">B3</b><h3>Minit mesyuarat daripada nota kasar</h3><span class="sv">⏱ 1–2 jam → 10 min</span></div>
+<div class="pr">Tukarkan nota kasar mesyuarat dilampirkan kepada minit rasmi Mesyuarat <span class="ph">[nama]</span> Bil. <span class="ph">[x/tahun]</span>. Format: maklumat mesyuarat, kehadiran, dan jadual 3 lajur (bil., perkara &amp; perbincangan, keputusan / tindakan). Akhiri dengan jadual ringkasan tindakan (tindakan, pegawai, tarikh akhir). Jangan tambah maklumat yang tiada dalam nota; tandakan <span class="ph">[?]</span> jika tidak jelas.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 5.</div></div><div class="blk card"><div class="ch"><b class="id">B4</b><h3>Minit daripada transkrip mesyuarat</h3><span class="sv">⏱ 2 jam → 10 min</span></div>
+<div class="pr">Berikut transkrip mesyuarat <span class="ph">[nama]</span> (ditampal di bawah). Ringkaskan kepada minit rasmi: keputusan sahaja, bukan perbualan penuh. Untuk setiap agenda nyatakan keputusan, tindakan, pegawai dan tarikh akhir. Senaraikan juga perkara yang belum diputuskan untuk mesyuarat akan datang.</div></div><div class="blk card"><div class="ch"><b class="id">B5</b><h3>Laporan akhir program</h3><span class="sv">⏱ 3 jam → 20 min</span></div>
+<div class="pr">Sediakan laporan akhir program <span class="ph">[nama program]</span> menggunakan kertas kerja asal, OPR dan data penilaian peserta (dilampirkan). Bandingkan objektif dengan pencapaian sebenar dalam jadual, ringkaskan maklum balas peserta (5 tema utama), perbelanjaan sebenar berbanding bajet, dan 5 cadangan penambahbaikan.</div></div><div class="blk card"><div class="ch"><b class="id">B6</b><h3>Surat rasmi sekolah</h3><span class="sv">⏱ 30 min → 5 min</span></div>
+<div class="pr">Tulis surat rasmi daripada <span class="ph">[jawatan]</span> <span class="ph">[nama sekolah]</span> kepada <span class="ph">[penerima]</span> tentang <span class="ph">[tujuan]</span>. Sertakan rujukan <span class="ph">[no. rujukan]</span>, tarikh, perkara dalam huruf besar, 3–4 perenggan bernombor dan penutup rasmi. Nada sopan dan ringkas, Bahasa Melayu baku.</div></div><div class="blk card"><div class="ch"><b class="id">B7</b><h3>Ringkaskan pekeliling / dokumen panjang</h3><span class="sv">⏱ 45 min → 5 min</span></div>
+<div class="pr">Ringkaskan dokumen dilampirkan untuk guru <span class="ph">[peranan]</span>. Beri: 5 perkara utama, apa yang perlu guru buat dan bila (jadual tindakan + tarikh), serta perkara yang berubah berbanding amalan sebelum ini. Petik nombor halaman bagi setiap perkara supaya saya boleh semak.</div></div><div class="blk card"><div class="ch"><b class="id">B8</b><h3>Laporan tahunan panitia / unit</h3><span class="sv">⏱ 1 hari → 1 jam</span></div>
+<div class="pr">Sediakan draf laporan tahunan <span class="ph">[panitia / unit]</span> <span class="ph">[tahun]</span> daripada minit mesyuarat, OPR program dan data peperiksaan dilampirkan. Struktur: pengenalan, pencapaian akademik (jadual + 2 graf), program dilaksanakan (jadual), kekuatan, isu dan cabaran, pelan tahun hadapan. Maksimum <span class="ph">[6]</span> muka surat.</div></div><div class="blk sech"><div class="sc">C</div><div><h2>Bahan PdP, RPH, Soalan & JSU</h2><p>Untuk perancangan pengajaran dan pentaksiran. Sentiasa nyatakan tingkatan, topik, aras murid dan masa.</p></div><span class="mod">Modul M4</span></div><div class="blk card"><div class="ch"><b class="id">C1</b><h3>RPH ikut format sekolah</h3><span class="sv">⏱ 45 min → 10 min</span></div>
+<div class="pr">Anda guru <span class="ph">[subjek]</span> KSSM berpengalaman. Sediakan RPH <span class="ph">[masa]</span> minit untuk <span class="ph">[kelas]</span>, aras <span class="ph">[rendah / sederhana / tinggi]</span>, topik <span class="ph">[topik]</span>. Ikut format: SK, SP, objektif boleh diukur, kriteria kejayaan, set induksi, 3 langkah aktiviti berpusatkan murid, penutup, BBM, KBAT/i-Think, EMK dan pentaksiran. Rujuk DSKP <span class="ph">[subjek]</span> <span class="ph">[tingkatan]</span>. 1 muka surat.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 7. Semak kod SK/SP dengan DSKP.</div></div><div class="blk card"><div class="ch"><b class="id">C2</b><h3>Lembaran kerja 3 aras</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bina lembaran kerja topik <span class="ph">[topik]</span> untuk <span class="ph">[tingkatan]</span> dalam 3 versi: Asas (murid lemah, bahasa mudah, ada contoh jawapan), Sederhana, dan Cabaran (KBAT). Setiap versi 5 soalan, muat 1 muka A4, beri skema jawapan berasingan.</div></div><div class="blk card"><div class="ch"><b class="id">C3</b><h3>Soalan objektif + skema</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bina <span class="ph">[10]</span> soalan objektif aneka pilihan (A–D) topik <span class="ph">[topik]</span>, <span class="ph">[tingkatan]</span>, ikut nisbah aras <span class="ph">[rendah 50% : sederhana 30% : tinggi 20%]</span>. Labelkan aras setiap soalan. Semua pilihan jawapan munasabah (tiada pilihan mengarut). Beri skema jawapan dan sebab jawapan betul bagi setiap soalan.</div></div><div class="blk card"><div class="ch"><b class="id">C4</b><h3>Soalan KBAT + skema pemarkahan</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bina <span class="ph">[3]</span> soalan KBAT (menganalisis, menilai, mencipta) topik <span class="ph">[topik]</span> dengan rangsangan pendek (petikan, jadual atau situasi). Bagi setiap soalan beri skema pemarkahan terperinci: idea yang diterima, pecahan markah, dan contoh jawapan murid cemerlang.</div></div><div class="blk card"><div class="ch"><b class="id">C5</b><h3>Jadual Spesifikasi Ujian (JSU)</h3><span class="sv">⏱ 1 jam → 5 min</span></div>
+<div class="pr">Bina JSU untuk ujian <span class="ph">[subjek]</span> <span class="ph">[tingkatan]</span>, <span class="ph">[jumlah]</span> markah, <span class="ph">[masa]</span> minit, meliputi topik <span class="ph">[senarai topik]</span>. Agihkan soalan ikut aras <span class="ph">[R:S:T = 30:40:30]</span>. Beri jadual topik × aras dengan bilangan soalan dan markah, kemudian semak jumlah tepat <span class="ph">[jumlah]</span> markah.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 8.</div></div><div class="blk card"><div class="ch"><b class="id">C6</b><h3>Rubrik PBD TP1–TP6</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bina rubrik pentaksiran untuk tugasan <span class="ph">[tugasan]</span> <span class="ph">[subjek]</span> <span class="ph">[tingkatan]</span> berdasarkan standard pembelajaran <span class="ph">[SP]</span>. Huraikan tingkah laku murid yang jelas bagi TP1 hingga TP6, dalam jadual, ayat ringkas dan boleh diperhatikan. Tambah 1 contoh bukti bagi setiap TP.</div></div><div class="blk card"><div class="ch"><b class="id">C7</b><h3>Aktiviti PAK21 / permainan</h3><span class="sv">⏱ 30 min → 5 min</span></div>
+<div class="pr">Cadangkan 3 aktiviti PAK21 untuk topik <span class="ph">[topik]</span>, kelas <span class="ph">[bil.]</span> murid, <span class="ph">[masa]</span> minit, ruang <span class="ph">[kelas biasa / makmal]</span>. Untuk setiap aktiviti: nama, bahan, langkah demi langkah, peranan guru, cara menilai. Sekurang-kurangnya satu aktiviti tanpa peranti.</div></div><div class="blk card"><div class="ch"><b class="id">C8</b><h3>Nota ringkas &amp; peta minda</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Ringkaskan topik <span class="ph">[topik]</span> <span class="ph">[tingkatan]</span> kepada nota 1 muka untuk ulang kaji: 8–10 isi utama, 5 istilah penting dengan maksud, 3 kesilapan biasa murid, dan peta minda (i-Think <span class="ph">[jenis peta]</span>) dalam bentuk Artifact yang boleh dicetak.</div></div><div class="blk sech"><div class="sc">D</div><div><h2>Visual: Poster, Infografik & Slaid</h2><p>Gunakan ciri Artifacts dalam Claude untuk reka bentuk yang boleh dilihat terus, dicetak atau dimuat turun.</p></div><span class="mod">Modul M5</span></div><div class="blk card"><div class="ch"><b class="id">D1</b><h3>Poster program</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Reka poster A4 menegak sebagai Artifact untuk program <span class="ph">[nama program]</span>. Maklumat: tarikh <span class="ph">[tarikh]</span>, masa <span class="ph">[masa]</span>, tempat <span class="ph">[tempat]</span>, sasaran <span class="ph">[sasaran]</span>, 4 aktiviti utama dan cara daftar. Gaya <span class="ph">[elegan / ceria / tradisional]</span>, warna utama <span class="ph">[warna]</span>. Tajuk besar, mudah dibaca dari 3 meter, tiada teks terlalu kecil.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 9. Minta &#x27;versi lain&#x27; jika mahu pilihan.</div></div><div class="blk card"><div class="ch"><b class="id">D2</b><h3>Infografik daripada data</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Daripada laporan / data dilampirkan, reka infografik A4 sebagai Artifact untuk papan kenyataan. Tunjuk 3 angka utama dengan saiz besar, 1 graf perbandingan kelas, topik paling lemah, dan pelan tindakan 4 langkah. Gunakan maksimum 2 warna utama dan banyak ruang kosong.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 10.</div></div><div class="blk card"><div class="ch"><b class="id">D3</b><h3>Slaid pembentangan</h3><span class="sv">⏱ 2 jam → 15 min</span></div>
+<div class="pr">Sediakan <span class="ph">[8]</span> slaid untuk membentang <span class="ph">[tajuk]</span> kepada <span class="ph">[audiens]</span> dalam <span class="ph">[masa]</span> minit. Setiap slaid: 1 mesej utama sebagai tajuk, maksimum 4 poin pendek, cadangan visual atau graf. Tambah nota penyampai untuk setiap slaid. Buat sebagai Artifact slaid yang boleh dipaparkan.</div></div><div class="blk card"><div class="ch"><b class="id">D4</b><h3>Sijil penghargaan</h3><span class="sv">⏱ 30 min → 5 min</span></div>
+<div class="pr">Reka sijil penghargaan A4 melintang sebagai Artifact untuk <span class="ph">[program]</span>. Ruang: nama penerima, sebab penghargaan, tarikh, 2 tandatangan (<span class="ph">[jawatan 1]</span>, <span class="ph">[jawatan 2]</span>). Gaya rasmi dengan bingkai <span class="ph">[warna]</span>. Beri versi yang mudah saya ubah nama penerima.</div></div><div class="blk card"><div class="ch"><b class="id">D5</b><h3>Hebahan WhatsApp &amp; media sosial</h3><span class="sv">⏱ 20 min → 3 min</span></div>
+<div class="pr">Tulis 3 versi hebahan program <span class="ph">[nama program]</span> untuk kumpulan WhatsApp ibu bapa: pendek (3 baris), sederhana dan lengkap. Nada mesra tetapi profesional, emoji secara sederhana, maklumat penting (tarikh, masa, tempat, pautan <span class="ph">[pautan]</span>) dalam baris berasingan.</div></div><div class="blk card"><div class="ch"><b class="id">D6</b><h3>Bahan papan kenyataan kelas</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Reka 4 kad papan kenyataan kelas sebagai Artifact untuk <span class="ph">[tema, contoh: peraturan kelas / kata hikmat / istilah minggu ini]</span> bagi murid <span class="ph">[tingkatan]</span>. Saiz A5 setiap kad, ayat ringkas, ilustrasi ikon ringkas, sesuai dicetak warna atau hitam putih.</div></div><div class="blk sech"><div class="sc">E</div><div><h2>Komunikasi & Pentadbiran</h2><p>Untuk kerja harian yang memakan masa: mesej ibu bapa, komen prestasi, ucapan dan jadual.</p></div><span class="mod">Modul M3</span></div><div class="blk card"><div class="ch"><b class="id">E1</b><h3>Mesej kepada ibu bapa</h3><span class="sv">⏱ 20 min → 3 min</span></div>
+<div class="pr">Tulis mesej WhatsApp kepada ibu bapa murid <span class="ph">[kelas]</span> tentang <span class="ph">[perkara]</span>. Nada hormat dan positif, 5–7 baris, nyatakan apa yang ibu bapa perlu buat dan sebelum bila. Sediakan juga versi Bahasa Inggeris.</div></div><div class="blk card"><div class="ch"><b class="id">E2</b><h3>Komen prestasi murid</h3><span class="sv">⏱ 2 jam → 15 min</span></div>
+<div class="pr">Bina 3 komen prestasi untuk setiap kategori berikut: cemerlang, baik, sederhana, perlu bimbingan, bagi subjek <span class="ph">[subjek]</span>. Setiap komen 2 ayat: 1 kekuatan dan 1 langkah penambahbaikan yang spesifik. Elakkan ayat yang sama berulang. (Jangan masukkan nama murid; saya padankan sendiri.)</div></div><div class="blk card"><div class="ch"><b class="id">E3</b><h3>Teks ucapan majlis</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Tulis teks ucapan <span class="ph">[jawatan]</span> untuk <span class="ph">[majlis]</span> selama <span class="ph">[3]</span> minit. Struktur: salam dan penghargaan (senaraikan <span class="ph">[tetamu]</span>), 3 mesej utama tentang <span class="ph">[tema]</span>, penutup bersemangat. Bahasa Melayu formal tetapi mesra, boleh dibaca dengan lancar.</div></div><div class="blk card"><div class="ch"><b class="id">E4</b><h3>Balas e-mel / aduan secara profesional</h3><span class="sv">⏱ 30 min → 5 min</span></div>
+<div class="pr">Bantu saya membalas e-mel / mesej berikut (ditampal di bawah) daripada <span class="ph">[ibu bapa / pihak luar]</span>. Nada tenang, empati dan profesional. Akui kebimbangan mereka, jelaskan fakta <span class="ph">[fakta]</span>, nyatakan langkah seterusnya. Jangan buat janji yang di luar kuasa guru.</div></div><div class="blk card"><div class="ch"><b class="id">E5</b><h3>Jadual &amp; takwim program</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Susun takwim <span class="ph">[aktiviti / program]</span> untuk <span class="ph">[tempoh]</span> dengan <span class="ph">[bil.]</span> aktiviti, mengelakkan <span class="ph">[cuti, peperiksaan, tarikh dilampirkan]</span>. Beri jadual mingguan: tarikh, aktiviti, guru bertanggungjawab (jawatan), catatan. Tandakan pertembungan jika ada.</div></div><div class="blk card"><div class="ch"><b class="id">E6</b><h3>Soal selidik Google Form</h3><span class="sv">⏱ 1 jam → 10 min</span></div>
+<div class="pr">Bina soal selidik untuk menilai <span class="ph">[program]</span> dalam kalangan <span class="ph">[responden]</span>. 10 soalan: 6 skala 1–5, 2 pilihan, 2 terbuka. Soalan ringkas dan neutral (tidak memimpin). Beri dalam format yang mudah saya salin ke Google Form, dan cadangkan cara analisis hasilnya dengan Claude.</div></div><div class="blk sech"><div class="sc">F</div><div><h2>Semak, Selamat & Perbaiki</h2><p>Gunakan sebelum dokumen dihantar. AI boleh tersilap dengan yakin; guru penyemak akhir.</p></div><span class="mod">Modul M6</span></div><div class="blk card"><div class="ch"><b class="id">F1</b><h3>Semak fakta draf</h3><span class="sv">⏱ Wajib sebelum edar</span></div>
+<div class="pr">Senaraikan setiap fakta, tarikh, nama dan angka dalam draf di atas dalam jadual: kenyataan, tahap keyakinan anda (tinggi / sederhana / rendah), dan sumber yang patut saya semak (buku teks, DSKP, pekeliling). Tandakan mana-mana yang anda tidak pasti.</div><div class="tip"><b style="color:var(--gold-d)">Tip:</b> Lihat Contoh Hasil Bengkel, muka 11 (AI tersilap &#x27;6 Syahbandar&#x27;, guru betulkan kepada 4).</div></div><div class="blk card"><div class="ch"><b class="id">F2</b><h3>Semak kiraan</h3><span class="sv">⏱ Wajib untuk data</span></div>
+<div class="pr">Semak semula semua kiraan dalam laporan tadi. Untuk 3 kiraan utama (purata, % lulus, bilangan gred), tunjukkan langkah kiraan dan formula Sheets yang setara supaya saya boleh sahkan dengan fail asal.</div></div><div class="blk card"><div class="ch"><b class="id">F3</b><h3>Semak bahasa &amp; nada</h3><span class="sv">⏱ 15 min → 2 min</span></div>
+<div class="pr">Semak dokumen dilampirkan untuk ejaan, tatabahasa Bahasa Melayu baku dan nada dokumen rasmi sekolah. Tunjukkan pembetulan dalam jadual (asal → cadangan → sebab), kemudian beri versi akhir yang bersih.</div></div><div class="blk card"><div class="ch"><b class="id">F4</b><h3>Permudah untuk murid / ibu bapa</h3><span class="sv">⏱ 30 min → 3 min</span></div>
+<div class="pr">Tulis semula teks di atas untuk <span class="ph">[murid tingkatan x / ibu bapa]</span> : ayat pendek, perkataan mudah, kekalkan semua fakta penting. Tambah 3 soalan semakan kefahaman di hujung (untuk murid sahaja).</div></div></div>
+<div id="tail">
+<section class="page">
+  <h1>Ayat susulan yang menjimatkan masa</h1>
+  <p class="muted" style="margin-top:2mm">Hasil pertama jarang sempurna. Daripada menulis semula prompt, sambung dengan satu ayat ini.</p>
+  <div class="fol" style="margin-top:4mm"><div><b>"Tanya saya 3 soalan dahulu sebelum mula."</b><span>Bila tugas besar dan maklumat belum cukup.</span></div><div><b>"Tunjukkan cara kiraan supaya saya boleh semak."</b><span>Setiap kali melibatkan data.</span></div><div><b>"Ringkaskan kepada separuh, kekalkan isi penting."</b><span>OPR, minit, laporan terlalu panjang.</span></div><div><b>"Jadikan lebih formal / lebih mesra."</b><span>Laraskan nada untuk pembaca berbeza.</span></div><div><b>"Beri dalam jadual."</b><span>Bila banyak maklumat berulang.</span></div><div><b>"Beri 3 versi berbeza, saya pilih."</b><span>Tajuk, poster, ayat hebahan.</span></div><div><b>"Apa yang mungkin salah dalam jawapan anda?"</b><span>Minta Claude semak kerja sendiri.</span></div><div><b>"Ikut format dalam fail dilampirkan."</b><span>Pastikan hasil ikut templat sekolah.</span></div><div><b>"Tulis semula untuk murid aras rendah."</b><span>Bahan beraras.</span></div><div><b>"Teruskan dari soalan 6."</b><span>Bila jawapan terpotong.</span></div><div><b>"Jadikan Artifact yang boleh dicetak A4."</b><span>Poster, infografik, lembaran.</span></div><div><b>"Simpan gaya ini; guna untuk semua seterusnya."</b><span>Dalam Projek, untuk konsistensi.</span></div></div>
+  <h2><span class="n">✓</span> Senarai semak sebelum dokumen keluar</h2>
+  <div class="cb">
+    <div>Tiada nama, No. KP, alamat atau gambar murid</div>
+    <div>Fakta disemak dengan buku teks / DSKP</div>
+    <div>Kiraan disemak rawak dengan Sheets / Excel</div>
+    <div>Nada & bahasa sesuai dokumen rasmi</div>
+    <div>Tiada maklumat sulit sekolah</div>
+    <div>Dokumen dibaca penuh oleh guru</div>
+    <div>Ikut format & dasar sekolah</div>
+    <div>Guru bertanggungjawab penuh</div>
+  </div>
+</section>
+<section class="page">
+  <h1>Log jimat masa saya</h1>
+  <p class="muted" style="margin-top:2mm">Catat setiap tugas yang anda siapkan dengan Claude dalam 30 hari selepas bengkel. Kongsi dalam kumpulan sokongan WhatsApp: data ini membantu sekolah melihat impak sebenar.</p>
+  <table class="log" style="margin-top:4mm">
+    <tr><th style="width:24mm">Tarikh</th><th>Tugas</th><th style="width:20mm">Prompt</th><th style="width:24mm">Masa biasa</th><th style="width:24mm">Dengan Claude</th><th style="width:20mm">Jimat</th></tr>
+    <tr><td class="muted">contoh</td><td class="muted">Laporan postmortem PPT</td><td class="muted">A3</td><td class="muted">5 jam</td><td class="muted">30 min</td><td class="muted">4.5 jam</td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr class="hl"><td colspan="5"><b>Jumlah masa dijimatkan</b></td><td></td></tr>
+  </table>
+  <div class="box dark" style="margin-top:6mm; font-size:9.4pt"><b>Tahap seterusnya:</b> Claude Code untuk automasi kerja berulang (contoh: jana laporan postmortem semua kelas sekali gus). Ditawarkan dalam kelas lanjutan kumpulan kecil Salam AI Academy. Memerlukan langganan Claude berbayar.</div>
+</section>
+</div>
+
+<script>
+// Susun blok prompt ke dalam muka A4 secara automatik
+(function () {
+  const flow = document.getElementById('flow');
+  const tail = document.getElementById('tail');
+  const blocks = [...flow.children];
+  let page = null;
+  const mm = 3.7795;
+  const limit = () => page.getBoundingClientRect().top + (297 - 20) * mm;
+  function newPage() { page = document.createElement('section'); page.className = 'page flowp'; flow.parentNode.insertBefore(page, flow); }
+  newPage();
+  flow.style.display = 'block';
+  blocks.forEach((b, i) => {
+    // seksyen baru sentiasa mula di muka baru
+    if (b.classList.contains('sech') && page.children.length) newPage();
+    page.appendChild(b);
+    if (b.getBoundingClientRect().bottom > limit() && page.children.length > 1) {
+      newPage(); page.appendChild(b);
+    }
+  });
+  flow.remove();
+  // isi ruang kosong hujung seksyen dengan kotak nota
+  document.querySelectorAll('.page.flowp').forEach(pg => {
+    const lim = pg.getBoundingClientRect().top + (297 - 22) * mm;
+    const last = pg.lastElementChild.getBoundingClientRect().bottom;
+    const free = (lim - last) / mm;
+    if (free > 35) {
+      const n = document.createElement('div'); n.className = 'notes';
+      n.style.height = (free - 4) + 'mm';
+      n.innerHTML = '<b>Nota saya</b><span>Prompt yang saya ubah suai, hasil terbaik, idea untuk sekolah saya</span>';
+      pg.appendChild(n);
+    }
+  });
+  [...tail.children].forEach(c => tail.parentNode.insertBefore(c, tail)); tail.remove();
+})();
+</script>
+<script src="chrome.js"></script>
+</body></html>

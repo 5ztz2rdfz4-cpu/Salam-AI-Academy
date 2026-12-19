@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Slaid Demo Sekolah | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.shot { background: #fff; border-radius: 8px; box-shadow: 0 18px 40px rgba(40,30,5,.22), 0 2px 6px rgba(0,0,0,.08); overflow: hidden; }
+.shot img { display: block; width: 100%; }
+.crop { overflow: hidden; border-radius: 8px; box-shadow: 0 18px 40px rgba(40,30,5,.22), 0 2px 6px rgba(0,0,0,.08); background: #fff; position: relative; }
+.crop img { position: absolute; left: 0; width: 100%; }
+.crop::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 60px; background: linear-gradient(180deg, rgba(255,255,255,0), #fff); }
+.stack { position: relative; }
+.stack .crop { position: absolute; }
+.demo { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; flex: 1; min-height: 0; margin-top: 18px; }
+.demo .l { display: flex; flex-direction: column; gap: 16px; }
+.tm { display: flex; gap: 14px; }
+.tm div { flex: 1; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 12px 16px; }
+.tm div.g { background: var(--black); border-color: var(--black); color: #fff; }
+.tm b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
+.tm div.g b { color: var(--gold); }
+.tm span { font-size: 13px; color: var(--muted); } .tm div.g span { color: #BDB7AA; }
+.badge-m { display: inline-block; background: var(--black); color: var(--gold); font-weight: 800; font-size: 14px; padding: 4px 10px; border-radius: 6px; letter-spacing: .06em; margin-right: 10px; vertical-align: 6px; }
+ul.ck { list-style: none; font-size: 16px; line-height: 1.45; }
+ul.ck li { display: flex; gap: 10px; margin-bottom: 8px; }
+ul.ck li::before { content: "✓"; color: var(--gold-d); font-weight: 800; }
+.cap { font-size: 13px; color: var(--muted); margin-top: 8px; text-align: center; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; flex: 1; min-height: 0; margin-top: 18px; }
+.pair .p { display: flex; flex-direction: column; min-height: 0; }
+.pair .crop { flex: 1; }
+.pair h3 { font-size: 17px; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+.pair h3 span { margin-left: auto; font-size: 13px; color: var(--gold-d); background: var(--gold-xl); border: 1px solid #EBD7A0; padding: 3px 10px; border-radius: 99px; font-weight: 700; }
+.price { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; margin-top: 22px; }
+.price > div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; position: relative; }
+.price > div.rec { background: var(--black); color: #F3F1EC; border-color: var(--black); }
+.price .nm { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-d); font-weight: 800; }
+.price .rec .nm { color: var(--gold); }
+.price .pr { font-size: 46px; font-weight: 800; letter-spacing: -.03em; margin-top: 6px; }
+.price .pr small { font-size: 16px; font-weight: 500; color: var(--muted); }
+.price .rec .pr small { color: #BDB7AA; }
+.price .tt { font-size: 14px; color: var(--muted); } .price .rec .tt { color: #BDB7AA; }
+.price ul { margin: 14px 0 0 18px; font-size: 14.5px; line-height: 1.55; }
+.price .rec ul li::marker { color: var(--gold); }
+.price .flag { position: absolute; top: -12px; right: 18px; background: var(--gold); color: var(--black); font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: 99px; }
+.pilot { margin-top: 20px; background: var(--gold-xl); border: 1px solid #EBD7A0; border-radius: 14px; padding: 16px 22px; font-size: 16px; display: flex; gap: 18px; align-items: center; }
+.pilot b.big { font-size: 30px; font-weight: 800; white-space: nowrap; }
+.ag { display: grid; grid-template-columns: repeat(7,1fr); gap: 10px; margin-top: 18px; }
+.ag div { min-height: 190px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 12px; font-size: 13.5px; line-height: 1.35; }
+.ag b.m { display: inline-block; background: var(--black); color: var(--gold); font-size: 12px; padding: 2px 8px; border-radius: 5px; }
+.ag i { display: block; font-style: normal; color: var(--gold-d); font-weight: 700; font-size: 12.5px; margin: 8px 0 4px; }
+.ag div.core { background: var(--gold-xl); border-color: #EBD7A0; }
+.calc { display: flex; align-items: center; gap: 18px; font-size: 20px; margin-top: 8px; }
+.calc .n { font-size: 46px; font-weight: 800; letter-spacing: -.03em; }
+.calc .op { color: var(--gold-d); font-size: 32px; font-weight: 800; }
+.calc .lb { font-size: 13px; color: var(--muted); display: block; }
+.script td, .script th { font-size: 13px; }
+.qr { width: 150px; height: 150px; border: 2px dashed #CFC7B2; border-radius: 12px; display: grid; place-items: center; text-align: center; font-size: 13px; color: var(--muted); }
+.field { border-bottom: 1px solid #CFC7B2; padding: 10px 0 6px; font-size: 15px; color: var(--muted); }
+.field b { color: var(--ink); display: inline-block; width: 120px; }
+</style></head>
+<body>
+
+<!-- 1 COVER -->
+<section class="slide cover">
+  <div class="l">
+    <div class="eyebrow">Sesi demo · 20 minit</div>
+    <h1>AI untuk Guru:<br><em>Kerja Pantas,</em><br>Data Tepat</h1>
+    <p>Lihat bagaimana satu panitia menyiapkan laporan postmortem, minit, OPR, RPH dan poster dalam masa kurang 2 jam, menggunakan Claude.</p>
+    <div class="meta"><div><b>1 hari</b>bengkel amali</div><div><b>40</b>guru / sesi</div><div><b>7</b>modul</div></div>
+  </div>
+  <div class="r" style="position:relative; height:560px">
+    <div class="crop" style="position:absolute; width:300px; height:420px; left:10px; top:90px; transform:rotate(-6deg)"><img src="../build/png6/05.png" style="top:-60px"></div>
+    <div class="crop" style="position:absolute; width:300px; height:420px; left:250px; top:60px; transform:rotate(5deg)"><img src="../build/png6/09.png" style="top:0"></div>
+    <div class="crop" style="position:absolute; width:320px; height:450px; left:120px; top:40px; transform:rotate(-1deg)"><img src="../build/png6/04.png" style="top:-70px"></div>
+  </div>
+  <div class="bar"></div>
+</section>
+
+<!-- 2 MASALAH -->
+<section class="slide" data-sec="Masalah sebenar">
+  <div class="body">
+    <h2>Masa guru habis pada kerja selain mengajar</h2>
+    <p class="lede">Survey Salam AI Academy kepada 33 guru (Disember 2026).</p>
+    <div class="grid g46">
+      <div style="display:grid; grid-template-rows:1fr 1fr; gap:22px">
+        <div class="card kpi" style="justify-content:center"><div class="num">91<span>%</span></div><div class="lbl">buat ≥5 jam seminggu kerja selain mengajar</div><div class="sub">48% melebihi 11 jam seminggu</div></div>
+        <div class="card dark kpi" style="justify-content:center"><div class="num" style="color:#fff">45<span>%</span></div><div class="lbl" style="color:#F3F1EC">terbeban dengan analisis markah & key-in PBD</div><div class="sub" style="color:#BDB7AA">sama tinggi dengan fail, rekod & data murid</div></div>
+      </div>
+      <div class="card"><h3>Kerja yang paling membebankan guru <small>(boleh pilih lebih dari satu)</small></h3><img class="chart" src="../build/charts/beban.svg" style="margin-top:auto; margin-bottom:auto"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 AI -->
+<section class="slide" data-sec="Peluang">
+  <div class="body">
+    <h2>Guru sudah guna AI, tetapi belum mahir</h2>
+    <p class="lede">Masalahnya bukan minat. Guru perlukan cara yang tersusun, contoh sebenar dan templat yang terus boleh dipakai.</p>
+    <div class="grid g3">
+      <div class="card kpi"><div class="num">61<span>%</span></div><div class="lbl">guna AI setiap minggu</div><div class="sub">tetapi kebanyakannya untuk tugas ringkas</div><img class="chart" src="../build/charts/guna.svg" style="margin-top:auto"></div>
+      <div class="card kpi"><div class="num">27<span>%</span></div><div class="lbl">sangat yakin guna AI</div><div class="sub">purata keyakinan 3.8 / 5. Sasaran bengkel: 4.3</div><img class="chart" src="../build/charts/yakin.svg" style="margin-top:auto"></div>
+      <div class="card kpi"><div class="num" style="color:var(--gold-d)">12%</div><div class="lbl">pernah guna Claude</div><div class="sub">alat yang kuat untuk fail, data dan dokumen, tetapi belum dikenali guru</div><img class="chart" src="../build/charts/alat.svg" style="margin-top:auto"></div>
+    </div>
+    <div class="card gold" style="margin-top:22px; flex:none; flex-direction:row; align-items:center; gap:16px; font-size:17px"><span class="dot">!</span><span>94% guru berminat (Ya atau Mungkin) untuk menyertai bengkel AI. Format paling digemari: <b>bengkel di sekolah (58%)</b>.</span></div>
+  </div>
+</section>
+
+<!-- 4 CLAUDE -->
+<section class="slide" data-sec="Alat utama">
+  <div class="body">
+    <h2>Kenapa Claude?</h2>
+    <p class="lede">Versi percuma sudah cukup untuk semua kerja dalam bengkel. Guru tidak perlu bayar langganan.</p>
+    <div class="grid g4">
+      <div class="card"><div class="dot" style="width:40px;height:40px;font-size:18px;margin-bottom:14px">1</div><h3>Baca fail sebenar</h3><p style="font-size:15px; line-height:1.5; color:var(--muted)">Muat naik Excel, CSV, PDF atau gambar. Claude baca, kira dan lukis graf daripada data itu.</p><div class="prompt" style="margin-top:auto; font-size:12.5px; padding:12px 14px">Analisis markah dalam fail ini. Beri purata, % lulus & 3 graf.</div></div>
+      <div class="card"><div class="dot" style="width:40px;height:40px;font-size:18px;margin-bottom:14px">2</div><h3>Artifacts</h3><p style="font-size:15px; line-height:1.5; color:var(--muted)">Poster, infografik, slaid dan lembaran kerja dipaparkan terus, siap untuk dicetak atau dimuat turun.</p><div class="prompt" style="margin-top:auto; font-size:12.5px; padding:12px 14px">Reka poster A4 untuk Klinik Sejarah, warna maroon & emas.</div></div>
+      <div class="card"><div class="dot" style="width:40px;height:40px;font-size:18px;margin-bottom:14px">3</div><h3>Projects</h3><p style="font-size:15px; line-height:1.5; color:var(--muted)">Simpan format OPR, minit dan RPH sekolah sekali. Setiap kerja seterusnya terus ikut format itu.</p><div class="prompt" style="margin-top:auto; font-size:12.5px; padding:12px 14px">Ikut format OPR sekolah dalam fail projek.</div></div>
+      <div class="card"><div class="dot" style="width:40px;height:40px;font-size:18px;margin-bottom:14px">4</div><h3>Dokumen panjang</h3><p style="font-size:15px; line-height:1.5; color:var(--muted)">Ringkaskan pekeliling, susun minit daripada nota kasar, tulis laporan dalam Bahasa Melayu formal.</p><div class="prompt" style="margin-top:auto; font-size:12.5px; padding:12px 14px">Ringkaskan pekeliling ini: 5 perkara & tindakan guru.</div></div>
+    </div>
+    <div class="card dark" style="margin-top:22px; flex:none; flex-direction:row; gap:18px; align-items:center; font-size:16px"><b style="color:var(--gold); white-space:nowrap">Tahap 2 (pilihan):</b><span>Claude Code untuk automasi kerja berulang, contohnya jana laporan semua kelas sekali gus. Memerlukan langganan berbayar; diajar dalam kelas lanjutan.</span></div>
+  </div>
+</section>
+
+<!-- 5 PAKAR -->
+<section class="slide" data-sec="M1 · Formula PAKAR">
+  <div class="body">
+    <h2><span class="badge-m">M1</span>Satu ayat vs lima bahagian</h2>
+    <p class="lede">Rahsia hasil yang terus boleh dipakai: prompt berstruktur. Guru belajar Formula PAKAR dalam 45 minit pertama.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Prompt biasa <small>· hasil terlalu umum</small></h3>
+        <div class="prompt">buat rph sejarah tingkatan 2</div>
+        <ul style="margin:16px 0 0 20px; font-size:15.5px; line-height:1.7; color:var(--muted)"><li>Tiada SK / SP, objektif tidak boleh diukur</li><li>Tiada aras murid, masa atau BBM</li><li>Guru perlu tulis semula hampir semuanya</li></ul>
+        <div style="margin-top:auto; border:1px dashed #CFC7B2; border-radius:10px; padding:12px 14px; font-size:13.5px; color:var(--muted); line-height:1.5"><b style="color:var(--ink)">Hasil:</b> "Tajuk: Kerajaan Melayu. Objektif: Murid dapat memahami sejarah kerajaan Melayu. Aktiviti: Guru menerangkan, murid membaca buku teks..."</div></div>
+      <div class="card gold"><h3>Prompt PAKAR <small>· hampir siap guna</small></h3>
+        <div class="prompt" style="font-size:13px"><b>P</b> Anda guru Sejarah KSSM berpengalaman. <b>A</b> Sediakan RPH 60 minit. <b>K</b> Tingkatan 2, kelas sederhana, topik Faktor Kegemilangan Melaka (pencapaian 41%). <b>A</b> Ikut format RPH sekolah: SK, SP, objektif, kriteria kejayaan, 3 langkah, BBM, KBAT. <b>R</b> Ikut DSKP, aktiviti berpusatkan murid, 1 muka.</div>
+        <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:16px; text-align:center; font-size:12.5px">
+          <div><b style="font-size:26px; color:var(--gold-d); display:block">P</b>Peranan</div><div><b style="font-size:26px; color:var(--gold-d); display:block">A</b>Arahan</div><div><b style="font-size:26px; color:var(--gold-d); display:block">K</b>Konteks</div><div><b style="font-size:26px; color:var(--gold-d); display:block">A</b>Acuan</div><div><b style="font-size:26px; color:var(--gold-d); display:block">R</b>Rujukan</div>
+        </div>
+        <div style="margin-top:auto; background:#fff; border:1px solid #EBD7A0; border-radius:10px; padding:12px 14px; font-size:13.5px; line-height:1.5"><b>Hasil:</b> objektif boleh diukur, kriteria kejayaan, simulasi "Pasar Melaka" 20 minit untuk kelas sederhana, peta i-Think, kuiz penutup. Lihat RPH penuh pada slaid 8.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 M2 -->
+<section class="slide" data-sec="Demo 1 · Data ke laporan">
+  <div class="body">
+    <div class="demo">
+      <div class="l">
+        <h2><span class="badge-m">M2</span>98 markah mentah jadi laporan postmortem</h2>
+        <p class="lede" style="margin-top:0">Muat naik fail markah (ID murid sahaja). Claude kira purata, % lulus, taburan gred, banding TOV dan OTR, lukis 3 graf dan cadangkan intervensi.</p>
+        <div class="tm"><div><b>4–6 jam</b><span>cara biasa</span></div><div class="g"><b>±25 min</b><span>dengan Claude, termasuk semakan guru</span></div></div>
+        <ul class="ck"><li>Jadual ringkasan setiap kelas</li><li>3 graf siap tampal</li><li>5 dapatan + 3 cadangan intervensi</li><li>Templat Sheets untuk peperiksaan akan datang</li></ul>
+      </div>
+      <div class="crop" style="height:100%"><img src="../build/png6/04.png" style="top:-116px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 M3 -->
+<section class="slide" data-sec="Demo 2 · Minit & OPR">
+  <div class="body">
+    <h2><span class="badge-m">M3</span>Nota kasar jadi minit rasmi dan OPR siap cetak</h2>
+    <div class="pair">
+      <div class="p"><h3>Minit mesyuarat panitia <span>1–2 jam → 10 min</span></h3><div class="crop"><img src="../build/png6/05.png" style="top:-112px"></div></div>
+      <div class="p"><h3>One Page Report program <span>1 jam → 10 min</span></h3><div class="crop"><img src="../build/png6/06.png" style="top:-112px"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 M4 -->
+<section class="slide" data-sec="Demo 3 · PdP & pentaksiran">
+  <div class="body">
+    <h2><span class="badge-m">M4</span>RPH, 10 soalan beraras dan JSU untuk topik paling lemah</h2>
+    <div class="pair">
+      <div class="p"><h3>RPH 60 minit ikut format sekolah <span>±10 min</span></h3><div class="crop"><img src="../build/png6/07.png" style="top:-112px"></div></div>
+      <div class="p"><h3>Lembaran soalan + skema + JSU <span>±15 min</span></h3><div class="crop"><img src="../build/png6/08.png" style="top:-112px"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 M5 -->
+<section class="slide" data-sec="Demo 4 · Visual">
+  <div class="body">
+    <h2><span class="badge-m">M5</span>Poster program dan infografik keputusan</h2>
+    <div class="pair">
+      <div class="p"><h3>Poster Klinik Sejarah <span>±10 min</span></h3><div class="crop"><img src="../build/png6/09.png" style="top:-40px"></div></div>
+      <div class="p"><h3>Infografik untuk mesyuarat <span>±10 min</span></h3><div class="crop"><img src="../build/png6/10.png" style="top:-112px"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 M6 -->
+<section class="slide" data-sec="M6 · Selamat & beretika">
+  <div class="body">
+    <div class="demo">
+      <div class="l">
+        <h2><span class="badge-m">M6</span>Laju, tetapi selamat</h2>
+        <p class="lede" style="margin-top:0">55% guru bimbang tentang ketepatan dan privasi. Setiap modul dibina dengan tiga peraturan ini.</p>
+        <div class="insight" style="font-size:17px"><span class="dot">1</span><span><b>Tiada nama atau No. KP murid.</b> Data dimuat naik dengan ID sahaja. Senarai nama kekal dalam komputer guru.</span></div>
+        <div class="insight" style="font-size:17px"><span class="dot">2</span><span><b>Setiap fakta dan kiraan disemak.</b> Dalam contoh ini AI menulis "6 Syahbandar"; guru membetulkannya kepada 4.</span></div>
+        <div class="insight" style="font-size:17px"><span class="dot">3</span><span><b>Guru membuat keputusan.</b> AI menyediakan draf, guru bertanggungjawab atas dokumen akhir.</span></div>
+      </div>
+      <div class="crop" style="height:100%"><img src="../build/png6/11.png" style="top:-112px"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 IMPAK -->
+<section class="slide" data-sec="Impak kepada sekolah">
+  <div class="body">
+    <h2>Apa maknanya untuk sekolah anda</h2>
+    <p class="lede">Satu kes panitia: 9–14 jam kerja menjadi kira-kira 2 jam. Untuk seluruh sekolah, kiraan berhemat:</p>
+    <div class="grid g64">
+      <div class="card" style="gap:16px">
+        <table class="cmp" style="margin-top:0; font-size:14px"><tr><th>Tugas panitia</th><th>Cara biasa</th><th>Dengan Claude</th></tr>
+          <tr><td style="font-weight:600">Laporan postmortem + graf</td><td>4–6 jam</td><td><b>25 min</b></td></tr>
+          <tr><td style="font-weight:600">Minit + OPR</td><td>2–3 jam</td><td><b>20 min</b></td></tr>
+          <tr><td style="font-weight:600">RPH + soalan + JSU</td><td>2–3 jam</td><td><b>30 min</b></td></tr>
+          <tr class="hl"><td>Poster + infografik</td><td>1–2 jam</td><td><b>20 min</b></td></tr></table>
+        <div class="calc" style="margin-top:auto"><div><span class="n" style="font-size:40px">40</span><span class="lb">guru dilatih</span></div><span class="op">×</span><div><span class="n" style="font-size:40px">2 jam</span><span class="lb">dijimatkan seminggu (anggaran rendah)</span></div><span class="op">=</span><div><span class="n" style="color:var(--gold-d); font-size:40px">80 jam</span><span class="lb">seminggu dikembalikan kepada PdP</span></div></div>
+        <p style="font-size:14px; color:var(--muted)">Andaian: setiap guru jimat sekurang-kurangnya 2 jam seminggu pada kerja data dan dokumentasi. Survey menunjukkan 91% guru buat ≥5 jam seminggu kerja ini. Angka sebenar diukur melalui Log Jimat Masa selepas bengkel.</p>
+      </div>
+      <div class="card dark" style="justify-content:center">
+        <h3>Sekolah juga dapat</h3>
+        <div class="insight" style="font-size:15.5px"><span class="dot">✓</span><span>Laporan & OPR yang <b>seragam format</b> merentas panitia</span></div>
+        <div class="insight" style="font-size:15.5px"><span class="dot">✓</span><span>Analisis data yang lebih pantas untuk <b>intervensi awal</b></span></div>
+        <div class="insight" style="font-size:15.5px"><span class="dot">✓</span><span>Amalan AI yang <b>selamat & beretika</b> di seluruh sekolah</span></div>
+        <div class="insight" style="font-size:15.5px"><span class="dot">✓</span><span>Laporan impak bengkel untuk <b>rekod LADAP</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 PROGRAM -->
+<section class="slide" data-sec="Program bengkel">
+  <div class="body">
+    <h2>Satu hari, tujuh modul, setiap modul satu hasil kerja</h2>
+    <p class="lede">70% amali. Guru bawa komputer riba, pulang dengan dokumen sebenar yang sudah siap.</p>
+    <div class="ag">
+      <div><b class="m">M1</b><i>45 min</i>Asas Claude & Formula PAKAR<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">Templat prompt peribadi</b></span></div>
+      <div class="core"><b class="m">M2</b><i>90 min · teras</i>Data, PBD & postmortem<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">Laporan postmortem + 3 graf</b></span></div>
+      <div class="core"><b class="m">M3</b><i>75 min · teras</i>Laporan, OPR & minit<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">1 OPR + templat minit</b></span></div>
+      <div><b class="m">M4</b><i>60 min</i>RPH, soalan & JSU<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">RPH + 10 soalan + JSU</b></span></div>
+      <div><b class="m">M5</b><i>45 min</i>Poster, infografik & slaid<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">1 poster + 5 slaid</b></span></div>
+      <div><b class="m">M6</b><i>30 min</i>Etika, privasi & semak fakta<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">Senarai semak AI selamat</b></span></div>
+      <div><b class="m">M7</b><i>45 min</i>Projek amali: satu tugas siap<span style="display:block; margin-top:10px; padding-top:8px; border-top:1px dashed #D8CFB8; font-size:12.5px; color:var(--muted)">Hasil: <b style="color:var(--ink)">1 tugas sebenar siap</b></span></div>
+    </div>
+    <div class="grid g4" style="margin-top:22px; flex:none">
+      <div class="card gold"><h3>Kit AI Guru</h3><p style="font-size:14.5px; line-height:1.5">40 prompt Claude siap guna, format PAKAR, untuk setiap peserta.</p></div>
+      <div class="card gold"><h3>Templat sekolah</h3><p style="font-size:14.5px; line-height:1.5">Templat Sheets analisis markah, OPR dan minit dalam Projek Claude.</p></div>
+      <div class="card gold"><h3>Sokongan 30 hari</h3><p style="font-size:14.5px; line-height:1.5">Kumpulan WhatsApp untuk soalan selepas bengkel (Pakej Penuh & Premium).</p></div>
+      <div class="card gold"><h3>Laporan impak</h3><p style="font-size:14.5px; line-height:1.5">Ujian pra & pasca keyakinan guru, dan jam dijimatkan, untuk pentadbir.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 PAKEJ -->
+<section class="slide" data-sec="Pakej & yuran">
+  <div class="body">
+    <h2>Pakej bengkel</h2>
+    <p class="lede">Dikira seorang guru, dibayar oleh sekolah. Satu sesi sehingga 40 guru. Yuran minimum RM2,000 sesekolah.</p>
+    <div class="price">
+      <div><div class="nm">Asas</div><div class="pr">RM60 <small>/ guru</small></div><div class="tt">RM2,400 untuk 40 guru</div><ul><li>Separuh hari (4 jam)</li><li>Modul M1, M2, M3, M6, M7</li><li>Kit AI Guru (PDF) & sijil</li></ul></div>
+      <div class="rec"><span class="flag">DISYORKAN</span><div class="nm">Penuh</div><div class="pr">RM75 <small>/ guru</small></div><div class="tt">RM3,000 untuk 40 guru</div><ul><li>1 hari penuh, M1–M7</li><li>Kit AI Guru + templat sekolah</li><li>Sokongan WhatsApp 30 hari</li><li>Laporan impak kepada pentadbir</li></ul></div>
+      <div><div class="nm">Premium</div><div class="pr">RM90 <small>/ guru</small></div><div class="tt">RM3,600 untuk 40 guru</div><ul><li>Semua dalam Pakej Penuh</li><li>Sesi susulan 2.5 jam (30 hari kemudian)</li><li>Demo automasi Claude Code</li><li>Templat khas format sekolah</li></ul></div>
+    </div>
+    <div class="pilot"><b class="big">RM2,000</b><span><b>Tawaran pilot untuk 3 sekolah pertama:</b> Pakej Penuh untuk sehingga 40 guru pada harga tetap (jimat RM1,000). Sebagai balasan, sekolah membenarkan testimoni dan dapatan impak digunakan (tanpa nama guru atau murid).</span></div>
+    <div class="grid g3" style="flex:none; margin-top:18px">
+      <div class="card" style="flex-direction:row; gap:14px; align-items:center"><b style="font-size:28px; white-space:nowrap">±RM11.50</b><span style="font-size:14px; color:var(--muted)">sejam seorang guru untuk Pakej Penuh (6.5 jam kandungan)</span></div>
+      <div class="card" style="flex-direction:row; gap:14px; align-items:center"><b style="font-size:28px; white-space:nowrap">RM0</b><span style="font-size:14px; color:var(--muted)">kos perisian. Semua modul guna Claude versi percuma</span></div>
+      <div class="card" style="flex-direction:row; gap:14px; align-items:center"><b style="font-size:28px; white-space:nowrap">50%</b><span style="font-size:14px; color:var(--muted)">deposit semasa sahkan tarikh, baki selepas bengkel</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 NEXT -->
+<section class="slide" data-sec="Langkah seterusnya">
+  <div class="body">
+    <h2>Tiga langkah untuk mula</h2>
+    <div class="grid" style="grid-template-columns:1.4fr 1fr">
+      <div style="display:flex; flex-direction:column; gap:16px">
+        <div class="card" style="flex-direction:row; gap:18px; align-items:center"><span class="dot" style="width:44px;height:44px;font-size:20px">1</span><div><h3 style="margin:0">Pilih tarikh & pakej</h3><span style="color:var(--muted); font-size:15px">Sesuai sebagai sesi LADAP / latihan dalaman. Kami ikut takwim sekolah.</span></div></div>
+        <div class="card" style="flex-direction:row; gap:18px; align-items:center"><span class="dot" style="width:44px;height:44px;font-size:20px">2</span><div><h3 style="margin:0">Sahkan peserta & bilik</h3><span style="color:var(--muted); font-size:15px">Sehingga 40 guru, bilik dengan projektor dan Wi-Fi. Panduan daftar Claude dihantar seminggu awal.</span></div></div>
+        <div class="card" style="flex-direction:row; gap:18px; align-items:center"><span class="dot" style="width:44px;height:44px;font-size:20px">3</span><div><h3 style="margin:0">Bengkel & laporan impak</h3><span style="color:var(--muted); font-size:15px">Guru pulang dengan dokumen siap. Pentadbir terima laporan impak dalam 2 minggu.</span></div></div>
+        <div class="card gold" style="flex:1"><h3>Soalan lazim</h3>
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:18px; font-size:14px; line-height:1.45">
+            <div><b>Guru perlu bayar Claude?</b><br><span style="color:var(--muted)">Tidak. Semua modul guna versi percuma.</span></div>
+            <div><b>Data murid selamat?</b><br><span style="color:var(--muted)">Ya. Bengkel guna data contoh; guru diajar guna ID sahaja.</span></div>
+            <div><b>Guru kurang mahir IT?</b><br><span style="color:var(--muted)">Bermula dari asas, 70% amali dengan bimbingan 1:20.</span></div>
+          </div></div>
+      </div>
+      <div class="card dark" style="gap:6px">
+        <h3>Hubungi Salam AI Academy</h3>
+        <div class="field" style="border-color:#3A352B"><b style="color:#fff">Nama</b></div>
+        <div class="field" style="border-color:#3A352B"><b style="color:#fff">WhatsApp</b></div>
+        <div class="field" style="border-color:#3A352B"><b style="color:#fff">E-mel</b></div>
+        <div style="display:flex; gap:18px; align-items:center; margin-top:auto">
+          <div class="qr" style="border-color:#5A5243; color:#9F998C">Kod QR<br>tempahan</div>
+          <img src="../assets/logo_t.png" style="width:170px">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 SKRIP (untuk penyampai) -->
+<section class="slide" data-sec="Untuk penyampai sahaja · jangan paparkan">
+  <div class="body">
+    <h2>Skrip demo langsung 20 minit</h2>
+    <div class="grid g64" style="margin-top:16px">
+      <table class="cmp script" style="margin-top:0">
+        <tr><th style="width:80px">Minit</th><th>Apa ditunjukkan</th><th style="width:220px">Bahan</th></tr>
+        <tr><td>0–3</td><td>Slaid 1–3: masalah masa guru (data survey). Tanya hadirin: "Berapa jam minggu lepas untuk postmortem?"</td><td>Slaid</td></tr>
+        <tr class="hl"><td>3–9</td><td><b>Demo langsung M2:</b> muat naik CSV ke Claude, guna prompt A3 dari Kit. Tunjuk graf & dapatan keluar.</td><td>data-contoh-markah-PPT-Sejarah-T2.csv</td></tr>
+        <tr class="hl"><td>9–13</td><td><b>Demo langsung M3:</b> tampal nota kasar, guna prompt B3. Minit rasmi keluar dalam 1 minit.</td><td>nota-kasar-mesyuarat-panitia.txt</td></tr>
+        <tr><td>13–16</td><td>Slaid 8–10: RPH, soalan, poster, infografik (hasil siap) + M6 keselamatan.</td><td>Slaid</td></tr>
+        <tr><td>16–20</td><td>Slaid 11–14: impak, program, pakej, langkah seterusnya. Edar kertas cadangan.</td><td>Kertas cadangan (cetak)</td></tr>
+      </table>
+      <div class="card gold">
+        <h3>Sebelum demo</h3>
+        <ul class="ck" style="font-size:14.5px"><li>Log masuk Claude di komputer riba; uji sekali pagi itu</li><li>Projek "Pejabat Guru" sudah ada format minit</li><li>Hotspot telefon sebagai sandaran internet</li><li>Jika internet gagal: tunjuk PDF Contoh Hasil Bengkel</li><li>Hasil langsung akan berbeza sedikit daripada slaid; itu normal, tekankan semakan guru</li><li>Bawa 5 salinan kertas cadangan untuk pentadbir</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>

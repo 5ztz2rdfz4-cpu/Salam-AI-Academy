@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Contoh Hasil Bengkel M1–M6 | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.strip { display: flex; align-items: center; gap: 3mm; margin: -4mm 0 4mm; }
+.strip .m { background: var(--black); color: var(--gold); font-weight: 800; font-size: 9pt; padding: 1mm 3mm; border-radius: 1.5mm; letter-spacing: .06em; }
+.strip .t { font-weight: 700; font-size: 10.5pt; }
+.strip .time { margin-left: auto; font-size: 8.4pt; color: var(--gold-d); font-weight: 700; background: var(--gold-xl); border: 1px solid #EBD7A0; padding: 1mm 3mm; border-radius: 99px; }
+.doc { border: 1px solid #DCD5C3; border-radius: 2mm; padding: 6mm 7mm; box-shadow: 0 1.5mm 5mm rgba(60,45,10,.10); font-size: 9.2pt; line-height: 1.45; height: 236mm; position: relative; overflow: hidden; }
+.lh { display: flex; align-items: center; gap: 3.5mm; border-bottom: 2px solid var(--ink); padding-bottom: 2.6mm; margin-bottom: 3.5mm; }
+.crest { width: 12mm; height: 12mm; border-radius: 50%; border: 1.4px solid var(--ink); display: grid; place-items: center; font-size: 6.4pt; font-weight: 800; letter-spacing: .04em; flex: none; }
+.lh .s { font-weight: 800; font-size: 10pt; letter-spacing: .04em; }
+.lh .p { font-size: 8pt; color: var(--muted); }
+.lh .r { margin-left: auto; text-align: right; font-size: 7.6pt; color: var(--muted); line-height: 1.35; }
+.dt { font-size: 13pt; font-weight: 800; letter-spacing: -.01em; line-height: 1.2; }
+.ds { font-size: 8.6pt; color: var(--muted); margin: .8mm 0 3mm; }
+.sh { font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; font-weight: 800; color: var(--gold-d); margin: 3.2mm 0 1.4mm; }
+.mk { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.2mm; }
+.mk div { border: 1px solid var(--line); border-radius: 2mm; padding: 2mm 2.6mm; }
+.mk b { display: block; font-size: 15pt; font-weight: 800; line-height: 1.05; }
+.mk b small { font-size: 9pt; font-weight: 700; color: var(--gold-d); }
+.mk span { font-size: 7.4pt; color: var(--muted); line-height: 1.25; display: block; margin-top: .6mm; }
+.mk div.k { background: var(--black); border-color: var(--black); color: #fff; } .mk div.k span { color: #BDB7AA; } .mk div.k b small { color: var(--gold); }
+.row { display: grid; gap: 4mm; }
+.doc table { font-size: 8.4pt; margin: 1mm 0 0; }
+.doc th { font-size: 7.4pt; padding: 1.5mm 2mm; }
+.doc td { padding: 1.3mm 2mm; }
+.doc td.n, .doc th.n { text-align: right; }
+.bad { color: #A23B1C; font-weight: 700; } .good { color: #3F6B21; font-weight: 700; }
+.pts { margin: 0; padding: 0; list-style: none; counter-reset: p; }
+.pts li { counter-increment: p; position: relative; padding-left: 6mm; margin-bottom: 1.3mm; }
+.pts li::before { content: counter(p); position: absolute; left: 0; top: .2mm; width: 4.2mm; height: 4.2mm; border-radius: 50%; background: var(--gold); color: var(--black); font-weight: 800; font-size: 6.8pt; display: grid; place-items: center; }
+.sign { position: absolute; left: 7mm; right: 7mm; bottom: 8mm; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; font-size: 8pt; color: var(--muted); }
+.sign div { border-top: 1px solid #BFB8A6; padding-top: 1.4mm; }
+.sign b { color: var(--ink); display: block; }
+.ai { position: absolute; right: 7mm; bottom: 2.2mm; font-size: 6.8pt; color: var(--muted); border: 1px dashed #CFC7B2; padding: .6mm 2mm; border-radius: 99px; }
+.note { font-size: 7.8pt; color: var(--muted); margin-top: 2mm; }
+.tbl-plain td { border-bottom: 1px solid var(--line); }
+.photo { border-radius: 1.5mm; background: linear-gradient(135deg, #EFE8D6, #E2D7BC); position: relative; display: grid; place-items: center; color: #8C7F5E; font-size: 7.4pt; text-align: center; }
+.photo::before { content: ""; position: absolute; inset: 0; border-radius: 1.5mm; background: repeating-linear-gradient(45deg, transparent 0 6px, rgba(255,255,255,.35) 6px 7px); }
+.photo span { position: relative; padding: 0 2mm; }
+.cmp2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.side { border: 1px solid var(--line); border-radius: 2.5mm; padding: 4mm; display: flex; flex-direction: column; }
+.side.win { border: 1.6px solid var(--gold); background: linear-gradient(180deg, #FFFDF7, #FBF4E0); }
+.side h4 { font-size: 10pt; display: flex; align-items: center; gap: 2mm; }
+.side h4 i { font-style: normal; font-size: 7.4pt; padding: .5mm 2mm; border-radius: 99px; background: #ECE8DF; color: var(--muted); }
+.side.win h4 i { background: var(--gold); color: var(--black); }
+.out { background: #fff; border: 1px solid var(--line); border-radius: 2mm; padding: 3mm; font-size: 8.2pt; line-height: 1.45; margin-top: 2mm; flex: 1; }
+.out p { margin-bottom: 1.4mm; }
+.chk { list-style: none; margin: 2mm 0 0; padding: 0; font-size: 8.4pt; }
+.chk li { display: flex; gap: 2mm; margin-bottom: 1mm; }
+.chk li b { width: 4mm; flex: none; }
+.doc .prompt { font-size: 7.9pt; line-height: 1.5; padding: 2.6mm 3.2mm; margin: 2mm 0 0; }
+.ph { color: var(--gold); }
+.lv { display: inline-block; font-size: 6.8pt; font-weight: 800; padding: .2mm 1.6mm; border-radius: 1mm; margin-left: 1.5mm; vertical-align: 1px; }
+.lv.R { background: #ECE8DF; color: var(--muted); } .lv.S { background: var(--gold-l); color: var(--gold-d); } .lv.T { background: var(--black); color: var(--gold); }
+.q { margin-bottom: 1.5mm; } .q .opt { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3mm; margin: .4mm 0 0 4mm; color: #3B3830; font-size: 8pt; line-height: 1.35; }
+.ov { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm; margin-top: 3mm; }
+.ov div { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3.2mm 3.6mm; position: relative; }
+.ov div b.m { position: absolute; right: 3mm; top: 3mm; font-size: 7.6pt; background: var(--black); color: var(--gold); padding: .3mm 1.8mm; border-radius: 1mm; }
+.ov div h4 { font-size: 10pt; margin-bottom: 1mm; padding-right: 9mm; }
+.ov div p { font-size: 8.4pt; color: var(--muted); line-height: 1.4; margin: 0; }
+.flow { display: flex; align-items: center; gap: 1.2mm; margin: 3mm 0; font-size: 7.6pt; font-weight: 700; flex-wrap: nowrap; }
+.flow span { background: var(--gold-xl); border: 1px solid #EBD7A0; border-radius: 99px; padding: .8mm 2.2mm; white-space: nowrap; }
+.flow i { color: var(--gold-d); font-style: normal; }
+/* poster */
+.poster { padding: 0; background: #2A0E14; color: #F7EBDD; }
+.poster .pin { position: absolute; inset: 9mm; border: 1px solid rgba(233,196,106,.55); border-radius: 2mm; }
+.poster .pin2 { position: absolute; inset: 11mm; border: 3px double rgba(233,196,106,.35); border-radius: 1mm; }
+.poster .content { position: absolute; inset: 0; padding: 22mm 20mm; display: flex; flex-direction: column; }
+.poster .eb { color: #E9C46A; letter-spacing: .32em; font-size: 9pt; font-weight: 700; text-align: center; }
+.poster h1 { font-size: 54pt; line-height: .95; text-align: center; color: #fff; margin-top: 5mm; letter-spacing: -.01em; font-weight: 900; }
+.poster h1 em { display: block; font-style: normal; color: #E9C46A; font-size: 23pt; letter-spacing: .06em; margin-top: 3mm; font-weight: 700; }
+.poster .lead { text-align: center; font-size: 11.5pt; color: #E8D9C6; margin: 5mm auto 0; max-width: 140mm; line-height: 1.5; }
+.poster .art { margin: 8mm auto 2mm; width: 165mm; }
+.poster .feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 6mm; }
+.poster .feat div { border: 1px solid rgba(233,196,106,.4); border-radius: 2mm; padding: 3.5mm 3mm; text-align: center; font-size: 8.6pt; line-height: 1.35; background: rgba(255,255,255,.03); }
+.poster .feat b { display: block; color: #E9C46A; font-size: 17pt; line-height: 1; margin-bottom: 1.5mm; }
+.poster .when { display: grid; grid-template-columns: 1fr 1fr 1fr; margin-top: 6mm; border-top: 1px solid rgba(233,196,106,.4); border-bottom: 1px solid rgba(233,196,106,.4); }
+.poster .when div { padding: 3.5mm 2mm; text-align: center; font-size: 8.4pt; color: #D9C9B3; letter-spacing: .08em; text-transform: uppercase; }
+.poster .when div + div { border-left: 1px solid rgba(233,196,106,.25); }
+.poster .when b { display: block; color: #fff; font-size: 12pt; letter-spacing: 0; text-transform: none; margin-top: 1mm; }
+.poster .why { display: grid; grid-template-columns: repeat(3,1fr); gap: 6mm; margin-top: 7mm; font-size: 9pt; color: #D9C9B3; line-height: 1.45; text-align: center; }
+.poster .why b { display: block; color: #fff; font-size: 12pt; margin-bottom: 1.2mm; }
+.poster .why b::before { content: "✦"; display: block; color: #E9C46A; font-size: 10pt; margin-bottom: 1mm; }
+.poster .cta { margin: auto auto 0; background: #E9C46A; color: #2A0E14; font-weight: 800; font-size: 12pt; padding: 3mm 9mm; border-radius: 99px; }
+.poster .foot { text-align: center; font-size: 7.6pt; color: #B79F86; margin-top: 4mm; }
+.badge { position: absolute; right: 12mm; bottom: 12.5mm; font-size: 6.6pt; color: #B79F86; display: flex; align-items: center; gap: 1.5mm; }
+.badge img { height: 5mm; }
+/* infografik */
+.info { padding: 0; background: var(--paper); }
+.info .in { position: absolute; inset: 0; padding: 30mm 16mm 18mm; }
+.info .hero { background: var(--black); color: #F3F1EC; border-radius: 3mm; padding: 7mm 8mm; display: grid; grid-template-columns: 1fr 44mm; gap: 6mm; align-items: center; }
+.info .hero .eb { color: var(--gold); font-size: 8pt; letter-spacing: .2em; font-weight: 700; text-transform: uppercase; }
+.info .hero h2 { margin: 2mm 0 0; font-size: 21pt; line-height: 1.1; color: #fff; display: block; }
+.info .hero p { color: #BDB7AA; font-size: 9pt; margin-top: 2.5mm; }
+.info .dn { position: relative; width: 44mm; height: 44mm; }
+.info .dn img { width: 100%; }
+.info .dn div { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; line-height: 1; }
+.info .dn b { font-size: 22pt; color: #fff; display: block; } .info .dn span { font-size: 7.4pt; color: #BDB7AA; }
+.big3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3.5mm; margin-top: 4mm; }
+.big3 div { background: #fff; border: 1px solid var(--line); border-radius: 3mm; padding: 4mm; }
+.big3 b { font-size: 24pt; font-weight: 800; line-height: 1; display: block; letter-spacing: -.02em; }
+.big3 b small { font-size: 11pt; color: var(--gold-d); }
+.big3 span { font-size: 8.4pt; color: var(--muted); display: block; margin-top: 1.5mm; line-height: 1.35; }
+.cls { margin-top: 4mm; background: #fff; border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm; }
+.cls h4, .wk h4 { font-size: 10pt; margin-bottom: 2.5mm; }
+.bar { display: grid; grid-template-columns: 26mm 1fr 14mm; align-items: center; gap: 3mm; font-size: 8.8pt; margin-bottom: 2.2mm; }
+.bar .tr { height: 6mm; background: #EFEBE2; border-radius: 1.5mm; position: relative; }
+.bar .fl { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 1.5mm; background: var(--gold); }
+.bar .tg { position: absolute; top: -1mm; bottom: -1mm; width: 0; border-left: 2px solid var(--ink); }
+.bar b { text-align: right; }
+.wk { margin-top: 4mm; display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; }
+.wk > div { background: #fff; border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm; }
+.wk > div.d { background: var(--gold-xl); border-color: #EBD7A0; }
+.step { display: flex; gap: 2.5mm; font-size: 8.8pt; margin-bottom: 2mm; line-height: 1.4; }
+.step i { flex: none; font-style: normal; width: 5mm; height: 5mm; border-radius: 50%; background: var(--black); color: var(--gold); font-weight: 800; font-size: 7.4pt; display: grid; place-items: center; }
+.gb { display: flex; gap: 2px; height: 10mm; border-radius: 2mm; overflow: hidden; font-size: 8.4pt; font-weight: 800; }
+.gb div { display: grid; place-items: center; color: var(--ink); white-space: nowrap; }
+.gl { font-size: 8.6pt; color: var(--muted); margin-top: 2mm; }
+.blur { filter: blur(2.2px); white-space: nowrap; }
+.arrow { display: grid; place-items: center; font-size: 18pt; color: var(--gold-d); font-weight: 800; }
+.cb { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5mm 5mm; font-size: 8.6pt; margin-top: 1mm; }
+.cb div { display: flex; gap: 2mm; } .cb div::before { content: ""; flex: none; width: 3.4mm; height: 3.4mm; border: 1.3px solid var(--gold-d); border-radius: .8mm; margin-top: .5mm; }
+</style></head>
+<body data-doc="Contoh Hasil Bengkel · M1–M6">
+
+<!-- COVER -->
+<section class="page dcover">
+  <img class="logo" src="../assets/logo_t.png">
+  <div class="t">
+    <div class="eyebrow">Contoh Hasil Bengkel</div>
+    <h1>Satu Kes, <em>Enam Hasil</em></h1>
+    <p class="s">Apa yang cikgu boleh siapkan dengan Claude dalam satu hari bengkel.<br>Dari data markah mentah ke laporan, minit, RPH, poster dan infografik.</p>
+  </div>
+  <div class="meta">
+    <div>Modul<b>M1 hingga M6</b></div>
+    <div>Alat<b>Claude (versi percuma)</b></div>
+    <div>Kes contoh<b>Panitia Sejarah T2</b></div>
+  </div>
+  <div class="bar"></div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="page">
+  <h1>Satu panitia, satu kes, enam hasil</h1>
+  <p class="muted" style="margin-top:2mm">Semua contoh dalam dokumen ini datang daripada satu situasi sebenar yang biasa di sekolah: Panitia Sejarah Tingkatan 2 baru selesai Peperiksaan Pertengahan Tahun (PPT). Setiap modul bengkel menghasilkan satu dokumen yang terus menyambung kepada yang seterusnya.</p>
+  <div class="flow"><span>Data markah</span><i>→</i><span>Laporan postmortem</span><i>→</i><span>Minit & OPR</span><i>→</i><span>RPH & soalan</span><i>→</i><span>Poster & infografik</span><i>→</i><span>Semakan selamat</span></div>
+  <div class="ov">
+    <div><b class="m">M1</b><h4>Prompt PAKAR</h4><p>Beza hasil antara prompt biasa dan prompt berstruktur. Templat peribadi untuk semua kerja seterusnya.</p></div>
+    <div><b class="m">M2</b><h4>Laporan postmortem</h4><p>98 markah dari 3 kelas menjadi laporan 1 muka: jadual, 3 graf, 5 dapatan dan 3 intervensi.</p></div>
+    <div><b class="m">M3</b><h4>Minit mesyuarat & OPR</h4><p>Nota kasar mesyuarat jadi minit rasmi. Nota program jadi One Page Report siap cetak.</p></div>
+    <div><b class="m">M4</b><h4>RPH, soalan & JSU</h4><p>RPH untuk topik paling lemah, 10 soalan beraras dengan skema, dan Jadual Spesifikasi Ujian.</p></div>
+    <div><b class="m">M5</b><h4>Poster & infografik</h4><p>Poster program intervensi dan infografik keputusan untuk mesyuarat atau papan kenyataan.</p></div>
+    <div><b class="m">M6</b><h4>Data selamat & semak fakta</h4><p>Buang identiti murid sebelum muat naik. Tangkap kesilapan AI sebelum dokumen keluar.</p></div>
+  </div>
+  <h2><span class="n">⏱</span> Anggaran masa: cara biasa vs dengan Claude</h2>
+  <table>
+    <tr><th>Tugas</th><th>Cara biasa</th><th>Dengan Claude</th><th>Peranan guru</th></tr>
+    <tr><td>Laporan postmortem + 3 graf (M2)</td><td>4–6 jam</td><td><b>20–30 minit</b></td><td>Sediakan data tanpa nama, semak kiraan rawak</td></tr>
+    <tr><td>Minit mesyuarat (M3)</td><td>1–2 jam</td><td><b>10 minit</b></td><td>Beri nota kasar, sahkan keputusan & tindakan</td></tr>
+    <tr><td>One Page Report (M3)</td><td>1 jam</td><td><b>10 minit</b></td><td>Beri nota program & gambar</td></tr>
+    <tr><td>RPH + 10 soalan + JSU (M4)</td><td>2–3 jam</td><td><b>30 minit</b></td><td>Tetapkan topik, aras murid, semak fakta</td></tr>
+    <tr><td>Poster + infografik (M5)</td><td>1–2 jam</td><td><b>20 minit</b></td><td>Pilih mesej & warna, semak ejaan</td></tr>
+    <tr class="hl"><td><b>Jumlah</b></td><td><b>9–14 jam</b></td><td><b>±1.5–2 jam</b></td><td>Guru kekal sebagai penyemak akhir</td></tr>
+  </table>
+  <div class="box" style="font-size:9pt">
+    <b>Nota kejujuran:</b> semua dokumen di sini dijana dengan Claude menggunakan prompt dalam <i>Kit AI Guru</i>, kemudian disemak dan disusun untuk cetakan. Hasil sebenar setiap kali dijana akan berbeza sedikit. <b>Nama sekolah, nama guru, nama murid dan markah adalah rekaan.</b> Anggaran masa akan diukur semula semasa bengkel pilot.
+  </div>
+</section>
+
+<!-- M1 -->
+<section class="page">
+  <div class="strip"><span class="m">M1</span><span class="t">Formula PAKAR: prompt biasa vs prompt berstruktur</span><span class="time">Beza: 1 ayat vs 5 bahagian</span></div>
+  <div class="doc" style="height:auto">
+    <div class="cmp2">
+      <div class="side">
+        <h4><i>SEBELUM</i> Prompt biasa</h4>
+        <div class="prompt">buat rph sejarah tingkatan 2</div>
+        <div class="out">
+          <p><b>Rancangan Pengajaran Harian: Sejarah</b></p>
+          <p>Tajuk: Kerajaan Melayu<br>Objektif: Murid dapat memahami sejarah kerajaan Melayu.</p>
+          <p>Aktiviti: 1. Guru menerangkan tajuk. 2. Murid membaca buku teks. 3. Murid menjawab soalan.</p>
+          <p>Penilaian: Soalan lisan.</p>
+          <p class="muted" style="font-size:7.6pt">(hasil sebenar daripada prompt 1 ayat, diringkaskan)</p>
+        </div>
+        <ul class="chk">
+          <li><b class="bad">✗</b> Topik terlalu umum, tiada Standard Kandungan / Pembelajaran</li>
+          <li><b class="bad">✗</b> Objektif tidak boleh diukur</li>
+          <li><b class="bad">✗</b> Tiada aras murid, masa atau BBM</li>
+          <li><b class="bad">✗</b> Guru perlu tulis semula hampir semuanya</li>
+        </ul>
+      </div>
+      <div class="side win">
+        <h4><i>SELEPAS</i> Prompt PAKAR</h4>
+        <div class="prompt"><b>P</b> Anda guru Sejarah KSSM berpengalaman. <b>A</b> Sediakan RPH 60 minit. <b>K</b> Tingkatan 2, kelas sederhana (purata PPT 46%), topik Faktor Kegemilangan Melaka, pencapaian topik ini 41%. <b>A</b> Ikut format RPH sekolah: SK, SP, objektif boleh diukur, kriteria kejayaan, set induksi, 3 langkah, penutup, BBM, KBAT. <b>R</b> Ikut DSKP Sejarah T2, aktiviti berpusatkan murid, 1 muka sahaja.</div>
+        <div class="out">
+          <p><b>Objektif:</b> Pada akhir PdP, murid dapat (1) menyatakan 3 faktor geografi kemajuan pelabuhan Melaka, (2) menghuraikan peranan 4 Syahbandar dan Undang-undang Laut Melaka.</p>
+          <p><b>Kriteria kejayaan:</b> Murid boleh melengkapkan peta i-Think dengan 6 faktor dan menjawab 2 daripada 3 soalan struktur dengan betul.</p>
+          <p><b>Langkah 2 (20 min):</b> Simulasi "Pasar Melaka": 4 kumpulan menjadi pedagang Gujerat, China, Jawa dan Arab; Syahbandar mengurus cukai...</p>
+        </div>
+        <ul class="chk">
+          <li><b class="good">✓</b> Tepat pada topik paling lemah (data M2)</li>
+          <li><b class="good">✓</b> Objektif & kriteria kejayaan boleh diukur</li>
+          <li><b class="good">✓</b> Aktiviti ikut aras kelas sederhana</li>
+          <li><b class="good">✓</b> Hampir siap guna: guru semak & laras</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sh">Templat prompt peribadi (hasil M1)</div>
+    <div class="prompt"><b>P</b> Anda <span class="ph">[peranan: guru / penganalisis data / setiausaha mesyuarat]</span>. <b>A</b> <span class="ph">[kata kerja + tugas: Sediakan / Analisis / Ringkaskan]</span>. <b>K</b> <span class="ph">[tingkatan, subjek, aras murid, data atau nota dilampirkan]</span>. <b>A</b> <span class="ph">[format: jadual, 5 poin, 1 muka, ikut templat dilampirkan]</span>. <b>R</b> <span class="ph">[rujukan DSKP / format sekolah, bahasa, panjang, perkara yang dilarang]</span>.</div>
+    <div class="sh">4 ayat susulan yang paling berguna</div>
+    <div class="row" style="grid-template-columns:1fr 1fr; gap:2mm 5mm; font-size:8.6pt">
+      <div><b>"Tanya saya 3 soalan dahulu sebelum mula."</b> <span class="muted">Claude kumpul maklumat yang tertinggal.</span></div>
+      <div><b>"Ringkaskan kepada separuh, kekalkan isi."</b> <span class="muted">Untuk OPR dan minit.</span></div>
+      <div><b>"Tunjukkan cara kiraan supaya saya boleh semak."</b> <span class="muted">Wajib untuk data.</span></div>
+      <div><b>"Tulis semula untuk murid aras rendah."</b> <span class="muted">Untuk lembaran kerja beraras.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- M2 -->
+<section class="page">
+  <div class="strip"><span class="m">M2</span><span class="t">Laporan postmortem daripada fail markah mentah</span><span class="time">±25 minit dengan Claude</span></div>
+  <div class="doc">
+    <div class="lh"><div class="crest">SMK</div><div><div class="s">SMK CONTOH</div><div class="p">Panitia Sejarah · Laporan Postmortem</div></div><div class="r">Dijana dengan Claude<br>Disemak oleh guru</div></div>
+    <div class="dt">Laporan Postmortem PPT 2026: Sejarah Tingkatan 2</div>
+    <div class="ds">Peperiksaan Pertengahan Tahun · 3 kelas · 98 calon · Skala gred: A 80–100, B 65–79, C 50–64, D 40–49, E 0–39 (gagal)</div>
+    <div class="mk">
+      <div class="k"><b>57.6<small>%</small></b><span>Purata keseluruhan</span></div>
+      <div><b>+4.5</b><span>Mata berbanding TOV (53.1%)</span></div>
+      <div><b>88<small>%</small></b><span>Lulus (86 / 98 calon)</span></div>
+      <div><b>4<small>%</small></b><span>Gred A (4 calon)</span></div>
+      <div><b class="bad">12</b><span>Murid perlu bimbingan (gred E)</span></div>
+    </div>
+    <div class="row" style="grid-template-columns:1.55fr 1fr; margin-top:3mm">
+      <div><div class="sh">Graf 1 · Purata kelas: TOV, OTR & keputusan</div><img class="chart" style="height:44mm; width:auto; margin:auto" src="../build/sample/purata.svg"></div>
+      <div><div class="sh">Graf 2 · Taburan gred (98 calon)</div><img class="chart" style="height:44mm; width:auto; margin:auto" src="../build/sample/gred.svg"></div>
+    </div>
+    <table>
+      <tr><th>Kelas</th><th class="n">Calon</th><th class="n">TOV</th><th class="n">OTR</th><th class="n">Keputusan</th><th class="n">Beza OTR</th><th class="n">% Lulus</th><th class="n">A</th><th class="n">E</th><th class="n">ETR</th></tr>
+      <tr><td>2 Arif</td><td class="n">34</td><td class="n">61.2</td><td class="n">65.0</td><td class="n"><b>66.6</b></td><td class="n good">+1.6</td><td class="n">100</td><td class="n">1</td><td class="n">0</td><td class="n">70</td></tr>
+      <tr><td>2 Bestari</td><td class="n">33</td><td class="n">52.4</td><td class="n">57.0</td><td class="n"><b>59.4</b></td><td class="n good">+2.4</td><td class="n">100</td><td class="n">3</td><td class="n">0</td><td class="n">62</td></tr>
+      <tr class="hl"><td>2 Cemerlang</td><td class="n">31</td><td class="n">44.9</td><td class="n">50.0</td><td class="n"><b>45.9</b></td><td class="n bad">−4.1</td><td class="n">61</td><td class="n">0</td><td class="n">12</td><td class="n">55</td></tr>
+      <tr><td><b>Jumlah</b></td><td class="n"><b>98</b></td><td class="n">53.1</td><td class="n">—</td><td class="n"><b>57.6</b></td><td class="n">—</td><td class="n"><b>88</b></td><td class="n"><b>4</b></td><td class="n"><b>12</b></td><td class="n">—</td></tr>
+    </table>
+    <div class="row" style="grid-template-columns:1.05fr 1fr; margin-top:0">
+      <div><div class="sh">Graf 3 · Analisis item mengikut topik (% jawapan betul)</div><img class="chart" src="../build/sample/topik.svg"></div>
+      <div><div class="sh">5 dapatan utama</div>
+        <ol class="pts" style="font-size:8.4pt">
+          <li>Purata naik <b>4.5 mata</b> berbanding TOV. Dua kelas melepasi OTR.</li>
+          <li><b>2 Cemerlang 4.1 mata di bawah OTR</b>; semua 12 murid gred E dari kelas ini (39% kelas).</li>
+          <li>Hanya <b>4 calon (4%) gred A</b>. 31 calon gred B ialah sasaran pengayaan.</li>
+          <li>Topik paling lemah: <b>Faktor Kegemilangan Melaka (41%)</b>, jauh di bawah sasaran 60%.</li>
+          <li>Hubungan luar & perdagangan (58%) hampir sasaran: perlu latihan soalan KBAT.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="box" style="margin:1.5mm 0 0; padding:2.2mm 3.5mm; font-size:8.2pt; line-height:1.4">
+      <b>Cadangan intervensi:</b> (1) <b>Klinik Sejarah</b> 4 minggu untuk 12 murid gred E, 2 sesi seminggu. (2) <b>Ajar semula</b> topik Faktor Kegemilangan Melaka di semua kelas dengan peta i-Think dan simulasi. (3) Kumpulan <b>"Sasar A"</b> untuk calon gred B atas: latihan esei KBAT mingguan.
+    </div>
+  </div>
+</section>
+
+<!-- M3 minit -->
+<section class="page">
+  <div class="strip"><span class="m">M3</span><span class="t">Minit mesyuarat daripada nota kasar</span><span class="time">±10 minit dengan Claude</span></div>
+  <div class="doc">
+    <span class="ai">Dijana dengan Claude · disahkan pengerusi</span>
+    <div class="lh"><div class="crest">SMK</div><div><div class="s">SMK CONTOH</div><div class="p">Panitia Sejarah</div></div><div class="r">Rujukan: PS/SEJ/2026/03<br>Sulit: Untuk edaran dalaman</div></div>
+    <div class="dt">Minit Mesyuarat Panitia Sejarah Bil. 3/2026</div>
+    <table class="tbl-plain" style="margin-top:2mm">
+      <tr><td style="width:24mm" class="muted">Tarikh</td><td>Rabu, 3 Jun 2026</td><td style="width:20mm" class="muted">Masa</td><td>2.30 – 3.45 petang</td></tr>
+      <tr><td class="muted">Tempat</td><td>Bilik Mesyuarat Akademik</td><td class="muted">Pengerusi</td><td>Pn. Nur Aina (Ketua Panitia)</td></tr>
+      <tr><td class="muted">Hadir</td><td colspan="3">Pn. Nur Aina, En. Hafiz, Pn. Mei Ling, En. Kumar, Cik Farah (5 orang). Tidak hadir: Tiada.</td></tr>
+    </table>
+    <table style="margin-top:3mm">
+      <tr><th style="width:8mm">Bil.</th><th>Perkara & perbincangan</th><th style="width:42mm">Keputusan / tindakan</th></tr>
+      <tr><td>1</td><td><b>Ucapan pengerusi.</b> Pengerusi mengucapkan terima kasih atas komitmen guru sepanjang PPT dan mengingatkan sasaran ETR panitia bagi akhir tahun.</td><td>Makluman</td></tr>
+      <tr><td>2</td><td><b>Pengesahan minit Bil. 2/2026.</b> Minit dicadangkan oleh En. Hafiz dan disokong oleh Cik Farah tanpa pindaan.</td><td>Disahkan</td></tr>
+      <tr><td>3</td><td><b>Perkara berbangkit.</b> Bekalan buku latihan tambahan T2 telah diterima (3.1). Jadual bilik Sejarah dikemas kini (3.2).</td><td>Selesai</td></tr>
+      <tr><td>4</td><td><b>Analisis PPT Sejarah T2.</b> En. Hafiz membentangkan laporan postmortem: purata 57.6%, naik 4.5 mata daripada TOV. 2 Arif dan 2 Bestari melepasi OTR. 2 Cemerlang 4.1 mata di bawah OTR dengan 12 murid gred E. Topik paling lemah ialah Faktor Kegemilangan Melaka (41%).</td><td>Laporan diterima. Dibentang kepada PK Pentadbiran sebelum <b>10 Jun</b><br><i class="muted">Tindakan: En. Hafiz</i></td></tr>
+      <tr><td>5</td><td><b>Program intervensi.</b> Mesyuarat bersetuju melaksanakan (a) Klinik Sejarah untuk 12 murid gred E, setiap Selasa & Khamis, 9 Jun – 2 Julai; (b) pengajaran semula topik lemah di semua kelas T2; (c) kumpulan "Sasar A" untuk calon gred B atas.</td><td>Diluluskan<br><i class="muted">Tindakan: (a) Pn. Mei Ling & Cik Farah, (b) semua guru T2, (c) En. Kumar</i></td></tr>
+      <tr><td>6</td><td><b>Bahan PdP.</b> RPH, lembaran kerja beraras dan 10 soalan latihan bagi topik lemah akan disediakan dan dikongsi dalam folder panitia.</td><td>Siap sebelum <b>8 Jun</b><br><i class="muted">Tindakan: Cik Farah</i></td></tr>
+      <tr><td>7</td><td><b>Hal-hal lain.</b> Poster Klinik Sejarah akan dipamerkan di papan kenyataan blok Tingkatan 2. OPR program disediakan selepas tamat program.</td><td>Makluman<br><i class="muted">Tindakan: Pn. Mei Ling</i></td></tr>
+    </table>
+    <div class="sh">Ringkasan tindakan</div>
+    <table>
+      <tr><th>Tindakan</th><th style="width:34mm">Pegawai</th><th style="width:26mm">Tarikh akhir</th></tr>
+      <tr><td>Bentang laporan postmortem kepada PK Pentadbiran</td><td>En. Hafiz</td><td>10 Jun 2026</td></tr>
+      <tr><td>Sediakan RPH, lembaran kerja & 10 soalan topik lemah</td><td>Cik Farah</td><td>8 Jun 2026</td></tr>
+      <tr><td>Laksana Klinik Sejarah & sediakan OPR</td><td>Pn. Mei Ling, Cik Farah</td><td>2 Julai 2026</td></tr>
+      <tr><td>Bentuk kumpulan "Sasar A"</td><td>En. Kumar</td><td>12 Jun 2026</td></tr>
+    </table>
+    <p class="note">Mesyuarat ditangguhkan pada jam 3.45 petang. Mesyuarat seterusnya: minggu pertama Julai 2026.</p>
+    <div class="sign"><div><b>Disediakan oleh</b>Setiausaha Panitia Sejarah</div><div><b>Disahkan oleh</b>Pn. Nur Aina, Ketua Panitia Sejarah</div></div>
+  </div>
+</section>
+
+<!-- M3 OPR -->
+<section class="page">
+  <div class="strip"><span class="m">M3</span><span class="t">One Page Report (OPR) daripada nota program</span><span class="time">±10 minit dengan Claude</span></div>
+  <div class="doc">
+    <span class="ai">Dijana dengan Claude · disemak guru</span>
+    <div class="lh"><div class="crest">SMK</div><div><div class="s">SMK CONTOH</div><div class="p">One Page Report · Panitia Sejarah</div></div></div>
+    <div class="dt">Klinik Sejarah: Jejak Kegemilangan Melaka</div>
+    <table class="tbl-plain" style="margin-top:2mm">
+      <tr><td style="width:24mm" class="muted">Tarikh</td><td>9 Jun – 2 Julai 2026 (8 sesi)</td><td style="width:22mm" class="muted">Tempat</td><td>Bilik Sejarah</td></tr>
+      <tr><td class="muted">Sasaran</td><td>12 murid T2 gred E dalam PPT</td><td class="muted">Penganjur</td><td>Panitia Sejarah</td></tr>
+    </table>
+    <div class="row" style="grid-template-columns:1fr 1fr; margin-top:1mm">
+      <div>
+        <div class="sh">Objektif</div>
+        <ol class="pts"><li>Menguasai topik Faktor Kegemilangan Melaka.</li><li>Menaikkan murid gred E ke sekurang-kurangnya gred D.</li><li>Membina keyakinan menjawab soalan struktur.</li></ol>
+        <div class="sh">Ringkasan aktiviti</div>
+        <p>Lapan sesi 90 minit merangkumi peta i-Think faktor kegemilangan, simulasi "Pasar Melaka" (murid menjadi pedagang dan Syahbandar), kuiz pantas setiap sesi dan latihan soalan struktur berbimbing. Ujian pra pada sesi 1 dan ujian pasca pada sesi 8.</p>
+      </div>
+      <div>
+        <div class="sh">Impak program</div>
+        <div class="mk" style="grid-template-columns:1fr 1fr 1fr">
+          <div><b>34<small>%</small></b><span>Purata ujian pra</span></div>
+          <div class="k"><b>58<small>%</small></b><span>Purata ujian pasca</span></div>
+          <div><b>10<small>/12</small></b><span>Lulus ujian pasca</span></div>
+        </div>
+        <div class="sh">Kekuatan</div>
+        <p style="margin-bottom:1mm">Kehadiran 94%. Murid paling aktif dalam simulasi; kuiz pantas membantu guru kenal pasti salah faham awal.</p>
+        <div class="sh">Penambahbaikan</div>
+        <p>2 murid masih lemah dalam soalan huraian: teruskan bimbingan individu. Tambah sesi ulang kaji sebelum UASA.</p>
+      </div>
+    </div>
+    <div class="sh">Gambar aktiviti</div>
+    <div class="row" style="grid-template-columns:repeat(4,1fr); gap:2.5mm">
+      <div class="photo" style="height:52mm"><span>Gambar 1<br>Ujian pra</span></div>
+      <div class="photo" style="height:52mm"><span>Gambar 2<br>Peta i-Think</span></div>
+      <div class="photo" style="height:52mm"><span>Gambar 3<br>Simulasi Pasar Melaka</span></div>
+      <div class="photo" style="height:52mm"><span>Gambar 4<br>Ujian pasca</span></div>
+    </div>
+    <p class="note">Ruang gambar: guru muat naik gambar sebenar bersama nota program, Claude susun kapsyen dan susun atur.</p>
+    <div class="sign"><div><b>Disediakan oleh</b>Pn. Mei Ling, Penyelaras Program</div><div><b>Disahkan oleh</b>Pengetua / PK Pentadbiran</div></div>
+  </div>
+</section>
+
+<!-- M4 RPH -->
+<section class="page">
+  <div class="strip"><span class="m">M4</span><span class="t">RPH untuk topik paling lemah</span><span class="time">±10 minit dengan Claude</span></div>
+  <div class="doc">
+    <span class="ai">Dijana dengan Claude · disemak guru</span>
+    <div class="lh"><div class="crest">SMK</div><div><div class="s">SMK CONTOH</div><div class="p">Rancangan Pengajaran Harian</div></div></div>
+    <table class="tbl-plain">
+      <tr><td style="width:30mm" class="muted">Mata pelajaran</td><td>Sejarah KSSM</td><td style="width:22mm" class="muted">Kelas</td><td>2 Cemerlang (31 murid)</td></tr>
+      <tr><td class="muted">Tarikh / masa</td><td>Isnin, 8 Jun 2026 · 60 minit</td><td class="muted">Aras kelas</td><td>Sederhana (purata PPT 45.9%)</td></tr>
+      <tr><td class="muted">Tajuk</td><td colspan="3"><b>Kesultanan Melayu Melaka: Faktor Kegemilangan</b></td></tr>
+      <tr><td class="muted">Standard Kandungan / Pembelajaran</td><td colspan="3">Kegemilangan Kesultanan Melayu Melaka: faktor kemajuan pelabuhan dan perdagangan. <span class="muted">(Kod SK/SP: guru isi mengikut DSKP Sejarah T2)</span></td></tr>
+    </table>
+    <div class="row" style="grid-template-columns:1fr 1fr; margin-top:1mm">
+      <div><div class="sh">Objektif pembelajaran</div>Pada akhir PdP, murid dapat:<ol class="pts" style="margin-top:1mm"><li>menyatakan <b>3 faktor geografi</b> kemajuan pelabuhan Melaka;</li><li>menghuraikan peranan <b>Syahbandar</b> dan <b>Undang-undang Laut Melaka</b>.</li></ol></div>
+      <div><div class="sh">Kriteria kejayaan</div><ul class="chk" style="margin-top:0"><li><b class="good">✓</b> Melengkapkan peta i-Think dengan sekurang-kurangnya 6 faktor</li><li><b class="good">✓</b> Menjawab 2 daripada 3 soalan struktur dengan betul</li></ul><div class="sh">EMK / nilai</div>Patriotisme · Kreativiti · Bekerjasama</div>
+    </div>
+    <div class="sh">Aktiviti pengajaran</div>
+    <table>
+      <tr><th style="width:28mm">Fasa</th><th>Aktiviti guru & murid</th><th style="width:30mm">BBM / KBAT</th></tr>
+      <tr><td><b>Set induksi</b><br><span class="muted">5 min</span></td><td>Guru tayang peta Selat Melaka. Soalan cetusan: "Jika anda pedagang dari India, mengapa singgah di Melaka dan bukan pelabuhan lain?"</td><td>Peta, slaid</td></tr>
+      <tr><td><b>Langkah 1</b><br><span class="muted">15 min</span></td><td>Murid berpasangan membaca petikan buku teks dan mencatat faktor geografi: kedudukan strategik di Selat Melaka, terlindung daripada angin monsun, laut dalam dan tenang.</td><td>Buku teks, peta pokok i-Think</td></tr>
+      <tr><td><b>Langkah 2</b><br><span class="muted">20 min</span></td><td>Simulasi <b>"Pasar Melaka"</b>: 4 kumpulan menjadi pedagang Gujerat, China, Jawa dan Arab. Seorang murid setiap kumpulan menjadi Syahbandar yang mengurus cukai, gudang dan pertikaian mengikut Undang-undang Laut Melaka.</td><td>Kad peranan, wang mainan · KBAT: menilai</td></tr>
+      <tr><td><b>Langkah 3</b><br><span class="muted">12 min</span></td><td>Setiap kumpulan melengkapkan peta i-Think faktor kegemilangan dan membentang 1 minit (gallery walk).</td><td>Kertas mahjong</td></tr>
+      <tr><td><b>Penutup</b><br><span class="muted">8 min</span></td><td>Kuiz pantas 3 soalan (Lembaran Soalan, soalan 1, 3, 5). Murid tulis 1 perkara yang dipelajari pada nota lekat.</td><td>Nota lekat, kuiz</td></tr>
+    </table>
+    <div class="row" style="grid-template-columns:1fr 1fr">
+      <div><div class="sh">Pentaksiran</div>Pemerhatian semasa simulasi, peta i-Think kumpulan, kuiz penutup. Murid yang belum menguasai dicatat untuk Klinik Sejarah.</div>
+      <div><div class="sh">Refleksi (diisi guru)</div><div style="border-bottom:1px dashed #BFB8A6; height:5mm"></div><div style="border-bottom:1px dashed #BFB8A6; height:5mm"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- M4 Soalan + JSU -->
+<section class="page">
+  <div class="strip"><span class="m">M4</span><span class="t">10 soalan beraras + skema + Jadual Spesifikasi Ujian</span><span class="time">±15 minit dengan Claude</span></div>
+  <div class="doc">
+    <span class="ai">Dijana dengan Claude · fakta disemak guru</span>
+    <div class="dt">Lembaran Soalan: Faktor Kegemilangan Melaka</div>
+    <div class="ds">Sejarah Tingkatan 2 · 21 markah · 30 minit · <span class="lv R">R</span> rendah <span class="lv S">S</span> sederhana <span class="lv T">T</span> tinggi</div>
+    <div class="row" style="grid-template-columns:1fr 1fr; gap:6mm; font-size:8.5pt">
+      <div>
+        <div class="sh" style="margin-top:0">Bahagian A · Objektif (6 markah)</div>
+        <div class="q">1. Siapakah pengasas Kesultanan Melayu Melaka?<span class="lv R">R</span><div class="opt"><span>A Parameswara</span><span>B Sultan Mansur Shah</span><span>C Tun Perak</span><span>D Hang Tuah</span></div></div>
+        <div class="q">2. Mengapakah pelabuhan Melaka sesuai disinggahi pedagang?<span class="lv R">R</span><div class="opt"><span>A Terlindung dari monsun</span><span>B Di kawasan pedalaman</span><span>C Ada lombong emas</span><span>D Jauh dari laluan dagang</span></div></div>
+        <div class="q">3. Pegawai yang mengurus pelabuhan dan pedagang asing ialah<span class="lv R">R</span><div class="opt"><span>A Bendahara</span><span>B Temenggung</span><span>C Syahbandar</span><span>D Laksamana</span></div></div>
+        <div class="q">4. Undang-undang berkaitan pelayaran dan perdagangan di laut ialah<span class="lv R">R</span><div class="opt"><span>A Hukum Kanun Melaka</span><span>B UU Laut Melaka</span><span>C Adat Perpatih</span><span>D UU 99 Perak</span></div></div>
+        <div class="q">5. Mengapakah Melaka melantik empat orang Syahbandar?<span class="lv S">S</span><div class="opt"><span>A Mengutip cukai tanah</span><span>B Urus pedagang ikut asal</span><span>C Menjaga istana</span><span>D Mengetuai tentera</span></div></div>
+        <div class="q">6. Apakah kesan hubungan diplomatik Melaka dengan China?<span class="lv S">S</span><div class="opt"><span>A Dilindungi daripada Siam</span><span>B Menjadi jajahan China</span><span>C Bahasa Cina jadi rasmi</span><span>D Pelabuhan ditutup</span></div></div>
+      </div>
+      <div>
+        <div class="sh" style="margin-top:0">Bahagian B · Struktur & KBAT (15 markah)</div>
+        <div class="q">7. Nyatakan dua faktor geografi yang membantu kemajuan pelabuhan Melaka. <b>(2m)</b><span class="lv R">R</span></div>
+        <div class="q">8. Terangkan peranan Bahasa Melayu dalam perdagangan di Melaka. <b>(3m)</b><span class="lv S">S</span></div>
+        <div class="q">9. Jelaskan dua cara pemerintah Melaka menjamin keselamatan pedagang. <b>(4m)</b><span class="lv S">S</span></div>
+        <div class="q">10. Pada pendapat anda, apakah pengajaran daripada kegemilangan Melaka yang boleh diamalkan Malaysia hari ini untuk menjadi pusat perdagangan serantau? Wajarkan jawapan anda. <b>(6m)</b><span class="lv T">T</span></div>
+        <div class="sh">Skema jawapan ringkas</div>
+        <p style="font-size:8pt; line-height:1.4">1 A · 2 A · 3 C · 4 B · 5 B · 6 A<br>
+        <b>7</b> Kedudukan strategik di Selat Melaka; terlindung daripada angin monsun; laut dalam & tenang (mana-mana 2).<br>
+        <b>8</b> Lingua franca; memudahkan urusan pedagang pelbagai bangsa; menyebarkan ilmu & Islam.<br>
+        <b>9</b> Laksamana & angkatan laut mengawal perairan daripada lanun; Undang-undang Laut Melaka; Temenggung menjaga keamanan bandar.<br>
+        <b>10</b> Terima jawapan yang diwajarkan: pentadbiran cekap, keselamatan, hubungan diplomatik, infrastruktur pelabuhan, toleransi kaum (3 idea × 2m).</p>
+      </div>
+    </div>
+    <div class="sh">Jadual Spesifikasi Ujian (JSU)</div>
+    <table>
+      <tr><th>Subtopik</th><th class="n">Rendah</th><th class="n">Sederhana</th><th class="n">Tinggi</th><th class="n">Bil. soalan</th><th class="n">Markah</th><th>No. soalan</th></tr>
+      <tr><td>Pembukaan Melaka</td><td class="n">1</td><td class="n">–</td><td class="n">–</td><td class="n">1</td><td class="n">1</td><td>1</td></tr>
+      <tr><td>Faktor geografi</td><td class="n">2</td><td class="n">–</td><td class="n">–</td><td class="n">2</td><td class="n">3</td><td>2, 7</td></tr>
+      <tr><td>Pentadbiran & undang-undang</td><td class="n">2</td><td class="n">2</td><td class="n">–</td><td class="n">4</td><td class="n">7</td><td>3, 4, 5, 9</td></tr>
+      <tr><td>Hubungan luar & perdagangan</td><td class="n">–</td><td class="n">2</td><td class="n">1</td><td class="n">3</td><td class="n">10</td><td>6, 8, 10</td></tr>
+      <tr class="hl"><td><b>Jumlah</b></td><td class="n"><b>5 (6m)</b></td><td class="n"><b>4 (9m)</b></td><td class="n"><b>1 (6m)</b></td><td class="n"><b>10</b></td><td class="n"><b>21</b></td><td>R:S:T ≈ 29:43:29</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- M5 Poster -->
+<section class="page dcover poster">
+  <div class="pin"></div><div class="pin2"></div>
+  <div class="content">
+    <div class="eb">PANITIA SEJARAH · SMK CONTOH</div>
+    <h1>KLINIK<br>SEJARAH<em>JEJAK KEGEMILANGAN MELAKA</em></h1>
+    <p class="lead">Lapan sesi santai untuk kuasai topik paling penting Tingkatan 2. Belajar sambil main peranan sebagai pedagang dan Syahbandar Melaka.</p>
+    <svg class="art" viewBox="0 0 600 170" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E9C46A"/><stop offset="1" stop-color="#B07D1A"/></linearGradient></defs>
+      <circle cx="300" cy="96" r="70" fill="none" stroke="#E9C46A" stroke-opacity=".35"/>
+      <circle cx="300" cy="96" r="52" fill="#E9C46A" fill-opacity=".08"/>
+      <path d="M300 22 L300 118" stroke="#E9C46A" stroke-width="3"/>
+      <path d="M302 28 Q352 70 302 112 Z" fill="url(#g)"/>
+      <path d="M298 36 Q262 74 298 108 Z" fill="#E9C46A" fill-opacity=".75"/>
+      <path d="M222 120 L378 120 Q368 142 340 146 L260 146 Q232 142 222 120 Z" fill="url(#g)"/>
+      <path d="M300 22 L326 28 L300 34 Z" fill="#fff"/>
+      <g fill="none" stroke="#E9C46A" stroke-width="2" stroke-linecap="round">
+        <path d="M60 156 q20 -10 40 0 t40 0 t40 0 t40 0" stroke-opacity=".5"/>
+        <path d="M380 156 q20 -10 40 0 t40 0 t40 0 t40 0" stroke-opacity=".5"/>
+        <path d="M180 166 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0" stroke-opacity=".8"/>
+      </g>
+      <g fill="#E9C46A"><circle cx="80" cy="60" r="2"/><circle cx="520" cy="48" r="2.5"/><circle cx="140" cy="30" r="1.5"/><circle cx="470" cy="90" r="1.5"/></g>
+    </svg>
+    <div class="feat">
+      <div><b>01</b>Peta i-Think faktor kegemilangan</div>
+      <div><b>02</b>Simulasi "Pasar Melaka"</div>
+      <div><b>03</b>Kuiz pantas & hadiah</div>
+      <div><b>04</b>Latihan soalan berbimbing</div>
+    </div>
+    <div class="when">
+      <div>Bila<b>Selasa & Khamis</b></div>
+      <div>Tarikh<b>9 Jun – 2 Julai</b></div>
+      <div>Masa & tempat<b>2.30 ptg · Bilik Sejarah</b></div>
+    </div>
+    <div class="why"><div><b>Naik gred</b>Sasaran: setiap peserta sekurang-kurangnya gred D dalam UASA</div><div><b>Faham, bukan hafal</b>Belajar melalui simulasi, peta minda dan permainan</div><div><b>Yakin menjawab</b>Teknik jawab soalan struktur dan KBAT langkah demi langkah</div></div>
+    <div class="cta">Daftar dengan guru Sejarah anda</div>
+    <div class="foot">Untuk murid Tingkatan 2 yang dicalonkan guru · Tempat terhad 12 orang</div>
+  </div>
+  <div class="badge"><img src="../assets/logo_t.png"> Contoh hasil M5 · dijana dengan Claude Artifacts</div>
+</section>
+
+<!-- M5 Infografik -->
+<section class="page info">
+  <div class="in">
+    <div class="strip" style="margin:0 0 4mm"><span class="m">M5</span><span class="t">Infografik keputusan untuk mesyuarat & papan kenyataan</span><span class="time">±10 minit dengan Claude</span></div>
+    <div class="hero">
+      <div><div class="eb">Sejarah Tingkatan 2 · PPT 2026</div><h2>Keputusan dalam satu pandangan</h2><p>98 calon · 3 kelas · Panitia Sejarah SMK Contoh</p></div>
+      <div class="dn"><img src="../build/sample/donut.svg"><div><span><b>88%</b>lulus</span></div></div>
+    </div>
+    <div class="big3">
+      <div><b>57.6<small>%</small></b><span>Purata keseluruhan, naik <b>4.5 mata</b> daripada TOV 53.1%</span></div>
+      <div><b>2<small> / 3</small></b><span>Kelas melepasi sasaran OTR</span></div>
+      <div><b>12</b><span>Murid perlu bimbingan, semuanya dari 2 Cemerlang</span></div>
+    </div>
+    <div class="cls">
+      <h4>Purata kelas berbanding sasaran OTR <span class="muted" style="font-weight:500; font-size:8.4pt">(garis hitam = OTR)</span></h4>
+      <div class="bar"><span>2 Arif</span><div class="tr"><div class="fl" style="width:66.6%"></div><div class="tg" style="left:65%"></div></div><b>66.6</b></div>
+      <div class="bar"><span>2 Bestari</span><div class="tr"><div class="fl" style="width:59.4%"></div><div class="tg" style="left:57%"></div></div><b>59.4</b></div>
+      <div class="bar"><span>2 Cemerlang</span><div class="tr"><div class="fl" style="width:45.9%; background:var(--gold-l)"></div><div class="tg" style="left:50%"></div></div><b>45.9</b></div>
+    </div>
+    <div class="wk">
+      <div><h4>Topik paling lemah</h4>
+        <div style="font-size:30pt; font-weight:800; line-height:1; color:var(--gold-d)">41%</div>
+        <p style="font-size:9pt; margin-top:2mm"><b>Faktor Kegemilangan Melaka</b>: jawapan betul, berbanding sasaran 60%.</p>
+        <p style="font-size:8.4pt" class="muted">Topik terkuat: Pembukaan Melaka (78%).</p>
+      </div>
+      <div class="d"><h4>Pelan tindakan panitia</h4>
+        <div class="step"><i>1</i><span><b>Klinik Sejarah</b> untuk 12 murid, 8 sesi</span></div>
+        <div class="step"><i>2</i><span><b>Ajar semula</b> topik lemah di semua kelas</span></div>
+        <div class="step"><i>3</i><span>Kumpulan <b>"Sasar A"</b> untuk 31 calon gred B</span></div>
+        <div class="step"><i>4</i><span>Sasaran akhir tahun (ETR): <b>70 · 62 · 55</b></span></div>
+      </div>
+    </div>
+    <div class="cls"><h4>Taburan gred keseluruhan <span class="muted" style="font-weight:500; font-size:8.4pt">(98 calon)</span></h4>
+      <div class="gb"><div style="flex:4; background:var(--gold-d)">A 4</div><div style="flex:31; background:var(--gold)">B 31</div><div style="flex:35; background:var(--gold-l)">C 35</div><div style="flex:16; background:#DDD8CC">D 16</div><div style="flex:12; background:#5B544A; color:#fff">E 12</div></div>
+      <div class="gl"><span>Sasaran seterusnya: tukar 12 gred E kepada D, dan 10 gred B kepada A</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- M6 -->
+<section class="page">
+  <div class="strip"><span class="m">M6</span><span class="t">Data selamat & semak fakta sebelum dokumen keluar</span><span class="time">5 minit yang paling penting</span></div>
+  <div class="doc" style="height:auto">
+    <div class="sh" style="margin-top:0">Langkah 1 · Buang identiti murid sebelum muat naik ke AI</div>
+    <div class="row" style="grid-template-columns:1fr 9mm 1fr; align-items:center">
+      <div>
+        <table><tr><th>Nama</th><th>No. KP</th><th>Kelas</th><th class="n">Markah</th></tr>
+          <tr><td><span class="blur">Ahmad Danial bin Rosli</span></td><td><span class="blur">12xxxx-xx-xxxx</span></td><td>2C</td><td class="n">38</td></tr>
+          <tr><td><span class="blur">Nurul Iman binti Zaki</span></td><td><span class="blur">12xxxx-xx-xxxx</span></td><td>2C</td><td class="n">52</td></tr>
+          <tr><td><span class="blur">Tan Wei Jie</span></td><td><span class="blur">12xxxx-xx-xxxx</span></td><td>2C</td><td class="n">47</td></tr>
+        </table>
+        <p class="note bad" style="margin-top:1mm">✗ JANGAN muat naik: nama + No. KP + markah</p>
+      </div>
+      <div class="arrow">→</div>
+      <div>
+        <table><tr><th>ID murid</th><th>Kelas</th><th class="n">Markah</th></tr>
+          <tr><td>2C-01</td><td>2C</td><td class="n">38</td></tr>
+          <tr><td>2C-02</td><td>2C</td><td class="n">52</td></tr>
+          <tr><td>2C-03</td><td>2C</td><td class="n">47</td></tr>
+        </table>
+        <p class="note good" style="margin-top:1mm">✓ Muat naik ID sahaja. Senarai ID ↔ nama kekal dalam komputer guru.</p>
+      </div>
+    </div>
+    <div class="sh">Langkah 2 · Semak fakta: contoh semakan pada draf soalan M4</div>
+    <table>
+      <tr><th>Kenyataan dalam draf AI</th><th style="width:22mm">Status</th><th>Tindakan guru</th></tr>
+      <tr><td>"Kesultanan Melayu Melaka diasaskan oleh Parameswara."</td><td class="good">✓ Betul</td><td>Disahkan dengan buku teks Sejarah T2</td></tr>
+      <tr><td>"Melaka jatuh ke tangan Portugis pada tahun 1511."</td><td class="good">✓ Betul</td><td>Disahkan dengan buku teks</td></tr>
+      <tr class="hl"><td>"Melaka melantik <b>enam</b> orang Syahbandar mengikut kawasan pedagang."</td><td class="bad">✗ Salah</td><td>Dibetulkan kepada <b>empat</b> orang Syahbandar sebelum soalan 5 diedarkan</td></tr>
+    </table>
+    <p class="note">AI boleh tersilap dengan yakin. Kesilapan baris ketiga ditangkap kerana guru menyemak setiap fakta sebelum lembaran soalan dicetak.</p>
+    <div class="sh">Langkah 3 · Senarai semak AI selamat (tampal di meja)</div>
+    <div class="cb">
+      <div>Tiada nama, No. KP, alamat atau gambar murid dalam data</div>
+      <div>Fakta disemak dengan buku teks / DSKP</div>
+      <div>Kiraan disemak rawak dengan formula Sheets / Excel</div>
+      <div>Nada & bahasa sesuai untuk dokumen rasmi</div>
+      <div>Tiada maklumat sulit sekolah atau dokumen terperingkat</div>
+      <div>Guru membaca keseluruhan dokumen sebelum dihantar</div>
+      <div>Hasil ikut format & dasar sekolah</div>
+      <div>Guru bertanggungjawab penuh atas dokumen akhir</div>
+    </div>
+    <div class="sh">Langkah 4 · Kenyataan penggunaan AI (contoh untuk ditambah di hujung dokumen)</div>
+    <div class="box" style="margin-top:1mm; font-size:8.6pt; font-style:italic">"Draf dokumen ini disediakan dengan bantuan alat AI (Claude) menggunakan data tanpa nama. Semua kandungan, fakta dan kiraan telah disemak dan disahkan oleh guru yang bertanggungjawab."</div>
+    <div class="box dark" style="margin-top:3mm; font-size:8.8pt"><b>Prinsip M6:</b> AI menyiapkan draf, guru membuat keputusan. Claude ialah pembantu yang pantas, bukan pengganti pertimbangan profesional guru.</div>
+  </div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>

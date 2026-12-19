@@ -5,7 +5,7 @@ const path = require('path'); const fs = require('fs');
   const [html, pdf, mode, pngdir] = process.argv.slice(2);
   const browser = await chromium.launch();
   const vp = mode === 'slides' ? { width: 1280, height: 720 } : { width: 794, height: 1123 };
-  const page = await browser.newPage({ viewport: vp });
+  const page = await browser.newPage({ viewport: vp, deviceScaleFactor: Number(process.argv[6] || 1) });
   await page.goto('file://' + path.resolve(html));
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(400);
