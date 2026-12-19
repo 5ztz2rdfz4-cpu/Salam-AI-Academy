@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Silibus — AI untuk Guru | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .mod { border: 1px solid var(--line); border-radius: 3mm; padding: 3.5mm 4.5mm; margin-bottom: 3.2mm; break-inside: avoid; }
+ .mod .h { display: flex; align-items: baseline; gap: 3mm; margin-bottom: 1.5mm; }
+ .mod .h b.no { background: var(--black); color: var(--gold); font-size: 8.5pt; padding: .6mm 2.4mm; border-radius: 1.5mm; letter-spacing: .06em; }
+ .mod .h h3 { margin: 0; font-size: 11.5pt; }
+ .mod .h span { margin-left: auto; font-size: 8.6pt; color: var(--gold-d); font-weight: 700; white-space: nowrap; }
+ .mod .cols { display: grid; grid-template-columns: 1.35fr 1fr; gap: 5mm; font-size: 9.3pt; line-height: 1.45; }
+ .mod ul { margin: 0 0 0 4mm; } .mod li { margin-bottom: .6mm; }
+ .mod .lbl { font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: .8mm; }
+ .mod .why { font-size: 8.4pt; color: var(--muted); margin-top: 1.4mm; border-top: 1px dashed var(--line); padding-top: 1.4mm; }
+ .pakar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2.4mm; margin: 2mm 0 3mm; }
+ .pakar div { border: 1px solid var(--line); border-radius: 2.5mm; padding: 3mm; font-size: 8.8pt; line-height: 1.4; }
+ .pakar b { display: block; font-size: 20pt; color: var(--gold-d); line-height: 1; margin-bottom: 1mm; }
+ .pakar i { font-style: normal; font-weight: 700; display: block; margin-bottom: 1mm; }
+</style></head>
+<body data-doc="Silibus Bengkel · AI untuk Guru">
+
+<section class="page dcover">
+  <img class="logo" src="../assets/logo_t.png">
+  <div class="t">
+    <div class="eyebrow">Silibus Program</div>
+    <h1>AI untuk Guru:<br><em>Kerja Pantas, Data Tepat</em></h1>
+    <p class="s">Bengkel amali 1 hari untuk guru sekolah rendah &amp; menengah.<br>Menggunakan <b style="color:#F3D27A">Claude AI</b> sebagai alat utama.<br>Dibina berdasarkan Survey Guru Salam AI Academy (Dis 2026, n=33).</p>
+  </div>
+  <div class="meta"><div>Tempoh<b>1 hari · 6.5 jam kandungan</b></div><div>Peserta<b>Sehingga 40 guru / sesi</b></div><div>Versi<b>1.0 · Disember 2026</b></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- P2 -->
+<section class="page">
+  <h1>Maklumat Program</h1>
+  <table style="margin-top:4mm">
+    <tr><td style="width:32%"><b>Nama program</b></td><td>AI untuk Guru: Kerja Pantas, Data Tepat</td></tr>
+    <tr><td><b>Penganjur</b></td><td>Salam AI Academy</td></tr>
+    <tr><td><b>Sasaran peserta</b></td><td>Guru sekolah rendah &amp; menengah semua subjek, termasuk guru yang memegang jawatan pentadbiran, setiausaha panitia dan penyelaras program</td></tr>
+    <tr><td><b>Format utama</b></td><td>Bengkel di sekolah, dianjurkan pihak sekolah (sesuai sebagai sesi latihan dalaman / LADAP)</td></tr>
+    <tr><td><b>Tempoh</b></td><td>1 hari (6.5 jam kandungan). Versi separuh hari (4 jam) juga ditawarkan</td></tr>
+    <tr><td><b>Pendekatan</b></td><td>70% amali, 30% demonstrasi. Setiap modul menghasilkan satu dokumen kerja sebenar</td></tr>
+    <tr><td><b>Alat AI</b></td><td><b>Claude (versi percuma)</b> sebagai alat utama: sembang, muat naik fail, Artifacts, Projects, analisis data dan cipta fail. Google Sheets / Excel untuk semakan. <b>Claude Code</b> (berbayar) diajar di Tahap 2 Lanjutan</td></tr>
+    <tr><td><b>Prasyarat</b></td><td>Tiada. Peserta hanya perlu tahu guna komputer riba atau telefon pintar dan ada akaun e-mel untuk daftar Claude</td></tr>
+  </table>
+
+  <h2><span class="n">A</span> Rasional</h2>
+  <p>Survey kepada 33 guru menunjukkan guru <b>sudah mula guna AI</b> (61% setiap minggu) tetapi <b>belum mahir</b> (hanya 27% sangat yakin). Masa mereka banyak habis pada kerja data dan dokumentasi, bukan pengajaran. Hanya <b>12% guru pernah guna Claude</b>, jadi bengkel ini membawa alat baharu yang kuat untuk kerja dokumen dan data. Silibus bermula dengan <b>kerja yang paling membebankan guru</b>, bukan teori AI.</p>
+  <div class="kpis">
+    <div><b>91%</b><span>buat ≥5 jam/minggu kerja selain mengajar</span></div>
+    <div><b>45%</b><span>terbeban dengan fail, rekod &amp; data murid</span></div>
+    <div><b>45%</b><span>terbeban dengan analisis markah &amp; key-in PBD</span></div>
+    <div><b>42%</b><span>terbeban dengan laporan program / aktiviti</span></div>
+  </div>
+  <h2><span class="n">B</span> Objektif Program</h2>
+  <ol>
+    <li>Mengurangkan masa guru untuk kerja data, laporan dan dokumentasi melalui penggunaan AI yang berstruktur.</li>
+    <li>Meningkatkan keyakinan guru menggunakan AI daripada purata 3.8 kepada sekurang-kurangnya 4.3 (skala 1–5).</li>
+    <li>Membekalkan templat prompt dan dokumen yang boleh terus diguna di sekolah.</li>
+    <li>Membina amalan AI yang beretika, selamat data dan sentiasa disemak oleh guru.</li>
+  </ol>
+
+
+</section>
+
+<!-- P3 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">C</span> Hasil Pembelajaran</h2>
+  <p style="margin-bottom:1.5mm">Di akhir bengkel, peserta boleh:</p>
+  <ul>
+    <li>Menggunakan <b>Claude versi percuma</b> dengan berkesan: muat naik fail, Artifacts dan Projects.</li>
+    <li>Menulis prompt berstruktur menggunakan <b>Formula PAKAR</b>.</li>
+    <li>Menghasilkan analisis markah, graf dan laporan postmortem (TOV–OTR–ETR) dalam masa kurang 30 minit.</li>
+    <li>Menyediakan OPR, kertas kerja dan minit mesyuarat daripada nota kasar.</li>
+    <li>Membina RPH, lembaran kerja beraras, soalan kuiz/KBAT dan JSU.</li>
+    <li>Menghasilkan poster, infografik dan slaid pembentangan.</li>
+    <li>Mengaplikasi peraturan privasi data murid dan teknik semak fakta.</li>
+  </ul>
+  <h1 style="margin-top:6mm">Struktur Modul</h1>
+  <p class="muted" style="margin-top:2mm">Tujuh modul, disusun mengikut beban kerja yang paling kerap dipilih guru dalam survey.</p>
+  <table>
+    <tr><th style="width:9%">Modul</th><th style="width:30%">Tajuk</th><th style="width:10%">Masa</th><th>Hasil kerja peserta</th><th style="width:21%">Menjawab masalah</th></tr>
+    <tr><td><b>M1</b></td><td>Asas Claude AI &amp; Formula PAKAR</td><td>45 min</td><td>Templat prompt peribadi</td><td>Keyakinan rendah</td></tr>
+    <tr class="hl"><td><b>M2</b></td><td>Data, Analisis Markah PBD &amp; Postmortem</td><td>90 min</td><td>Laporan postmortem 1 muka + 3 graf</td><td>Data murid, PBD, postmortem (45%)</td></tr>
+    <tr class="hl"><td><b>M3</b></td><td>Laporan, OPR, Kertas Kerja &amp; Minit</td><td>75 min</td><td>1 OPR + templat minit mesyuarat</td><td>Laporan (42%), minit (30%)</td></tr>
+    <tr><td><b>M4</b></td><td>Bahan PdP, RPH, Soalan &amp; JSU</td><td>60 min</td><td>1 RPH + 10 soalan + JSU</td><td>RPH, bahan PdP (21%)</td></tr>
+    <tr><td><b>M5</b></td><td>Visual: Poster, Infografik &amp; Slaid</td><td>45 min</td><td>1 poster + 5 slaid</td><td>Slaid (18%), graf (12%)</td></tr>
+    <tr><td><b>M6</b></td><td>Etika, Privasi &amp; Semak Fakta</td><td>30 min</td><td>Senarai semak AI selamat</td><td>Kebimbangan 55% guru</td></tr>
+    <tr><td><b>M7</b></td><td>Projek Amali: Satu Tugas Siap</td><td>45 min</td><td>1 tugas sebenar minggu ini siap</td><td>Bukti jimat masa</td></tr>
+    <tr><td></td><td><b>Jumlah</b></td><td><b>6.5 jam</b></td><td colspan="2" class="muted">Tidak termasuk pendaftaran, rehat dan solat</td></tr>
+  </table>
+
+
+</section>
+
+<!-- P4 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">D</span> Formula PAKAR: asas semua modul</h2>
+  <p>Setiap prompt dalam bengkel ini dibina dengan lima bahagian. Mudah diingat, mudah diajar semula kepada rakan guru.</p>
+  <div class="pakar">
+    <div><b>P</b><i>Peranan</i>Siapa AI patut jadi. <span class="muted">"Anda penganalisis data sekolah…"</span></div>
+    <div><b>A</b><i>Arahan</i>Tugas yang jelas, satu kata kerja. <span class="muted">"Sediakan laporan postmortem…"</span></div>
+    <div><b>K</b><i>Konteks</i>Tahun, subjek, aras murid, data. <span class="muted">"Tingkatan 2, 3 kelas, UASA…"</span></div>
+    <div><b>A</b><i>Acuan</i>Format output. <span class="muted">"Jadual + 3 graf + 5 poin rumusan…"</span></div>
+    <div><b>R</b><i>Rujukan &amp; had</i>Sumber, panjang, larangan. <span class="muted">"Ikut DSKP, maks 1 muka…"</span></div>
+  </div>
+  <div class="prompt"><b>P</b> Anda penganalisis data sekolah yang berpengalaman. <b>A</b> Sediakan laporan postmortem ujian. <b>K</b> Data dilampirkan: markah 3 kelas Tingkatan 2 subjek Sejarah (ID murid sahaja, tiada nama), TOV dan ETR setiap kelas. <b>A</b> Beri jadual ringkasan (purata, % lulus, taburan gred), 3 graf, 5 dapatan utama dan 3 cadangan intervensi. <b>R</b> Bahasa Melayu formal, maksimum 1 muka surat. Tunjukkan cara kiraan supaya saya boleh semak.</div>
+  <h2><span class="n">E</span> Kaedah Penyampaian</h2>
+  <ul>
+    <li><b>Tunjuk → Cuba → Siapkan:</b> fasilitator tunjuk 5 minit, peserta cuba dengan data contoh, kemudian siapkan dengan tugas sendiri.</li>
+    <li><b>Data contoh disediakan</b> (markah tanpa nama, nota program, transkrip mesyuarat), jadi tiada data murid sebenar digunakan semasa bengkel.</li>
+    <li><b>Nisbah fasilitator 1:20</b>. Untuk 40 peserta, 1 jurulatih utama + 1 pembantu.</li>
+  </ul>
+  <h1 style="margin:5mm 0 3mm">Perincian Modul</h1>
+  <div class="mod"><div class="h"><b class="no">M1</b><h3>Asas Claude AI &amp; Formula PAKAR</h3><span>45 minit</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>Apa AI generatif boleh &amp; tidak boleh buat untuk guru</li><li>Kenali Claude: sembang, muat naik fail, Artifacts, Projects (sehingga 5 dalam versi percuma)</li><li>Had penggunaan versi percuma (setiap 5 jam &amp; mingguan) dan cara jimat mesej</li><li>Formula PAKAR + teknik susulan ("perbaiki", "tanya saya dahulu")</li><li>Simpan prompt terbaik sebagai templat</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li>Tukar prompt ringkas "buat RPH" kepada prompt PAKAR dan bandingkan hasilnya</li><li><b>Hasil:</b> 1 templat prompt peribadi</li></ul></div></div></div>
+
+
+
+</section>
+
+<!-- P5 -->
+<section class="page">
+  <div class="mod"><div class="h"><b class="no">M2</b><h3>Data, Analisis Markah PBD &amp; Postmortem</h3><span>90 minit · modul teras</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>Sediakan data selamat: buang nama &amp; IC, guna ID murid</li><li>Muat naik fail Excel / CSV ke Claude. Claude jalankan kiraan dan lukis graf</li><li>Kira purata, % lulus, taburan gred / TP, murid perlu bimbingan</li><li>Banding TOV, OTR dan ETR, kemudian jana graf automatik</li><li>Draf laporan postmortem + cadangan intervensi</li><li>Semak rawak kiraan AI menggunakan formula Sheets</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li>Dataset contoh 3 kelas: dari fail mentah ke laporan siap</li><li><b>Hasil:</b> laporan postmortem 1 muka + 3 graf + templat Sheets untuk peperiksaan akan datang</li></ul></div></div>
+    <div class="why">Kenapa: fail &amp; data murid (45%), analisis markah PBD (45%) dan postmortem (24%) ialah antara beban paling tinggi dalam survey.</div></div>
+  <div class="mod"><div class="h"><b class="no">M3</b><h3>Laporan, OPR, Kertas Kerja &amp; Minit Mesyuarat</h3><span>75 minit · modul teras</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>Nota kasar + gambar → One Page Report (OPR)</li><li>Kertas kerja program: objektif, tentatif, AJK, anggaran bajet</li><li>Minit mesyuarat daripada nota / transkrip ikut format sekolah</li><li>Bina Projek Claude "Pejabat Guru" yang menyimpan templat OPR &amp; minit sekolah</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li>Peserta bawa nota satu program sebenar yang telah dijalankan</li><li><b>Hasil:</b> 1 OPR siap cetak + templat minit mesyuarat</li></ul></div></div>
+    <div class="why">Kenapa: laporan program (42%) dan minit mesyuarat (30%) ialah beban ke-3 dan ke-4. "Laporan &amp; OPR" ialah harapan nombor 1 guru terhadap AI.</div></div>
+  <div class="mod"><div class="h"><b class="no">M4</b><h3>Bahan PdP, RPH, Soalan &amp; JSU</h3><span>60 minit</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>RPH berdasarkan Standard Kandungan &amp; Standard Pembelajaran DSKP</li><li>Lembaran kerja 3 aras (asas, sederhana, cabaran)</li><li>Soalan objektif, subjektif &amp; KBAT dengan skema jawapan</li><li>Jadual Spesifikasi Ujian (JSU) ikut aras kognitif</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li>Pilih 1 topik minggu depan</li><li><b>Hasil:</b> 1 RPH + 1 lembaran kerja + 10 soalan + JSU</li></ul></div></div></div>
+
+</section>
+
+<section class="page">
+  <div class="mod"><div class="h"><b class="no">M5</b><h3>Visual: Poster, Infografik &amp; Slaid</h3><span>45 minit</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>Claude Artifacts: poster program, hebahan &amp; infografik (Canva sebagai pilihan tambahan)</li><li>Infografik daripada data M2, terus dalam Claude</li><li>Slaid pembentangan daripada dokumen (Claude cipta fail)</li><li>Prinsip reka bentuk ringkas: satu mesej, satu warna utama</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li><b>Hasil:</b> 1 poster program + 5 slaid pembentangan dapatan postmortem</li></ul></div></div></div>
+  <div class="mod"><div class="h"><b class="no">M6</b><h3>Etika, Privasi &amp; Semak Fakta</h3><span>30 minit</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li><b>Peraturan 1:</b> tiada nama murid, IC / MyKid atau maklumat sulit dalam prompt</li><li><b>Peraturan 2:</b> AI buat draf, guru yang sahkan. Semak fakta, angka &amp; rujukan</li><li><b>Peraturan 3:</b> telus. Nyatakan penggunaan AI bila perlu</li><li>Tetapan privasi akaun Claude (sejarah sembang, penggunaan data)</li><li>Murid &amp; AI: tugasan "tahan AI" dan cara ajar penggunaan beretika</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li>Cari 3 kesilapan dalam jawapan AI yang disediakan</li><li><b>Hasil:</b> senarai semak "AI Selamat di Sekolah" (1 muka)</li></ul></div></div>
+    <div class="why">Kenapa: 55% guru ada kebimbangan: ketepatan fakta (18%), privasi &amp; kebocoran data (12%), murid salah guna AI (9%).</div></div>
+
+  <div class="mod"><div class="h"><b class="no">M7</b><h3>Projek Amali: Satu Tugas Siap</h3><span>45 minit</span></div>
+    <div class="cols"><div><div class="lbl">Kandungan</div><ul><li>Setiap guru pilih <b>satu tugas sebenar</b> yang perlu disiapkan minggu ini</li><li>Siapkan menggunakan AI dengan bimbingan fasilitator</li><li>Galeri: 5 guru kongsi hasil dan prompt mereka</li></ul></div>
+    <div><div class="lbl">Amali &amp; hasil</div><ul><li><b>Hasil:</b> 1 dokumen kerja sebenar siap</li><li>Catat anggaran masa biasa berbanding masa dengan AI</li></ul></div></div></div>
+  <div class="box" style="margin-top:4mm"><b>Nota fasilitator:</b> M2 dan M3 ialah modul teras. Jika masa terhad, kurangkan M4 dan M5 dahulu, jangan kurangkan M2, M3 atau M6.</div>
+</section>
+
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">F</span> Jadual Bengkel 1 Hari</h2>
+  <table>
+    <tr><th style="width:20%">Masa</th><th>Aktiviti</th><th style="width:20%">Modul</th></tr>
+    <tr><td>8.00 – 8.30</td><td>Pendaftaran, ujian pra (keyakinan AI + anggaran jam kerja)</td><td>–</td></tr>
+    <tr><td>8.30 – 9.15</td><td>Asas Claude AI &amp; Formula PAKAR</td><td>M1</td></tr>
+    <tr class="hl"><td>9.15 – 10.45</td><td>Data, Analisis Markah PBD &amp; Postmortem</td><td>M2</td></tr>
+    <tr><td>10.45 – 11.00</td><td>Rehat</td><td>–</td></tr>
+    <tr class="hl"><td>11.00 – 12.15</td><td>Laporan, OPR, Kertas Kerja &amp; Minit</td><td>M3</td></tr>
+    <tr><td>12.15 – 1.15</td><td>Bahan PdP, RPH, Soalan &amp; JSU</td><td>M4</td></tr>
+    <tr><td>1.15 – 2.15</td><td>Makan tengah hari &amp; solat</td><td>–</td></tr>
+    <tr><td>2.15 – 3.00</td><td>Visual: Poster, Infografik &amp; Slaid</td><td>M5</td></tr>
+    <tr><td>3.00 – 3.30</td><td>Etika, Privasi &amp; Semak Fakta</td><td>M6</td></tr>
+    <tr><td>3.30 – 4.15</td><td>Projek Amali: Satu Tugas Siap</td><td>M7</td></tr>
+    <tr><td>4.15 – 4.30</td><td>Ujian pasca, maklum balas, sijil &amp; penutup</td><td>–</td></tr>
+  </table>
+  <p class="muted" style="font-size:8.8pt"><b>Versi separuh hari (4 jam):</b> M1 (30 min) · M2 (75 min) · M3 (60 min) · M6 (20 min) · M7 (35 min) + pendaftaran &amp; penutup. Pada hari Jumaat, jadual disesuaikan dengan waktu solat Jumaat.</p>
+  <h2><span class="n">G</span> Penilaian &amp; Pengukuran Impak</h2>
+  <table>
+    <tr><th style="width:34%">Petunjuk</th><th>Cara ukur</th><th style="width:22%">Sasaran</th></tr>
+    <tr><td>Keyakinan guna AI</td><td>Ujian pra &amp; pasca (skala 1–5, sama seperti survey)</td><td>Purata ≥ 4.3</td></tr>
+    <tr><td>Hasil kerja siap</td><td>Semakan fasilitator semasa M7</td><td>≥ 90% peserta</td></tr>
+    <tr><td>Kepuasan peserta</td><td>Borang maklum balas di akhir bengkel</td><td>≥ 4.5 / 5</td></tr>
+    <tr><td>Masa dijimatkan</td><td>Survey susulan 30 hari selepas bengkel</td><td>≥ 3 jam / minggu</td></tr>
+    <tr><td>Amalan selamat</td><td>Kuiz ringkas 5 soalan etika &amp; privasi</td><td>≥ 80% skor penuh</td></tr>
+  </table>
+
+</section>
+
+<!-- P6 -->
+<section class="page">
+
+  <h2><span class="n">H</span> Kit Bawa Pulang</h2>
+  <ul>
+    <li><b>Buku Prompt Guru</b>: 50+ prompt PAKAR untuk Claude, siap guna (data, laporan, RPH, soalan, minit, visual)</li>
+    <li><b>Templat Google Sheets</b> analisis markah &amp; postmortem dengan graf automatik</li>
+    <li><b>Templat OPR &amp; minit mesyuarat</b> (Google Docs / Word)</li>
+    <li><b>Senarai semak "AI Selamat di Sekolah"</b> untuk ditampal di bilik guru</li>
+    <li><b>Kumpulan sokongan WhatsApp 30 hari</b> untuk soal jawab selepas bengkel</li>
+    <li>Sijil penyertaan Salam AI Academy</li>
+  </ul>
+
+  <h2><span class="n">I</span> Keperluan Teknikal (disediakan sekolah)</h2>
+  <ul>
+    <li>Bilik / makmal yang boleh muat peserta, dengan projektor dan sistem audio</li>
+    <li>Wi-Fi stabil (atau peserta guna data telefon sendiri)</li>
+    <li>Peserta bawa komputer riba (digalakkan) atau telefon pintar, dengan akaun e-mel aktif</li>
+    <li>Setiap guru ada <b>akaun Claude percuma</b> sendiri (claude.ai). Panduan daftar dihantar seminggu sebelum bengkel</li>
+  </ul>
+
+  <h2><span class="n">J</span> Laluan Lanjutan</h2>
+  <table>
+    <tr><th style="width:22%">Tahap</th><th style="width:22%">Format</th><th>Kandungan</th></tr>
+    <tr><td><b>Tahap 1</b><br>Bengkel Asas</td><td>Bengkel di sekolah, 1 hari</td><td>Silibus ini (M1–M7)</td></tr>
+    <tr class="hl"><td><b>Tahap 2</b><br>Lanjutan</td><td>Kumpulan kecil (maks 5), 3 sesi × 2.5 jam, petang / hujung minggu</td><td><b>Claude Code (berbayar)</b>. L1: Automasi fail: proses banyak fail markah serentak, jana laporan setiap kelas · L2: Bina sistem panitia &amp; templat (Sheets, folder, dokumen) · L3: Pembantu AI tersuai dengan Projects untuk tugas berulang. <span class="muted">Peserta perlu langganan Claude Pro (USD20/bulan, bayaran bulanan) atau lebih tinggi.</span></td></tr>
+    <tr><td><b>Tahap 3</b><br>Coaching</td><td>Kelas peribadi 1:1</td><td>Projek khusus guru: sistem panitia, data unit / jawatan, portfolio digital</td></tr>
+  </table>
+  <div class="box dark" style="margin-top:5mm"><b>Prinsip silibus:</b> setiap minit bengkel mesti menghasilkan sesuatu yang guru boleh guna esok di sekolah. Jika sesuatu kandungan tidak menjimatkan masa guru, ia tidak masuk dalam silibus.</div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>

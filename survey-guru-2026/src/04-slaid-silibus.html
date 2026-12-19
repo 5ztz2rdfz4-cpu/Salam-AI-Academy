@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Slaid Silibus — AI untuk Guru | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .slide h2 { font-size: 36px; }
+ .mtag { display: inline-flex; gap: 10px; align-items: center; font-size: 14px; font-weight: 800; letter-spacing: .1em; color: var(--gold-d); text-transform: uppercase; margin-bottom: 8px; }
+ .mtag b { background: var(--black); color: var(--gold); padding: 3px 10px; border-radius: 6px; }
+ .steps { display: grid; gap: 12px; }
+ .steps div { display: flex; gap: 14px; align-items: flex-start; font-size: 16px; line-height: 1.45; }
+ .steps i { font-style: normal; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--gold); color: var(--black); display: grid; place-items: center; font-weight: 800; font-size: 14px; }
+ .prompt { font-size: 15px; }
+ .pk { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 22px; }
+ .pk div { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+ .pk b { display: block; font-size: 54px; line-height: 1; color: var(--gold-d); font-weight: 800; }
+ .pk h4 { font-size: 18px; margin: 8px 0 6px; } .pk p { font-size: 14px; color: var(--muted); line-height: 1.45; }
+ .vs { display: grid; grid-template-columns: 1fr 1.6fr; gap: 18px; margin-top: 18px; }
+ .bad { background: #F3F0EA; border-radius: 12px; padding: 16px 18px; font-size: 15px; line-height: 1.5; color: var(--muted); border-left: 4px solid #B9B3A6; font-family: "DejaVu Sans Mono", monospace; }
+ .lbl2 { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+ .out { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 1fr; gap: 16px; margin-top: 24px; flex: 1; }
+ .out div { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+ .out b { font-size: 15px; color: var(--gold-d); letter-spacing: .1em; font-weight: 800; }
+ .out p { font-size: 20px; font-weight: 700; margin-top: 12px; line-height: 1.35; } .out div { padding: 22px; }
+ .agenda td { padding: 8px 14px; font-size: 15px; }
+ .agenda tr.brk td { color: var(--muted); background: transparent !important; }
+ .rule { display: flex; gap: 16px; align-items: flex-start; }
+ .rule + .rule { margin-top: 18px; }
+ .rule .n { flex: none; width: 52px; height: 52px; border-radius: 14px; background: var(--gold); color: var(--black); font-size: 26px; font-weight: 800; display: grid; place-items: center; }
+ .rule h4 { font-size: 19px; } .rule p { font-size: 15px; color: #CFCABF; margin-top: 4px; line-height: 1.45; }
+ ul.chk { list-style: none; } ul.chk li { font-size: 18px; line-height: 1.45; padding-left: 32px; position: relative; margin-bottom: 18px; }
+ ul.chk li::before { content: "☐"; position: absolute; left: 0; top: -1px; color: var(--gold-d); font-size: 18px; }
+ .feat { font-size: 15px; line-height: 1.45; } .feat li { margin: 0 0 8px 18px; } .big .feat { font-size: 17.5px; } .big .feat li { margin-bottom: 14px; } .feat li::marker { color: var(--gold-d); }
+</style></head>
+<body data-doc="Slaid Silibus">
+
+<!-- 1 -->
+<section class="slide cover">
+  <div class="l">
+    <div class="eyebrow">Bengkel Salam AI Academy</div>
+    <h1>AI untuk Guru:<br><em>Kerja Pantas, Data Tepat</em></h1>
+    <p>Satu hari, tujuh modul, satu matlamat: siapkan kerja data, laporan dan bahan PdP dengan <b style="color:#fff">Claude AI</b>, dan pulang dengan hasil kerja sebenar.</p>
+    <div class="meta"><div><b>7</b>modul</div><div><b>6.5 jam</b>kandungan</div><div><b>Percuma</b>alat Claude</div></div>
+  </div>
+  <div class="r"><img src="../assets/logo_t.png"></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 2 -->
+<section class="slide" data-sec="Kenapa Bengkel Ini">
+  <div class="body">
+    <h2>Cikgu bukan kurang rajin. Cikgu kurang masa.</h2>
+    <p class="lede">Daripada survey kepada 33 guru, Disember 2026.</p>
+    <div class="grid g4" style="flex:none">
+      <div class="card kpi"><div class="num">91<span>%</span></div><div class="lbl">buat ≥5 jam seminggu kerja selain mengajar</div></div>
+      <div class="card kpi"><div class="num">45<span>%</span></div><div class="lbl">terbeban dengan fail, rekod &amp; data murid</div></div>
+      <div class="card kpi"><div class="num">45<span>%</span></div><div class="lbl">terbeban dengan analisis markah &amp; PBD</div></div>
+      <div class="card kpi"><div class="num">42<span>%</span></div><div class="lbl">terbeban dengan laporan program</div></div>
+    </div>
+    <div class="card dark" style="margin-top:22px; flex:none; font-size:18px; gap:6px">
+      <div class="insight"><div class="dot">→</div><div>61% cikgu sudah guna AI setiap minggu, tetapi hanya <b>27%</b> yang sangat yakin.</div></div>
+      <div class="insight"><div class="dot">→</div><div>Hari ini kita tak belajar teori. Kita <b>siapkan kerja sebenar</b> yang cikgu buat setiap minggu.</div></div>
+    </div>
+    <div class="card gold" style="margin-top:22px; flex:1; justify-content:center">
+      <div style="font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:800; color:var(--gold-d); margin-bottom:14px">Matlamat bengkel</div>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px">
+        <div><div style="font-size:44px; font-weight:800">≥3 jam</div><div style="font-size:15px; color:var(--muted)">dijimatkan setiap minggu</div></div>
+        <div><div style="font-size:44px; font-weight:800">3.8 → 4.3</div><div style="font-size:15px; color:var(--muted)">keyakinan guna AI (skala 5)</div></div>
+        <div><div style="font-size:44px; font-weight:800">7</div><div style="font-size:15px; color:var(--muted)">hasil kerja siap dibawa pulang</div></div></div></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" data-sec="Hasil Hari Ini">
+  <div class="body">
+    <h2>Apa yang cikgu bawa pulang petang ini</h2>
+    <p class="lede">Setiap modul menghasilkan satu dokumen yang boleh diguna esok di sekolah.</p>
+    <div class="out">
+      <div><b>M1</b><p>Templat prompt peribadi (Formula PAKAR)</p></div>
+      <div><b>M2</b><p>Laporan postmortem 1 muka + 3 graf</p></div>
+      <div><b>M3</b><p>1 OPR siap cetak + templat minit</p></div>
+      <div><b>M4</b><p>1 RPH + lembaran kerja + 10 soalan + JSU</p></div>
+      <div><b>M5</b><p>1 poster + 5 slaid pembentangan</p></div>
+      <div><b>M6</b><p>Senarai semak "AI Selamat di Sekolah"</p></div>
+      <div><b>M7</b><p>1 tugas sebenar minggu ini, siap</p></div>
+      <div style="background:var(--black); border-color:var(--black)"><b style="color:var(--gold)">BONUS</b><p style="color:#fff">Buku Prompt Guru (50+ prompt) &amp; sokongan WhatsApp 30 hari</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide big" data-sec="Alat Kita · Claude">
+  <div class="body">
+    <h2>Alat utama hari ini: Claude</h2>
+    <p class="lede">Hanya 12% guru dalam survey pernah guna Claude. Hari ini cikgu belajar alat yang kuat untuk kerja dokumen dan data.</p>
+    <div class="grid g2">
+      <div class="card gold"><div class="tag win" style="align-self:flex-start">PERCUMA · BENGKEL INI</div><h3 style="font-size:22px; margin-top:12px">Claude (claude.ai)</h3>
+        <ul class="feat"><li><b>Sembang</b> dan tulis: laporan, OPR, minit, RPH</li><li><b>Muat naik fail</b>: Excel, PDF, gambar, nota</li><li><b>Cipta fail &amp; jalankan kod</b>: kiraan markah, graf</li><li><b>Artifacts</b>: infografik, poster, halaman siap</li><li><b>Projects</b> (sehingga 5): simpan templat &amp; format sekolah</li><li>Ada <b>had penggunaan</b> setiap 5 jam &amp; mingguan, jadi kita belajar cara jimat mesej</li></ul></div>
+      <div class="card dark"><div class="tag two" style="align-self:flex-start">BERBAYAR · TAHAP 2</div><h3 style="font-size:22px; margin-top:12px">Claude Code</h3>
+        <ul class="feat" style="color:#E3DFD6"><li>Pembantu AI yang <b style="color:#fff">bekerja terus pada fail &amp; folder</b> di komputer cikgu</li><li>Proses banyak fail markah serentak dan jana laporan untuk setiap kelas</li><li>Bina templat &amp; sistem panitia sekali, guna berulang kali</li><li>Perlu langganan <b style="color:#fff">Claude Pro</b> (USD20/bulan, bayaran bulanan) atau lebih tinggi</li><li>Diajar dalam <b style="color:var(--gold)">kelas lanjutan kumpulan kecil</b></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide" data-sec="Jadual Hari Ini">
+  <div class="body">
+    <h2>Jadual bengkel</h2>
+    <table class="cmp agenda" style="margin-top:16px">
+      <tr><th style="width:18%">Masa</th><th style="width:9%">Modul</th><th>Aktiviti</th><th style="width:30%">Hasil</th></tr>
+      <tr class="brk"><td>8.00 – 8.30</td><td>–</td><td>Pendaftaran &amp; ujian pra</td><td></td></tr>
+      <tr><td>8.30 – 9.15</td><td>M1</td><td>Asas Claude AI &amp; Formula PAKAR</td><td>Templat prompt</td></tr>
+      <tr class="hl"><td>9.15 – 10.45</td><td>M2</td><td>Data, Analisis Markah PBD &amp; Postmortem</td><td>Laporan postmortem + graf</td></tr>
+      <tr class="brk"><td>10.45 – 11.00</td><td>–</td><td>Rehat</td><td></td></tr>
+      <tr class="hl"><td>11.00 – 12.15</td><td>M3</td><td>Laporan, OPR, Kertas Kerja &amp; Minit</td><td>OPR + templat minit</td></tr>
+      <tr><td>12.15 – 1.15</td><td>M4</td><td>Bahan PdP, RPH, Soalan &amp; JSU</td><td>RPH + soalan + JSU</td></tr>
+      <tr class="brk"><td>1.15 – 2.15</td><td>–</td><td>Makan tengah hari &amp; solat</td><td></td></tr>
+      <tr><td>2.15 – 3.00</td><td>M5</td><td>Visual: Poster, Infografik &amp; Slaid</td><td>Poster + 5 slaid</td></tr>
+      <tr><td>3.00 – 3.30</td><td>M6</td><td>Etika, Privasi &amp; Semak Fakta</td><td>Senarai semak</td></tr>
+      <tr><td>3.30 – 4.15</td><td>M7</td><td>Projek Amali: Satu Tugas Siap</td><td>1 tugas sebenar</td></tr>
+      <tr class="brk"><td>4.15 – 4.30</td><td>–</td><td>Ujian pasca, sijil &amp; penutup</td><td></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 6 M1 -->
+<section class="slide" data-sec="M1 · Formula PAKAR">
+  <div class="body">
+    <div class="mtag"><b>M1</b>45 minit</div>
+    <h2>Formula PAKAR: cara bercakap dengan AI</h2>
+    <div class="pk">
+      <div><b>P</b><h4>Peranan</h4><p>Siapa AI patut jadi.<br>"Anda guru cemerlang Sains…"</p></div>
+      <div><b>A</b><h4>Arahan</h4><p>Satu tugas jelas.<br>"Sediakan RPH 60 minit…"</p></div>
+      <div><b>K</b><h4>Konteks</h4><p>Tahun, topik, aras murid, data.<br>"Tahun 5, kelas campuran…"</p></div>
+      <div><b>A</b><h4>Acuan</h4><p>Bentuk output.<br>"Jadual: objektif, aktiviti…"</p></div>
+      <div><b>R</b><h4>Rujukan &amp; had</h4><p>Sumber &amp; larangan.<br>"Ikut DSKP, maks 1 muka…"</p></div>
+    </div>
+    <div class="vs">
+      <div><div class="lbl2">Sebelum</div><div class="bad">buat rph sains tahun 5</div></div>
+      <div><div class="lbl2">Selepas (PAKAR)</div><div class="prompt"><b>P</b> Anda guru cemerlang Sains. <b>A</b> Sediakan RPH 60 minit. <b>K</b> Tahun 5, topik Mikroorganisma, kelas campuran aras. <b>A</b> Jadual: objektif, kriteria kejayaan, set induksi, 3 aktiviti PAK21, penilaian, refleksi. <b>R</b> Ikut SK &amp; SP yang saya tampal di bawah sahaja.</div></div>
+    </div>
+    <div class="grid g3" style="margin-top:18px; flex:none">
+      <div class="card" style="padding:14px 18px"><h3 style="margin:0">"Perbaiki bahagian 2 sahaja"</h3><p style="font-size:14px; color:var(--muted)">Susulan kecil lebih baik daripada mula semula.</p></div>
+      <div class="card" style="padding:14px 18px"><h3 style="margin:0">"Tanya saya 3 soalan dahulu"</h3><p style="font-size:14px; color:var(--muted)">Biar Claude minta maklumat yang tertinggal.</p></div>
+      <div class="card" style="padding:14px 18px"><h3 style="margin:0">"Beri 3 versi berbeza"</h3><p style="font-size:14px; color:var(--muted)">Pilih yang terbaik, kemudian simpan sebagai templat.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 M2 -->
+<section class="slide" data-sec="M2 · Data &amp; Postmortem">
+  <div class="body">
+    <div class="mtag"><b>M2</b>90 minit · modul teras</div>
+    <h2>Dari fail markah ke laporan postmortem dalam 30 minit</h2>
+    <div class="grid" style="grid-template-columns: 0.85fr 1.15fr">
+      <div class="card"><h3>Langkah</h3><div class="steps">
+        <div><i>1</i><span><b>Bersihkan data:</b> buang nama &amp; IC, guna ID murid.</span></div>
+        <div><i>2</i><span><b>Muat naik</b> fail Excel / CSV ke Claude.</span></div>
+        <div><i>3</i><span><b>Minta analisis</b> dengan prompt PAKAR: purata, % lulus, gred / TP, TOV vs ETR.</span></div>
+        <div><i>4</i><span><b>Semak rawak</b> 2–3 angka dengan formula Sheets.</span></div>
+        <div><i>5</i><span><b>Simpan</b> sebagai templat untuk peperiksaan akan datang.</span></div></div></div>
+      <div class="card" style="background:transparent; border:0; padding:0"><div class="lbl2">Contoh prompt</div>
+        <div class="prompt"><b>P</b> Anda penganalisis data sekolah. <b>A</b> Analisis fail markah yang dilampirkan. <b>K</b> Ujian 2 Sejarah, 3 kelas Tingkatan 4, ID murid sahaja. TOV dan ETR ada dalam lajur D dan E. <b>A</b> (1) jadual purata, % lulus &amp; taburan gred setiap kelas, (2) 3 graf, (3) 5 dapatan utama, (4) 3 cadangan intervensi. <b>R</b> Tunjukkan cara kiraan. Jangan teka data yang tiada dalam fail.</div>
+        <div class="card gold" style="margin-top:14px; padding:14px 16px; font-size:15px"><b>Menjawab masalah:</b> fail &amp; data murid (45%), analisis PBD (45%), postmortem (24%).</div>
+        <div class="card dark" style="margin-top:14px; padding:16px 18px; font-size:16px; line-height:1.5"><b style="color:var(--gold)">Hasil modul:</b> laporan postmortem 1 muka + 3 graf + templat Google Sheets untuk peperiksaan seterusnya.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 M3 -->
+<section class="slide" data-sec="M3 · Laporan &amp; OPR">
+  <div class="body">
+    <div class="mtag"><b>M3</b>75 minit · modul teras</div>
+    <h2>Nota kasar → OPR, kertas kerja &amp; minit</h2>
+    <div class="grid g2">
+      <div><div class="lbl2">Prompt OPR</div>
+        <div class="prompt"><b>P</b> Anda setiausaha program sekolah. <b>A</b> Tukar nota di bawah kepada One Page Report (OPR). <b>K</b> Hari Kokurikulum, 240 murid. [tampal nota &amp; senarai gambar] <b>A</b> Tajuk, tarikh, tempat, objektif, 4 poin aktiviti, impak, cadangan penambahbaikan, ruang 4 gambar. <b>R</b> Bahasa Melayu formal, 1 muka A4.</div>
+        <div class="lbl2" style="margin-top:16px">Prompt minit mesyuarat</div>
+        <div class="prompt"><b>A</b> Sediakan minit mesyuarat panitia daripada nota ini. <b>A</b> Kehadiran, perkara berbangkit, keputusan, tindakan (siapa &amp; bila). <b>R</b> Ikut format minit sekolah dalam Projek ini.</div></div>
+      <div class="card"><h3>Bina "Pejabat Guru" dalam Claude Projects</h3>
+        <div class="steps"><div><i>1</i><span>Cipta Projek baharu: <b>"Pejabat Guru"</b>.</span></div>
+        <div><i>2</i><span>Muat naik templat OPR, format minit dan logo sekolah.</span></div>
+        <div><i>3</i><span>Tulis arahan tetap: bahasa formal, format sekolah, tiada nama murid.</span></div>
+        <div><i>4</i><span>Setiap kali ada program, tampal nota. OPR siap ikut format sekolah.</span></div></div>
+        <div class="card gold" style="margin-top:auto; padding:14px 16px; font-size:15px"><b>Menjawab masalah:</b> laporan program (42%) &amp; minit (30%). Laporan &amp; OPR ialah harapan no. 1 guru.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 M4 -->
+<section class="slide" data-sec="M4 · Bahan PdP">
+  <div class="body">
+    <div class="mtag"><b>M4</b>60 minit</div>
+    <h2>RPH, lembaran kerja, soalan &amp; JSU</h2>
+    <div class="grid g3" style="flex:none">
+      <div class="card"><h3>RPH ikut DSKP</h3><p style="font-size:15px; line-height:1.5">Tampal SK &amp; SP daripada DSKP. Minta RPH ikut format sekolah, dengan aktiviti PAK21 dan kriteria kejayaan.</p></div>
+      <div class="card"><h3>Lembaran kerja 3 aras</h3><p style="font-size:15px; line-height:1.5">Satu topik, tiga versi: asas, sederhana, cabaran. Sesuai untuk kelas campuran dan murid pemulihan.</p></div>
+      <div class="card"><h3>Soalan + JSU</h3><p style="font-size:15px; line-height:1.5">Soalan objektif, subjektif &amp; KBAT dengan skema jawapan, dan JSU ikut aras kognitif secara automatik.</p></div>
+    </div>
+    <div class="lbl2" style="margin-top:20px">Contoh prompt 1 · RPH</div>
+    <div class="prompt"><b>P</b> Anda guru cemerlang Sains. <b>A</b> Sediakan RPH 60 minit. <b>K</b> Tahun 5, topik Mikroorganisma, kelas campuran aras. SK &amp; SP: [tampal daripada DSKP]. <b>A</b> Objektif, kriteria kejayaan, set induksi, 3 aktiviti PAK21, penilaian, refleksi. <b>R</b> Ikut SP yang diberi sahaja. Senaraikan bahan yang diperlukan.</div>
+    <div class="lbl2" style="margin-top:16px">Contoh prompt 2 · Soalan &amp; JSU</div>
+    <div class="prompt"><b>A</b> Berdasarkan RPH tadi, bina 10 soalan: 6 aras rendah, 3 aras sederhana, 1 KBAT. <b>A</b> Sertakan skema jawapan dan Jadual Spesifikasi Ujian (JSU) dalam bentuk jadual. <b>R</b> Bahasa mudah untuk murid Tahun 5. Elakkan soalan yang jawapannya boleh disalin terus daripada buku teks.</div>
+  </div>
+</section>
+
+<!-- 10 M5 -->
+<section class="slide" data-sec="M5 · Visual">
+  <div class="body">
+    <div class="mtag"><b>M5</b>45 minit</div>
+    <h2>Poster, infografik &amp; slaid tanpa pereka grafik</h2>
+    <div class="grid" style="grid-template-columns: 1fr 1.2fr">
+      <div class="card"><h3>Tiga hasil, satu sumber</h3><div class="steps">
+        <div><i>1</i><span><b>Infografik</b> daripada dapatan postmortem M2, dibina dalam Claude Artifacts.</span></div>
+        <div><i>2</i><span><b>Poster program</b> untuk hebahan Facebook &amp; WhatsApp sekolah.</span></div>
+        <div><i>3</i><span><b>5 slaid</b> untuk pembentangan dalam mesyuarat panitia.</span></div></div>
+        <p style="font-size:14px; color:var(--muted); margin-top:auto">Prinsip: satu mesej, satu warna utama, angka besar. Canva boleh diguna sebagai pilihan tambahan.</p></div>
+      <div><div class="lbl2">Contoh prompt</div>
+        <div class="prompt"><b>A</b> Bina infografik satu halaman sebagai Artifact daripada dapatan postmortem tadi. <b>K</b> Untuk dibentang kepada pentadbir. <b>A</b> Saiz A4 menegak: tajuk, 3 angka utama, 1 graf bar, 3 cadangan intervensi. <b>R</b> Warna sekolah biru dan kuning. Teks dalam Bahasa Melayu, mudah dibaca dari jauh.</div>
+        <div class="lbl2" style="margin-top:16px">Prompt susulan · slaid</div>
+        <div class="prompt"><b>A</b> Jadikan dapatan yang sama 5 slaid untuk mesyuarat panitia: 1 slaid tajuk, 3 slaid dapatan (satu graf setiap slaid), 1 slaid tindakan. <b>R</b> Maksimum 25 patah perkataan setiap slaid.</div>
+        <div class="card gold" style="margin-top:14px; padding:14px 16px; font-size:15px"><b>Tip:</b> minta "beri 2 versi warna berbeza", kemudian pilih yang paling sesuai dengan identiti sekolah.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 M6 -->
+<section class="slide" data-sec="M6 · Etika &amp; Privasi">
+  <div class="body">
+    <div class="mtag"><b>M6</b>30 minit</div>
+    <h2>Tiga peraturan emas AI di sekolah</h2>
+    <div class="grid" style="grid-template-columns: 1.25fr 1fr">
+      <div class="card dark" style="justify-content:center">
+        <div class="rule"><div class="n">1</div><div><h4>Tiada data peribadi murid</h4><p>Jangan masukkan nama, IC / MyKid, alamat atau maklumat sulit. Guna ID atau nombor giliran.</p></div></div>
+        <div class="rule"><div class="n">2</div><div><h4>AI buat draf, guru yang sahkan</h4><p>Semak setiap fakta, angka dan rujukan sebelum dihantar atau diajar.</p></div></div>
+        <div class="rule"><div class="n">3</div><div><h4>Telus</h4><p>Nyatakan penggunaan AI bila perlu. Ajar murid guna AI secara beretika, bukan untuk menyalin.</p></div></div></div>
+      <div class="card"><h3>Senarai semak sebelum tekan "hantar"</h3>
+        <ul class="chk"><li>Tiada nama atau IC murid dalam prompt / fail</li><li>Angka penting sudah disemak dengan data asal</li><li>Fakta &amp; rujukan sudah disahkan</li><li>Format ikut kehendak sekolah / PPD</li><li>Saya faham dan boleh pertahankan setiap ayat</li></ul>
+        <p style="font-size:13.5px; color:var(--muted); margin-top:auto">Menjawab kebimbangan 55% guru: ketepatan (18%), privasi (12%), murid salah guna (9%).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 M7 -->
+<section class="slide" data-sec="M7 · Projek Amali">
+  <div class="body">
+    <div class="mtag"><b>M7</b>45 minit</div>
+    <h2>Satu Tugas Siap: kerja sebenar cikgu, siap hari ini</h2>
+    <p class="lede">Pilih satu tugas yang perlu disiapkan minggu ini. Siapkan dengan Claude. Catat masa yang dijimatkan.</p>
+    <div class="grid g4" style="flex:none">
+      <div class="card"><h3>Data</h3><p style="font-size:15px">Analisis markah / postmortem ujian terkini</p></div>
+      <div class="card"><h3>Laporan</h3><p style="font-size:15px">OPR atau kertas kerja program akan datang</p></div>
+      <div class="card"><h3>PdP</h3><p style="font-size:15px">RPH + bahan untuk kelas minggu depan</p></div>
+      <div class="card"><h3>Mesyuarat</h3><p style="font-size:15px">Minit mesyuarat terakhir yang belum siap</p></div>
+    </div>
+    <div class="card dark" style="margin-top:18px; flex:1; justify-content:center">
+      <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:18px">
+        <div class="insight"><div class="dot">1</div><div>Pilih <b>satu tugas</b> sebenar</div></div>
+        <div class="insight" style="margin:0"><div class="dot">2</div><div>Tulis prompt <b>PAKAR</b></div></div>
+        <div class="insight" style="margin:0"><div class="dot">3</div><div>Semak dengan <b>senarai M6</b></div></div>
+        <div class="insight" style="margin:0"><div class="dot">4</div><div><b>Kongsi</b> hasil &amp; prompt di galeri</div></div></div></div>
+    <div class="card gold" style="margin-top:18px; flex:none; padding:18px 22px">
+      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:24px; text-align:center">
+        <div><div style="font-size:15px; color:var(--muted)">Masa biasa</div><div style="font-size:40px; font-weight:800">___ minit</div></div>
+        <div><div style="font-size:15px; color:var(--muted)">Masa dengan Claude</div><div style="font-size:40px; font-weight:800">___ minit</div></div>
+        <div><div style="font-size:15px; color:var(--muted)">Dijimatkan</div><div style="font-size:40px; font-weight:800; color:var(--gold-d)">___ minit</div></div>
+      </div></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="slide" data-sec="Selepas Bengkel">
+  <div class="body">
+    <h2>Selepas hari ini</h2>
+    <div class="grid g3">
+      <div class="card"><div class="tag win" style="align-self:flex-start">TERUS GUNA</div><h3 style="font-size:19px; margin-top:12px">Kit bawa pulang</h3>
+        <ul class="feat"><li>Buku Prompt Guru (50+ prompt Claude)</li><li>Templat Sheets postmortem</li><li>Templat OPR &amp; minit</li><li>Senarai semak AI Selamat</li><li>Sokongan WhatsApp 30 hari</li></ul></div>
+      <div class="card dark"><div class="tag two" style="align-self:flex-start">TAHAP 2 · LANJUTAN</div><h3 style="font-size:19px; margin-top:12px">Claude Code (kumpulan kecil, maks 5)</h3>
+        <ul class="feat" style="color:#E3DFD6"><li>Automasi: proses banyak fail markah serentak</li><li>Jana laporan untuk setiap kelas sekali gus</li><li>Bina sistem panitia &amp; templat berulang</li><li>3 sesi × 2.5 jam, petang / hujung minggu</li></ul></div>
+      <div class="card"><div class="tag lo" style="align-self:flex-start">TAHAP 3</div><h3 style="font-size:19px; margin-top:12px">Coaching 1:1</h3>
+        <ul class="feat"><li>Projek khusus cikgu</li><li>Sistem unit / jawatan</li><li>Portfolio digital</li></ul>
+        <div class="card gold" style="margin-top:auto; padding:12px 14px; font-size:14px"><b>Survey 30 hari:</b> kami akan tanya berapa jam cikgu jimat. Sasaran: ≥3 jam seminggu.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide cover">
+  <div class="l">
+    <div class="eyebrow">Terima kasih, cikgu</div>
+    <h1>Kurang kerja meja.<br><em>Lebih masa untuk murid.</em></h1>
+    <p>Mula dengan satu tugas minggu ini. Guna Formula PAKAR. Semak sebelum hantar.</p>
+    <div class="meta"><div><b>PAKAR</b>formula prompt</div><div><b>3</b>peraturan emas</div><div><b>30 hari</b>sokongan</div></div>
+  </div>
+  <div class="r"><img src="../assets/logo_t.png"></div>
+  <div class="bar"></div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>

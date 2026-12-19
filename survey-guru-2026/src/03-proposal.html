@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Kertas Cadangan — Bengkel AI untuk Guru | Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .price { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin: 3mm 0 3mm; }
+ .price > div { border: 1px solid var(--line); border-radius: 3mm; padding: 5mm 4.5mm; display: flex; flex-direction: column; position: relative; }
+ .price .nm { font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--gold-d); }
+ .price .rm { font-size: 24pt; font-weight: 800; letter-spacing: -.02em; margin-top: 2mm; line-height: 1; }
+ .price .rm small { font-size: 9pt; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+ .price .pg { font-size: 8.6pt; color: var(--muted); margin-top: 1.5mm; }
+ .price ul { margin: 3mm 0 0 4mm; font-size: 9pt; line-height: 1.45; } .price li { margin-bottom: 1mm; }
+ .price .best { background: var(--black); color: #EDEAE3; border-color: var(--black); }
+ .price .best .nm { color: var(--gold); } .price .best .rm { color: #fff; } .price .best .pg { color: #A9A397; }
+ .price .best .flag { position: absolute; top: -3mm; right: 4mm; background: var(--gold); color: var(--black); font-size: 7.4pt; font-weight: 800; padding: 1mm 2.6mm; border-radius: 99px; letter-spacing: .06em; }
+ .two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+ .two h3 { margin-top: 0; }
+ .sig { display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; margin-top: 8mm; font-size: 9.2pt; }
+ .sig div { border-top: 1px solid var(--ink); padding-top: 2mm; }
+ .sig span { display: block; color: var(--muted); font-size: 8.4pt; margin-top: 1mm; }
+ .fill { display: inline-block; min-width: 55mm; border-bottom: 1px dotted var(--muted); }
+ img.chart { max-height: 80mm; width: auto; margin: 0 auto; }
+</style></head>
+<body data-doc="Kertas Cadangan · Bengkel AI untuk Guru">
+
+<section class="page dcover">
+  <img class="logo" src="../assets/logo_t.png">
+  <div class="t">
+    <div class="eyebrow">Kertas Cadangan</div>
+    <h1>Bengkel AI untuk Guru:<br><em>Kerja Pantas, Data Tepat</em></h1>
+    <p class="s">Latihan dalaman 1 hari menggunakan Claude AI untuk mengurangkan beban kerja data, laporan dan dokumentasi guru.</p>
+  </div>
+  <div class="meta"><div>Kepada<b>Pengetua / Guru Besar &amp; Pentadbir Sekolah</b></div><div>Disediakan oleh<b>Salam AI Academy</b></div><div>Tarikh<b>Disember 2026</b></div></div>
+  <div class="bar"></div>
+</section>
+
+<!-- P2 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">1</span> Tujuan</h2>
+  <p>Kertas ini mencadangkan <b>Bengkel AI untuk Guru</b> dianjurkan di sekolah tuan/puan sebagai sesi latihan dalaman. Bengkel ini melatih guru menggunakan <b>Claude AI</b> secara selamat untuk menyiapkan kerja data, laporan dan bahan PdP dengan lebih pantas, supaya lebih banyak masa dapat diberikan kepada murid.</p>
+
+  <h2><span class="n">2</span> Latar Belakang</h2>
+  <p>Salam AI Academy menjalankan <b>Survey Guru: AI dalam Kerja Guru</b> pada Disember 2026 (33 responden, majoritinya guru menengah berpengalaman lebih 10 tahun). Dapatan utama:</p>
+  <div class="kpis">
+    <div><b>91%</b><span>guru buat sekurang-kurangnya 5 jam seminggu kerja selain mengajar</span></div>
+    <div><b>94%</b><span>guru berminat menyertai kelas AI</span></div>
+    <div><b>58%</b><span>mahu bengkel dianjurkan oleh pihak sekolah</span></div>
+    <div><b>27%</b><span>sahaja yang sangat yakin menggunakan AI</span></div>
+  </div>
+  <p style="margin-top:3mm"><b>Tugas paling membebankan guru</b> (pilih sehingga 3):</p>
+  <img class="chart" src="../build/charts/beban.svg">
+  <p class="muted" style="font-size:9pt; margin-top:2mm">Kesimpulannya, guru sudah bersedia dan berminat, tetapi memerlukan latihan berstruktur yang fokus pada kerja sebenar di sekolah. 55% guru juga ada kebimbangan tentang ketepatan dan privasi data, dan ini dijawab terus dalam bengkel.</p>
+
+  <h2><span class="n">3</span> Objektif</h2>
+  <ol>
+    <li>Mengurangkan masa guru untuk analisis markah PBD, postmortem, laporan program, OPR dan minit mesyuarat.</li>
+    <li>Meningkatkan keyakinan guru menggunakan AI kepada purata sekurang-kurangnya 4.3 / 5.</li>
+    <li>Menyeragamkan amalan AI yang beretika dan selamat data murid di peringkat sekolah.</li>
+  </ol>
+</section>
+
+<!-- P3 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">4</span> Cadangan Program</h2>
+  <table>
+    <tr><td style="width:30%"><b>Nama program</b></td><td>Bengkel AI untuk Guru: Kerja Pantas, Data Tepat</td></tr>
+    <tr><td><b>Format</b></td><td>Bengkel amali bersemuka di sekolah (70% amali). Sesuai sebagai sesi latihan dalaman / LADAP</td></tr>
+    <tr><td><b>Tempoh</b></td><td>1 hari (8.00 pagi – 4.30 petang) atau separuh hari (4 jam)</td></tr>
+    <tr><td><b>Peserta</b></td><td>Sehingga 40 guru setiap sesi, semua subjek</td></tr>
+    <tr><td><b>Alat AI</b></td><td><b>Claude (versi percuma)</b>. Guru <b>tidak perlu membeli langganan</b> untuk mengikuti bengkel atau menggunakan kemahiran ini selepasnya</td></tr>
+    <tr><td><b>Jurulatih</b></td><td>1 jurulatih utama + 1 pembantu (nisbah 1:20)</td></tr>
+  </table>
+  <h3>Kandungan bengkel</h3>
+  <table>
+    <tr><th style="width:9%">Modul</th><th style="width:36%">Tajuk</th><th>Hasil yang guru bawa pulang</th></tr>
+    <tr><td>M1</td><td>Asas Claude AI &amp; Formula PAKAR</td><td>Templat prompt peribadi</td></tr>
+    <tr class="hl"><td>M2</td><td>Data, Analisis Markah PBD &amp; Postmortem</td><td>Laporan postmortem 1 muka + 3 graf + templat Sheets</td></tr>
+    <tr class="hl"><td>M3</td><td>Laporan, OPR, Kertas Kerja &amp; Minit</td><td>1 OPR siap cetak + templat minit mesyuarat</td></tr>
+    <tr><td>M4</td><td>Bahan PdP, RPH, Soalan &amp; JSU</td><td>1 RPH + lembaran kerja + 10 soalan + JSU</td></tr>
+    <tr><td>M5</td><td>Visual: Poster, Infografik &amp; Slaid</td><td>1 poster + 5 slaid pembentangan</td></tr>
+    <tr><td>M6</td><td>Etika, Privasi &amp; Semak Fakta</td><td>Senarai semak "AI Selamat di Sekolah"</td></tr>
+    <tr><td>M7</td><td>Projek Amali: Satu Tugas Siap</td><td>1 tugas sebenar minggu ini siap</td></tr>
+  </table>
+  <p class="muted" style="font-size:9pt">Silibus penuh dilampirkan secara berasingan.</p>
+
+  <h2><span class="n">5</span> Faedah kepada Sekolah</h2>
+  <ul>
+    <li><b>Masa guru kembali ke bilik darjah.</b> Sasaran jimat sekurang-kurangnya 3 jam seminggu setiap guru, diukur 30 hari selepas bengkel.</li>
+    <li><b>Data PBD &amp; postmortem lebih pantas dan seragam</b> menggunakan templat yang sama untuk semua panitia.</li>
+    <li><b>Laporan dan OPR lebih kemas</b> untuk program sekolah, PPD dan media sosial sekolah.</li>
+    <li><b>Amalan AI selamat:</b> peraturan jelas tentang data murid, dengan semakan guru sebelum digunakan.</li>
+    <li><b>Kos sifar selepas bengkel:</b> semua latihan menggunakan versi percuma Claude.</li>
+    <li><b>Laporan impak</b> diserahkan kepada pentadbir untuk rekod latihan dalaman sekolah.</li>
+  </ul>
+</section>
+
+<!-- P4 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">6</span> Pakej &amp; Yuran</h2>
+  <p>Yuran dikira <b>seorang guru</b> dan dibayar oleh pihak sekolah. <b>Yuran minimum RM2,000 sesekolah.</b> Contoh jumlah di bawah adalah untuk 40 guru.</p>
+  <div class="price" style="margin-top:6mm">
+    <div><div class="nm">Pakej Asas</div><div class="rm">RM60 <small>/ guru</small></div><div class="pg">RM2,400 untuk 40 guru</div>
+      <ul><li>Bengkel separuh hari (4 jam)</li><li>Modul teras: M1, M2, M3, M6, M7</li><li>Buku Prompt Guru (PDF)</li><li>Sijil penyertaan</li></ul></div>
+    <div class="best"><div class="flag">DISYORKAN</div><div class="nm">Pakej Penuh</div><div class="rm">RM75 <small style="color:#A9A397">/ guru</small></div><div class="pg">RM3,000 untuk 40 guru</div>
+      <ul><li>Bengkel 1 hari penuh (M1–M7)</li><li>Buku Prompt Guru + templat Sheets, OPR &amp; minit</li><li>Kumpulan sokongan WhatsApp 30 hari</li><li>Laporan impak kepada pentadbir</li><li>Sijil penyertaan</li></ul></div>
+    <div><div class="nm">Pakej Premium</div><div class="rm">RM90 <small>/ guru</small></div><div class="pg">RM3,600 untuk 40 guru</div>
+      <ul><li>Semua dalam Pakej Penuh</li><li>Sesi susulan 2.5 jam (30 hari kemudian) untuk 10 guru teras</li><li>Demo automasi <b>Claude Code</b> untuk pentadbir / guru data</li><li>Templat khas sekolah (format laporan sekolah sendiri)</li></ul></div>
+  </div>
+  <div class="box"><b>Tawaran pilot (3 sekolah pertama):</b> Pakej Penuh pada harga tetap <b>RM2,000</b> sesekolah untuk sehingga 40 guru (jimat RM1,000). Sebagai balasan, pihak sekolah membenarkan Salam AI Academy menggunakan testimoni dan dapatan impak bengkel (tanpa nama guru atau murid).</div>
+  <p class="muted" style="font-size:8.8pt">Nota: sekolah dengan kurang daripada 27 peserta dikenakan yuran minimum RM2,000. Satu sesi muat sehingga 40 guru; lebih daripada itu, sesi kedua dijadualkan. Yuran tidak termasuk makan minum peserta (disediakan sekolah). Kos perjalanan di luar Lembah Klang dibincang berasingan. Cadangan bayaran: 50% semasa pengesahan tarikh, baki selepas bengkel.</p>
+
+  <h2><span class="n">7</span> Tanggungjawab</h2>
+  <div class="two">
+    <div class="box" style="margin:0"><h3>Salam AI Academy</h3><ul style="margin-bottom:0"><li>Jurulatih utama &amp; pembantu</li><li>Bahan bengkel, data contoh &amp; templat</li><li>Panduan daftar akaun Claude (seminggu sebelum)</li><li>Ujian pra/pasca &amp; laporan impak</li><li>Sokongan WhatsApp 30 hari (Pakej Penuh &amp; Premium)</li></ul></div>
+    <div class="box" style="margin:0; background:#fff; border-color:var(--line)"><h3>Pihak Sekolah</h3><ul style="margin-bottom:0"><li>Tarikh &amp; senarai peserta</li><li>Bilik / makmal dengan projektor &amp; audio</li><li>Wi-Fi stabil</li><li>Makan minum peserta</li><li>Peringatan kepada guru untuk membawa komputer riba</li></ul></div>
+  </div>
+</section>
+
+<!-- P5 -->
+<section class="page">
+  <h2 style="margin-top:0"><span class="n">8</span> Jadual Pelaksanaan</h2>
+  <table>
+    <tr><th style="width:24%">Bila</th><th>Aktiviti</th></tr>
+    <tr><td>Minggu −3</td><td>Perbincangan dengan pentadbir, pilih pakej &amp; tarikh, pengesahan</td></tr>
+    <tr><td>Minggu −2</td><td>Survey pra ringkas kepada guru (tugas paling membebankan di sekolah ini) untuk sesuaikan contoh</td></tr>
+    <tr><td>Minggu −1</td><td>Panduan daftar akaun Claude dihantar kepada semua peserta</td></tr>
+    <tr class="hl"><td><b>Hari bengkel</b></td><td><b>Bengkel AI untuk Guru (separuh / 1 hari)</b></td></tr>
+    <tr><td>Hari +1 hingga +30</td><td>Sokongan WhatsApp; guru guna templat dalam kerja sebenar</td></tr>
+    <tr><td>Hari +30</td><td>Survey impak (jam dijimatkan) &amp; laporan impak kepada pentadbir. Sesi susulan (Pakej Premium)</td></tr>
+  </table>
+
+  <h2><span class="n">9</span> Pengukuran Impak</h2>
+  <table>
+    <tr><th style="width:36%">Petunjuk</th><th style="width:38%">Cara ukur</th><th>Sasaran</th></tr>
+    <tr><td>Keyakinan guna AI</td><td>Ujian pra &amp; pasca (skala 1–5)</td><td>Purata ≥ 4.3</td></tr>
+    <tr><td>Hasil kerja siap semasa bengkel</td><td>Semakan jurulatih</td><td>≥ 90% peserta</td></tr>
+    <tr><td>Kepuasan peserta</td><td>Borang maklum balas</td><td>≥ 4.5 / 5</td></tr>
+    <tr><td>Masa dijimatkan</td><td>Survey 30 hari selepas bengkel</td><td>≥ 3 jam / minggu / guru</td></tr>
+  </table>
+
+  <h2><span class="n">10</span> Penutup</h2>
+  <p>Guru sudah bersedia untuk menggunakan AI. Yang mereka perlukan ialah latihan yang praktikal, selamat dan terus berkaitan dengan kerja harian mereka. Salam AI Academy berbesar hati untuk bekerjasama dengan pihak sekolah bagi menjayakan bengkel ini, dan memohon pertimbangan serta kelulusan pihak tuan/puan.</p>
+
+  <div class="box" style="margin-top:5mm">
+    <b>Maklumat perhubungan Salam AI Academy</b><br>
+    Nama: <span class="fill">&nbsp;</span> &nbsp; Tel / WhatsApp: <span class="fill" style="min-width:40mm">&nbsp;</span><br>
+    E-mel: <span class="fill">&nbsp;</span>
+  </div>
+
+  <div class="sig">
+    <div>Disediakan oleh<span>Salam AI Academy</span><span>Tarikh:</span></div>
+    <div>Diluluskan oleh<span>Pengetua / Guru Besar</span><span>Cop sekolah &amp; tarikh:</span></div>
+  </div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>

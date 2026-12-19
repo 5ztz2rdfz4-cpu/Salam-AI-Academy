@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Analisis Survey Guru — Salam AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .card .cw { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+ .card .cw img { max-width: 100%; max-height: 100%; object-fit: contain; }
+ .verdict { font-size: 15px; line-height: 1.45; }
+ .big67 { font-size: 120px; font-weight: 800; letter-spacing: -.05em; line-height: .9; color: var(--gold); }
+ .meter { height: 16px; border-radius: 999px; background: #2B2720; margin-top: 18px; position: relative; }
+ .meter i { position: absolute; left: 0; top: 0; bottom: 0; width: 67%; border-radius: 999px; background: linear-gradient(90deg, var(--gold-d), var(--gold)); }
+ .scale { display: flex; justify-content: space-between; font-size: 12px; color: #8C877C; margin-top: 8px; }
+ .step { display: flex; gap: 14px; }
+ .step .w { flex: none; width: 92px; font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--gold-d); text-transform: uppercase; padding-top: 2px; }
+ .step + .step { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+ .step p { font-size: 14.5px; line-height: 1.45; }
+ .quote { font-size: 15px; line-height: 1.45; font-style: italic; color: var(--ink); padding-left: 14px; border-left: 3px solid var(--gold); }
+ .quote + .quote { margin-top: 14px; }
+ .quote small { display: block; font-style: normal; color: var(--muted); font-size: 12px; margin-top: 4px; }
+</style></head>
+<body data-doc="Analisis Survey Guru">
+
+<!-- 1 COVER -->
+<section class="slide cover">
+  <div class="l">
+    <div class="eyebrow">Laporan Strategi Pemasaran · Dis 2026</div>
+    <h1>Survey Guru:<br><em>AI dalam Kerja Guru</em></h1>
+    <p>Analisis respons, peluang perniagaan dan format kelas yang paling sesuai untuk Salam AI Academy.</p>
+    <div class="meta"><div><b>33</b>responden guru</div><div><b>18 Dis 2026</b>tarikh respons</div><div><b>18</b>soalan</div></div>
+  </div>
+  <div class="r"><img src="../assets/logo_t.png"></div>
+  <div class="bar"></div>
+</section>
+
+<!-- 2 RINGKASAN -->
+<section class="slide" data-sec="Ringkasan Eksekutif">
+  <div class="body">
+    <h2>Guru mahu belajar AI, tetapi mahu sekolah yang anjurkan</h2>
+    <p class="lede">Empat angka yang paling penting daripada 33 respons.</p>
+    <div class="grid g4" style="flex:none">
+      <div class="card kpi"><div class="num">94<span>%</span></div><div class="lbl">berminat sertai kelas AI</div><div class="sub">61% "Ya, pasti" + 33% "Mungkin"</div></div>
+      <div class="card kpi"><div class="num">91<span>%</span></div><div class="lbl">buat ≥5 jam/minggu kerja selain mengajar</div><div class="sub">48% buat 11 jam atau lebih</div></div>
+      <div class="card kpi"><div class="num">58<span>%</span></div><div class="lbl">pilih bengkel di sekolah</div><div class="sub">format nombor 1; tiada yang minta online</div></div>
+      <div class="card kpi dark" style="background:var(--black)"><div class="num" style="color:#fff">67<span style="color:var(--gold)">%</span></div><div class="lbl" style="color:#fff">skor kebarangkalian kejayaan</div><div class="sub" style="color:#A9A397">Sederhana-tinggi: teruskan dengan pilot</div></div>
+    </div>
+    <div class="card" style="margin-top:22px; flex:1; justify-content:center; gap:10px; font-size:17px">
+      <div class="insight"><div class="dot">1</div><div><b>Permintaan kuat.</b> Hanya 2 daripada 33 guru menolak kelas AI. 61% sudah guna AI setiap minggu, tetapi cuma 27% yang sangat yakin. Mereka sudah guna AI, cuma belum mahir.</div></div>
+      <div class="insight"><div class="dot">2</div><div><b>Guru sendiri berat nak bayar.</b> 73% hanya sanggup bayar RM0 atau bawah RM40 sebulan. Jadi yang patut bayar ialah <b>sekolah</b> (model B2B), bukan guru seorang-seorang.</div></div>
+      <div class="insight"><div class="dot">3</div><div><b>Ajar kerja yang paling membebankan.</b> Fail &amp; data murid, analisis markah PBD dan laporan program, setiap satu dipilih oleh 42–45% guru. Silibus perlu bermula di sini, bukan dengan teori AI.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PROFIL -->
+<section class="slide" data-sec="Profil Responden">
+  <div class="body">
+    <h2>Siapa yang menjawab?</h2>
+    <p class="lede">Kebanyakannya guru menengah yang berpengalaman di Kuala Lumpur. Sampel ini sesuai untuk pilot di Lembah Klang, tetapi belum mewakili seluruh negara.</p>
+    <div class="grid g46">
+      <div style="display:grid; grid-template-rows: 1fr 1fr 1fr; gap:16px; min-height:0">
+        <div class="card kpi" style="flex-direction:row; gap:16px; align-items:center"><div class="num" style="font-size:44px">73<span>%</span></div><div class="lbl" style="margin:0">Sekolah menengah<div class="sub">24% rendah · 3% kedua-dua</div></div></div>
+        <div class="card kpi" style="flex-direction:row; gap:16px; align-items:center"><div class="num" style="font-size:44px">82<span>%</span></div><div class="lbl" style="margin:0">WP Kuala Lumpur<div class="sub">Selangor 3 · Kelantan, Johor, Terengganu 1 setiap satu</div></div></div>
+        <div class="card kpi" style="flex-direction:row; gap:16px; align-items:center"><div class="num" style="font-size:44px">82<span>%</span></div><div class="lbl" style="margin:0">Pengalaman mengajar 11 tahun ke atas<div class="sub">Guru kanan, ramai yang pegang jawatan &amp; tugas pentadbiran</div></div></div>
+      </div>
+      <div class="card"><h3>Subjek utama <small>· bilangan guru (%)</small></h3><div class="cw"><img class="chart" src="../build/charts/profil_subjek.svg"></div>
+        <p style="font-size:13.5px; color:var(--muted); margin-top:8px">45% guru Pendidikan Islam. Rangkaian guru PI ialah pintu masuk paling mudah untuk pilot pertama.</p></div>
+    </div>
+  </div>
+  <div class="src">Sumber: Survey Guru: AI dalam Kerja Guru, Salam AI Academy (n=33). "Lain-lain" = Pengajian Am, RBT, Moral, Kaunseling, Ekonomi, PAM.</div>
+</section>
+
+<!-- 4 BEBAN -->
+<section class="slide" data-sec="Masalah Guru">
+  <div class="body">
+    <h2>Beban terbesar guru ialah kerja data &amp; dokumentasi</h2>
+    <p class="lede">Kerja ini memang kekuatan AI: menyusun, mengira, meringkas dan menulis laporan.</p>
+    <div class="grid g64">
+      <div class="card"><h3>Tugas selain mengajar yang paling membebankan <small>· pilih sehingga 3</small></h3><div class="cw"><img class="chart" src="../build/charts/beban.svg"></div></div>
+      <div class="card"><h3>Jam seminggu untuk kerja selain mengajar</h3><div class="cw"><img class="chart" src="../build/charts/jam.svg"></div>
+        <div class="card gold" style="margin-top:10px; padding:14px 16px"><div style="font-size:14.5px; line-height:1.45"><b>91%</b> guru habiskan sekurang-kurangnya 5 jam seminggu. Jika AI jimatkan separuh daripadanya, itu <b>2.5–10 jam seminggu</b> setiap guru.</div></div></div>
+    </div>
+  </div>
+  <div class="src">Emas = 3 tugas teratas / kumpulan jam yang jadi sasaran. Peratus daripada 33 responden.</div>
+</section>
+
+<!-- 5 PENGGUNAAN AI -->
+<section class="slide" data-sec="Tahap AI Guru">
+  <div class="body">
+    <h2>Guru sudah guna AI, tetapi masih di tahap asas</h2>
+    <p class="lede">Pasaran ini bukan untuk "kenal AI". Mereka perlukan cara guna AI yang betul untuk kerja sebenar di sekolah.</p>
+    <div class="card" style="flex:none; margin-top:20px; padding:16px 22px"><h3 style="margin-bottom:4px">Kekerapan guna AI untuk kerja</h3>
+      <img class="chart" src="../build/charts/guna.svg" style="max-height:66px; object-fit:contain">
+      <div class="legend"><span><i style="background:#D9A21B"></i>Setiap minggu (20)</span><span><i style="background:#EBCB7A"></i>Kadang-kadang (8)</span><span><i style="background:#D8D2C4"></i>Sekali dua (3)</span><span><i style="background:#ECE8DF; outline:1px solid #ccc"></i>Tidak pernah (2)</span></div></div>
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card"><h3>Alat AI yang pernah diguna</h3><div class="cw"><img class="chart" src="../build/charts/alat.svg"></div></div>
+      <div class="card"><h3>Tahap keyakinan <small>· purata 3.8 / 5</small></h3><div class="cw"><img class="chart" src="../build/charts/yakin.svg"></div></div>
+      <div class="card dark"><h3>Maksudnya untuk kita</h3>
+        <div class="insight"><div class="dot">✓</div><div>Hanya <b>12%</b> pernah guna Claude. Kita ajar <b>Claude (percuma)</b>: alat baharu bagi kebanyakan guru, bukan ulang apa yang mereka dah tahu.</div></div>
+        <div class="insight"><div class="dot">✓</div><div>Hanya <b>27%</b> sangat yakin, jadi masih ada ruang besar untuk naik taraf kemahiran.</div></div>
+        <div class="insight"><div class="dot">✓</div><div>Mesej jualan: <b>"Dari guna AI kepada mahir AI."</b></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 HARAPAN -->
+<section class="slide" data-sec="Suara Guru">
+  <div class="body">
+    <h2>Apa yang guru harap AI boleh buat untuk mereka</h2>
+    <p class="lede">Jawapan terbuka soalan 15, dikod mengikut tema. Seorang guru boleh sebut lebih daripada satu tema.</p>
+    <div class="grid g64">
+      <div class="card"><h3>Tema harapan <small>· bilangan guru (%)</small></h3><div class="cw"><img class="chart" src="../build/charts/harapan.svg"></div></div>
+      <div class="card gold"><h3>Kata-kata guru</h3>
+        <div class="quote">"Buatkan JSU setiap kali kena buat soalan peperiksaan."<small>Guru Sains, menengah</small></div>
+        <div class="quote">"Analisis data dan buat laporan."<small>Guru Ekonomi, menengah</small></div>
+        <div class="quote">"Edit poster, posting FB, buat kertas kerja… perlukan AI untuk mempercepatkan proses kerja."<small>Guru Pendidikan Islam, rendah</small></div>
+        <div class="quote">"Bantu buat graf dengan tepat walaupun ringkas."<small>Guru PAI, rendah</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 MINAT & BAYAR -->
+<section class="slide" data-sec="Minat &amp; Kesanggupan Bayar">
+  <div class="body">
+    <h2>Minat sangat tinggi, tetapi bajet peribadi guru rendah</h2>
+    <p class="lede">Inilah dapatan paling penting untuk model perniagaan kita.</p>
+    <div class="grid" style="grid-template-columns: 0.8fr 1.2fr 1fr">
+      <div class="card"><h3>Sertai kelas AI jika ada peluang?</h3><div class="cw"><img class="chart" src="../build/charts/sertai.svg"></div>
+        <div class="legend" style="justify-content:center"><span><i style="background:#D9A21B"></i>Ya, pasti 20</span><span><i style="background:#EBCB7A"></i>Mungkin 11</span><span><i style="background:#D8D2C4"></i>Tidak 2</span></div></div>
+      <div class="card"><h3>Berapa sanggup bayar sebulan untuk alat AI?</h3><div class="cw"><img class="chart" src="../build/charts/bayar.svg"></div>
+        <h3 style="margin-top:6px">Sanggup langgan AI bawah RM100/bulan?</h3>
+        <img class="chart" src="../build/charts/langgan.svg" style="max-height:54px; object-fit:contain">
+        <div class="legend"><span><i style="background:#D9A21B"></i>Ya 7</span><span><i style="background:#EBCB7A"></i>Mungkin, jika nampak hasil 20</span><span><i style="background:#D8D2C4"></i>Tidak 6</span></div></div>
+      <div class="card dark"><h3>Implikasi strategi</h3>
+        <div class="insight"><div class="dot">!</div><div><b>73%</b> mahu percuma atau bawah RM40. Kalau jual terus kepada guru, margin kita nipis.</div></div>
+        <div class="insight"><div class="dot">!</div><div><b>61% "Mungkin, jika nampak hasil".</b> Mereka perlu tengok demo dan contoh sebenar dahulu.</div></div>
+        <div class="insight"><div class="dot">→</div><div>Jual <b>bengkel kepada sekolah</b>, iaitu bajet latihan dalaman sekolah. Pada guru, jual <b>add-on murah</b> (templat &amp; prompt, bawah RM40).</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 FORMAT -->
+<section class="slide" data-sec="Format Pilihan">
+  <div class="body">
+    <h2>Bengkel di sekolah menang jelas</h2>
+    <p class="lede">Format kelas yang guru suka (boleh pilih lebih daripada satu).</p>
+    <div class="grid g64">
+      <div class="card"><h3>Format kelas pilihan <small>· bilangan guru (%)</small></h3><div class="cw"><img class="chart" src="../build/charts/format.svg"></div>
+        <p style="font-size:13px; color:var(--muted)">"Online / webinar": tiada seorang pun responden menyebut format ini.</p></div>
+      <div class="card"><h3>Segmen bengkel juga lebih bernilai</h3>
+        <div class="step"><div class="w">Bengkel<br>sekolah</div><p>19 guru. <b>58%</b> "Ya, pasti" sertai. <b>37%</b> sanggup bayar RM40 ke atas.</p></div>
+        <div class="step"><div class="w">Kumpulan<br>kecil</div><p>13 guru. 62% "Ya, pasti", tetapi <b>46%</b> mahu percuma dan hanya 23% sanggup RM40+.</p></div>
+        <div class="step"><div class="w">Peribadi</div><p>2 guru sahaja (6%). Sesuai sebagai pakej premium, bukan produk utama.</p></div>
+        <div class="step"><div class="w">Masa</div><p>Hujung minggu (3) dan petang hari bekerja (2). Jadi bengkel di sekolah perlu ikut <b>waktu sekolah / hari LADAP</b>.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 KEBIMBANGAN -->
+<section class="slide" data-sec="Kebimbangan">
+  <div class="body">
+    <h2>55% guru ada kebimbangan. Jawab terus dalam kelas</h2>
+    <p class="lede">Ini bukan halangan. Ini modul yang perlu ada dalam silibus, dan juga hujah jualan kepada pentadbir sekolah.</p>
+    <div class="grid g2">
+      <div class="card"><h3>Jenis kebimbangan <small>· 18 daripada 33 guru menyatakan ada</small></h3><div class="cw"><img class="chart" src="../build/charts/bimbang.svg"></div></div>
+      <div class="card gold"><h3>Respons kita dalam silibus</h3>
+        <div class="step"><div class="w">Ketepatan</div><p>Teknik <b>semak fakta</b> &amp; "AI draf, guru sahkan". Prompt yang minta sumber dan had jawapan.</p></div>
+        <div class="step"><div class="w">Privasi</div><p>Peraturan <b>tanpa nama murid / IC</b>: guna ID atau nombor giliran. Tetapan privasi ChatGPT &amp; Gemini.</p></div>
+        <div class="step"><div class="w">Murid</div><p>Cara bina tugasan yang <b>tahan AI</b> dan cara ajar murid guna AI secara beretika.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 SKOR -->
+<section class="slide" data-sec="Soalan 2 · Kebarangkalian Kejayaan">
+  <div class="body">
+    <h2>Berapa peratus peluang berjaya buka kelas AI sekolah ke sekolah?</h2>
+    <div class="grid" style="grid-template-columns: 0.75fr 1.25fr">
+      <div class="card dark" style="justify-content:center">
+        <div style="font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#A9A397; font-weight:700">Skor kejayaan</div>
+        <div class="big67" style="margin-top:12px">67%</div>
+        <div style="font-size:20px; font-weight:700; margin-top:8px">Sederhana-tinggi</div>
+        <div class="meter"><i></i></div><div class="scale"><span>0 · Berisiko</span><span>50</span><span>100 · Sangat kuat</span></div>
+        <p style="font-size:14px; line-height:1.5; color:#CFCABF; margin-top:18px">Teruskan, tetapi mulakan dengan <b style="color:#fff">pilot 3–5 sekolah</b> untuk buktikan hasil sebelum skala besar.</p></div>
+      <div class="card"><h3>Bagaimana skor dikira <small>· purata berwajaran 5 petunjuk daripada survey</small></h3>
+        <div class="cw"><img class="chart" src="../build/charts/skor.svg"></div>
+        <p style="font-size:13.5px; line-height:1.5; color:var(--muted); margin-top:6px">Petunjuk paling lemah ialah <b style="color:var(--ink)">komitmen</b>: hanya 11 guru (33%) minta dihubungi. Skor naik jika pilot menghasilkan testimoni dan bukti jimat masa.
+        <br><b style="color:var(--ink)">Had data:</b> 33 responden, 82% dari KL, besar kemungkinan daripada rangkaian kenalan. Anggap angka ini sebagai anggaran awal, bukan ramalan jualan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 FORMAT VERDICT -->
+<section class="slide" data-sec="Soalan 3 · Format Terbaik">
+  <div class="body">
+    <h2>Sekolah ke sekolah, kelas peribadi atau seminar online?</h2>
+    <table class="cmp">
+      <tr><th style="width:20%">Format</th><th style="width:13%">Data survey</th><th>Kekuatan</th><th>Kelemahan</th><th style="width:22%">Keputusan</th></tr>
+      <tr class="hl"><td>Bengkel sekolah ke sekolah</td><td>58% pilih</td><td>Sekolah bayar, 30–40 guru sekali jalan. Boleh jadi sesi LADAP. Segmen yang paling sanggup bayar.</td><td>Kitaran kelulusan pentadbir lebih panjang.</td><td><span class="tag win">PRODUK UTAMA</span></td></tr>
+      <tr><td>Kelas kumpulan kecil (maks 5)</td><td>39% pilih</td><td>Hands-on, lanjutan selepas bengkel. Boleh buat hujung minggu atau petang.</td><td>Guru bayar sendiri. 46% segmen ini mahu percuma.</td><td><span class="tag two">KEDUA · UPSELL</span></td></tr>
+      <tr><td>Kelas peribadi (1:1)</td><td>6% pilih</td><td>Harga premium, fleksibel.</td><td>Permintaan sangat kecil dan tidak boleh diskala.</td><td><span class="tag lo">PREMIUM SAHAJA</span></td></tr>
+      <tr><td>Seminar online / webinar</td><td>0% sebut</td><td>Kos rendah, capaian seluruh Malaysia. Bagus untuk kumpul lead.</td><td>Guru tidak minta. Susah hands-on dan susah dijual.</td><td><span class="tag lo">CORONG PEMASARAN</span></td></tr>
+    </table>
+    <div class="card gold" style="margin-top:18px; flex:none; padding:16px 20px"><div style="font-size:16px; line-height:1.5"><b>Cadangan:</b> Fokus pada <b>bengkel sekolah ke sekolah</b> pada harga <b>RM60–90 seorang guru</b> (RM2,400–3,600 untuk 40 guru, minimum RM2,000 sesekolah). Pakej utama RM75 seorang = RM3,000 sesekolah. Guna <b>webinar percuma 60 minit</b> sebagai umpan untuk dapatkan tempahan bengkel. Tawarkan <b>kumpulan kecil</b> kepada guru yang mahu ke tahap lanjutan.</div></div>
+  </div>
+</section>
+
+<!-- 12 PELAN -->
+<section class="slide" data-sec="Langkah Seterusnya">
+  <div class="body">
+    <h2>Pelan tindakan 90 hari</h2>
+    <div class="grid g3">
+      <div class="card"><div class="tag win" style="align-self:flex-start">HARI 1–30</div><h3 style="margin-top:12px; font-size:18px">Pilot &amp; bukti</h3>
+        <div class="insight"><div class="dot">1</div><div>Hubungi <b>11 guru</b> yang minta dihubungi. Minta mereka rekomen sekolah masing-masing.</div></div>
+        <div class="insight"><div class="dot">2</div><div>Jalankan <b>3 bengkel pilot</b> di sekolah KL: pakej penuh pada harga minimum <b>RM2,000</b>.</div></div>
+        <div class="insight"><div class="dot">3</div><div>Ukur jam yang dijimatkan (survey sebelum/selepas) dan kumpul testimoni.</div></div>
+        <div class="card gold" style="margin-top:auto; padding:12px 14px; font-size:14px"><b>Sasaran:</b> 3 sekolah · 90+ guru · RM6,000</div></div>
+      <div class="card"><div class="tag two" style="align-self:flex-start">HARI 31–60</div><h3 style="margin-top:12px; font-size:18px">Pakej &amp; jualan</h3>
+        <div class="insight"><div class="dot">4</div><div>Hantar <b>kertas cadangan</b> kepada Pengetua / GB / PK. Fokus: jimat masa guru &amp; data PBD.</div></div>
+        <div class="insight"><div class="dot">5</div><div>Webinar percuma bulanan: "AI untuk Postmortem &amp; PBD dalam 60 minit".</div></div>
+        <div class="insight"><div class="dot">6</div><div>Lancar <b>Kit Prompt Claude untuk Guru</b> di bawah RM40 untuk segmen guru individu.</div></div>
+        <div class="card gold" style="margin-top:auto; padding:12px 14px; font-size:14px"><b>Sasaran:</b> 15 cadangan dihantar · 100 lead webinar</div></div>
+      <div class="card dark"><div class="tag win" style="align-self:flex-start">HARI 61–90</div><h3 style="margin-top:12px; font-size:18px">Skala</h3>
+        <div class="insight"><div class="dot">7</div><div>Sasaran: <b>10 sekolah</b> ditempah. Masuk ke Selangor melalui rangkaian PPD / PLC.</div></div>
+        <div class="insight"><div class="dot">8</div><div>Buka kelas lanjutan <b>Claude Code</b> (kumpulan kecil) untuk alumni bengkel.</div></div>
+        <div class="insight"><div class="dot">9</div><div>Buat survey semula dengan sampel lebih besar dan pelbagai negeri.</div></div>
+        <div style="margin-top:auto; padding:12px 14px; font-size:14px; border:1px solid #3A352B; border-radius:10px; color:#E8E4DA"><b style="color:var(--gold)">Sasaran:</b> 10 sekolah · ≈RM27,000 kumulatif</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 PENUTUP -->
+<section class="slide cover">
+  <div class="l">
+    <div class="eyebrow">Kesimpulan</div>
+    <h1>Guru sudah bersedia.<br><em>Sekolah ialah pembelinya.</em></h1>
+    <p>Bengkel AI sekolah ke sekolah menggunakan Claude, fokus pada data, laporan dan bahan PdP. Buktikan hasil melalui pilot, kemudian skala.</p>
+    <div class="meta"><div><b>67%</b>skor kejayaan</div><div><b>Bengkel sekolah</b>format utama</div><div><b>RM60–90</b>seorang guru</div></div>
+  </div>
+  <div class="r"><img src="../assets/logo_t.png"></div>
+  <div class="bar"></div>
+</section>
+
+<script src="chrome.js"></script>
+</body></html>
